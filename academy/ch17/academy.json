@@ -1,0 +1,922 @@
+{
+ "scripture": "BG",
+ "chapter": 17,
+ "audio_base": "https://raw.githubusercontent.com/ratikantadas/gita-daily/reels/academy/ch17",
+ "reciter": "Swami Brahmananda",
+ "verses": [
+  {
+   "ref": "17.1",
+   "sort": 1,
+   "sanskrit": "अर्जुन उवाच\nये शास्त्रविधिमुत्सृज्य यजन्ते श्रद्धयान्विताः ।\nतेषां निष्ठा तु का कृष्ण सत्त्वमाहो रजस्तमः ॥",
+   "transliteration": "arjuna uvāca\nye śāstra-vidhim utsṛjya yajante śraddhayānvitāḥ\nteṣāṁ niṣṭhā tu kā kṛṣṇa sattvam āho rajas tamaḥ",
+   "translation": "Arjuna inquired: O Kṛṣṇa, what is the situation of those who do not follow the principles of scripture but worship according to their own imagination? Are they in goodness, in passion or in ignorance?",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "ये शास्त्रविधिमुत्सृज्य",
+     "ia": "ye śāstra-vidhim utsṛjya",
+     "ms": 3580
+    },
+    {
+     "part": 2,
+     "dev": "यजन्ते श्रद्धयान्विताः",
+     "ia": "yajante śraddhayānvitāḥ",
+     "ms": 4280
+    },
+    {
+     "part": 3,
+     "dev": "तेषां निष्ठा तु का कृष्ण",
+     "ia": "teṣāṁ niṣṭhā tu kā kṛṣṇa",
+     "ms": 4120
+    },
+    {
+     "part": 4,
+     "dev": "सत्त्वमाहो रजस्तमः",
+     "ia": "sattvam āho rajas tamaḥ",
+     "ms": 2710
+    }
+   ],
+   "whole_ms": 17890,
+   "speaker": [
+    "arjuna uvāca"
+   ]
+  },
+  {
+   "ref": "17.2",
+   "sort": 2,
+   "sanskrit": "श्रीभगवानुवाच\nत्रिविधा भवति श्रद्धा देहिनां सा स्वभावजा ।\nसात्त्विकी राजसी चैव तामसी चेति तां शृणु ॥",
+   "transliteration": "śrī-bhagavān uvāca\ntri-vidhā bhavati śraddhā dehināṁ sā svabhāva-jā\nsāttvikī rājasī caiva tāmasī ceti tāṁ śṛṇu",
+   "translation": "The Supreme Personality of Godhead said: According to the modes of nature acquired by the embodied soul, one’s faith can be of three kinds – in goodness, in passion or in ignorance. Now hear about this.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "त्रिविधा भवति श्रद्धा",
+     "ia": "tri-vidhā bhavati śraddhā",
+     "ms": 3340
+    },
+    {
+     "part": 2,
+     "dev": "देहिनां सा स्वभावजा",
+     "ia": "dehināṁ sā svabhāva-jā",
+     "ms": 4080
+    },
+    {
+     "part": 3,
+     "dev": "सात्त्विकी राजसी चैव",
+     "ia": "sāttvikī rājasī caiva",
+     "ms": 3820
+    },
+    {
+     "part": 4,
+     "dev": "तामसी चेति तां शृणु",
+     "ia": "tāmasī ceti tāṁ śṛṇu",
+     "ms": 3291
+    }
+   ],
+   "whole_ms": 17753,
+   "speaker": [
+    "śrī-bhagavān uvāca"
+   ]
+  },
+  {
+   "ref": "17.3",
+   "sort": 3,
+   "sanskrit": "सत्त्वानुरूपा सर्वस्य श्रद्धा भवति भारत ।\nश्रद्धामयोऽयं पुरुषो यो यच्छ्रद्धः स एव सः ॥",
+   "transliteration": "sattvānurūpā sarvasya śraddhā bhavati bhārata\nśraddhā-mayo ’yaṁ puruṣo yo yac-chraddhaḥ sa eva saḥ",
+   "translation": "O son of Bharata, according to one’s existence under the various modes of nature, one evolves a particular kind of faith. The living being is said to be of a particular faith according to the modes he has acquired.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "सत्त्वानुरूपा सर्वस्य",
+     "ia": "sattvānurūpā sarvasya",
+     "ms": 3575
+    },
+    {
+     "part": 2,
+     "dev": "श्रद्धा भवति भारत",
+     "ia": "śraddhā bhavati bhārata",
+     "ms": 3420
+    },
+    {
+     "part": 3,
+     "dev": "श्रद्धामयोऽयं पुरुषो",
+     "ia": "śraddhā-mayo ’yaṁ puruṣo",
+     "ms": 3619
+    },
+    {
+     "part": 4,
+     "dev": "यो यच्छ्रद्धः स एव सः",
+     "ia": "yo yac-chraddhaḥ sa eva saḥ",
+     "ms": 3133
+    }
+   ],
+   "whole_ms": 13937,
+   "speaker": []
+  },
+  {
+   "ref": "17.4",
+   "sort": 4,
+   "sanskrit": "यजन्ते सात्त्विका देवान्यक्षरक्षांसि राजसाः ।\nप्रेतान्भूतगणांश्चान्ये यजन्ते तामसा जनाः ॥",
+   "transliteration": "yajante sāttvikā devān yakṣa-rakṣāṁsi rājasāḥ\npretān bhūta-gaṇāṁś cānye yajante tāmasā janāḥ",
+   "translation": "Men in the mode of goodness worship the demigods; those in the mode of passion worship the demons; and those in the mode of ignorance worship ghosts and spirits.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यजन्ते सात्त्विका",
+     "ia": "yajante sāttvikā devān",
+     "ms": 3615
+    },
+    {
+     "part": 2,
+     "dev": "देवान्यक्षरक्षांसि राजसाः",
+     "ia": "yakṣa-rakṣāṁsi rājasāḥ",
+     "ms": 3950
+    },
+    {
+     "part": 3,
+     "dev": "प्रेतान्भूतगणांश्चान्ये",
+     "ia": "pretān bhūta-gaṇāṁś cānye",
+     "ms": 4100
+    },
+    {
+     "part": 4,
+     "dev": "यजन्ते तामसा जनाः",
+     "ia": "yajante tāmasā janāḥ",
+     "ms": 2990
+    }
+   ],
+   "whole_ms": 14791,
+   "speaker": []
+  },
+  {
+   "ref": "17.5-6",
+   "sort": 5,
+   "sanskrit": "अशास्त्रविहितं घोरं तप्यन्ते ये तपो जनाः ।\nदम्भाहङ्कारसंयुक्ताः कामरागबलान्विताः ॥\nकर्षयन्तः शरीरस्थं भूतग्राममचेतसः ।\nमां चैवान्तः शरीरस्थं तान्विद्ध्यासुरनिश्चयान् ॥",
+   "transliteration": "aśāstra-vihitaṁ ghoraṁ tapyante ye tapo janāḥ\ndambhāhaṅkāra-saṁyuktāḥ kāma-rāga-balānvitāḥ\nkarṣayantaḥ śarīra-sthaṁ bhūta-grāmam acetasaḥ\nmāṁ caivāntaḥ śarīra-sthaṁ tān viddhy āsura-niścayān",
+   "translation": "Those who undergo severe austerities and penances not recommended in the scriptures, performing them out of pride and egoism, who are impelled by lust and attachment, who are foolish and who torture the material elements of the body as well as the Supersoul dwelling within, are to be known as demons.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अशास्त्रविहितं घोरं तप्यन्ते ये तपो जनाः",
+     "ia": "aśāstra-vihitaṁ ghoraṁ tapyante ye tapo janāḥ",
+     "ms": 7275
+    },
+    {
+     "part": 2,
+     "dev": "दम्भाहङ्कारसंयुक्ताः कामरागबलान्विताः",
+     "ia": "dambhāhaṅkāra-saṁyuktāḥ kāma-rāga-balānvitāḥ",
+     "ms": 8440
+    },
+    {
+     "part": 3,
+     "dev": "कर्षयन्तः शरीरस्थं भूतग्राममचेतसः",
+     "ia": "karṣayantaḥ śarīra-sthaṁ bhūta-grāmam acetasaḥ",
+     "ms": 7190
+    },
+    {
+     "part": 4,
+     "dev": "मां चैवान्तः शरीरस्थं तान्विद्ध्यासुरनिश्चयान्",
+     "ia": "māṁ caivāntaḥ śarīra-sthaṁ tān viddhy āsura-niścayān",
+     "ms": 7354
+    }
+   ],
+   "whole_ms": 30849,
+   "speaker": []
+  },
+  {
+   "ref": "17.7",
+   "sort": 6,
+   "sanskrit": "आहारस्त्वपि सर्वस्य त्रिविधो भवति प्रियः ।\nयज्ञस्तपस्तथा दानं तेषां भेदमिमं शृणु ॥",
+   "transliteration": "āhāras tv api sarvasya tri-vidho bhavati priyaḥ\nyajñas tapas tathā dānaṁ teṣāṁ bhedam imaṁ śṛṇu",
+   "translation": "Even the food each person prefers is of three kinds, according to the three modes of material nature. The same is true of sacrifices, austerities and charity. Now hear of the distinctions between them.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "आहारस्त्वपि सर्वस्य",
+     "ia": "āhāras tv api sarvasya",
+     "ms": 3305
+    },
+    {
+     "part": 2,
+     "dev": "त्रिविधो भवति प्रियः",
+     "ia": "tri-vidho bhavati priyaḥ",
+     "ms": 3220
+    },
+    {
+     "part": 3,
+     "dev": "यज्ञस्तपस्तथा दानं",
+     "ia": "yajñas tapas tathā dānaṁ",
+     "ms": 3550
+    },
+    {
+     "part": 4,
+     "dev": "तेषां भेदमिमं शृणु",
+     "ia": "teṣāṁ bhedam imaṁ śṛṇu",
+     "ms": 2995
+    }
+   ],
+   "whole_ms": 13220,
+   "speaker": []
+  },
+  {
+   "ref": "17.8",
+   "sort": 7,
+   "sanskrit": "आयुःसत्त्वबलारोग्यसुखप्रीतिविवर्धनाः ।\nरस्याः स्निग्धाः स्थिरा हृद्या आहाराः सात्त्विकप्रियाः ॥",
+   "transliteration": "āyuḥ-sattva-balārogya- sukha-prīti-vivardhanāḥ\nrasyāḥ snigdhāḥ sthirā hṛdyā āhārāḥ sāttvika-priyāḥ",
+   "translation": "Foods dear to those in the mode of goodness increase the duration of life, purify one’s existence and give strength, health, happiness and satisfaction. Such foods are juicy, fatty, wholesome, and pleasing to the heart.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "आयुःसत्त्वबलारोग्य",
+     "ia": "āyuḥ-sattva-balārogya-",
+     "ms": 490
+    },
+    {
+     "part": 2,
+     "dev": "सुखप्रीतिविवर्धनाः",
+     "ia": "sukha-prīti-vivardhanāḥ",
+     "ms": 6180
+    },
+    {
+     "part": 3,
+     "dev": "रस्याः स्निग्धाः स्थिरा हृद्या",
+     "ia": "rasyāḥ snigdhāḥ sthirā hṛdyā",
+     "ms": 4500
+    },
+    {
+     "part": 4,
+     "dev": "आहाराः सात्त्विकप्रियाः",
+     "ia": "āhārāḥ sāttvika-priyāḥ",
+     "ms": 3498
+    }
+   ],
+   "whole_ms": 14997,
+   "speaker": []
+  },
+  {
+   "ref": "17.9",
+   "sort": 8,
+   "sanskrit": "कट्वम्ललवणात्युष्णतीक्ष्णरूक्षविदाहिनः ।\nआहारा राजसस्येष्टा दुःखशोकामयप्रदाः ॥",
+   "transliteration": "kaṭv-amla-lavaṇāty-uṣṇa- tīkṣṇa-rūkṣa-vidāhinaḥ\nāhārā rājasasyeṣṭā duḥkha-śokāmaya-pradāḥ",
+   "translation": "Foods that are too bitter, too sour, salty, hot, pungent, dry and burning are dear to those in the mode of passion. Such foods cause distress, misery and disease.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "कट्वम्ललवणात्युष्ण",
+     "ia": "kaṭv-amla-lavaṇāty-uṣṇa-",
+     "ms": 2835
+    },
+    {
+     "part": 2,
+     "dev": "तीक्ष्णरूक्षविदाहिनः",
+     "ia": "tīkṣṇa-rūkṣa-vidāhinaḥ",
+     "ms": 3220
+    },
+    {
+     "part": 3,
+     "dev": "आहारा राजसस्येष्टा",
+     "ia": "āhārā rājasasyeṣṭā",
+     "ms": 3799
+    },
+    {
+     "part": 4,
+     "dev": "दुःखशोकामयप्रदाः",
+     "ia": "duḥkha-śokāmaya-pradāḥ",
+     "ms": 3536
+    }
+   ],
+   "whole_ms": 13601,
+   "speaker": []
+  },
+  {
+   "ref": "17.10",
+   "sort": 9,
+   "sanskrit": "यातयामं गतरसं पूति पर्युषितं च यत् ।\nउच्छिष्टमपि चामेध्यं भोजनं तामसप्रियम् ॥",
+   "transliteration": "yāta-yāmaṁ gata-rasaṁ pūti paryuṣitaṁ ca yat\nucchiṣṭam api cāmedhyaṁ bhojanaṁ tāmasa-priyam",
+   "translation": "Food prepared more than three hours before being eaten, food that is tasteless, decomposed and putrid, and food consisting of remnants and untouchable things is dear to those in the mode of darkness.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यातयामं गतरसं",
+     "ia": "yāta-yāmaṁ gata-rasaṁ",
+     "ms": 4050
+    },
+    {
+     "part": 2,
+     "dev": "पूति पर्युषितं च यत्",
+     "ia": "pūti paryuṣitaṁ ca yat",
+     "ms": 3400
+    },
+    {
+     "part": 3,
+     "dev": "उच्छिष्टमपि चामेध्यं",
+     "ia": "ucchiṣṭam api cāmedhyaṁ",
+     "ms": 3470
+    },
+    {
+     "part": 4,
+     "dev": "भोजनं तामसप्रियम्",
+     "ia": "bhojanaṁ tāmasa-priyam",
+     "ms": 2914
+    }
+   ],
+   "whole_ms": 13949,
+   "speaker": []
+  },
+  {
+   "ref": "17.11",
+   "sort": 10,
+   "sanskrit": "अफलाकाङ्क्षिभिर्यज्ञो विधिदिष्टो य इज्यते ।\nयष्टव्यमेवेति मनः समाधाय स सात्त्विकः ॥",
+   "transliteration": "aphalākāṅkṣibhir yajño vidhi-diṣṭo ya ijyate\nyaṣṭavyam eveti manaḥ samādhāya sa sāttvikaḥ",
+   "translation": "Of sacrifices, the sacrifice performed according to the directions of scripture, as a matter of duty, by those who desire no reward, is of the nature of goodness.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अफलाकाङ्क्षिभिर्यज्ञो",
+     "ia": "aphalākāṅkṣibhir yajño",
+     "ms": 3275
+    },
+    {
+     "part": 2,
+     "dev": "विधिदिष्टो य इज्यते",
+     "ia": "vidhi-diṣṭo ya ijyate",
+     "ms": 3310
+    },
+    {
+     "part": 3,
+     "dev": "यष्टव्यमेवेति मनः",
+     "ia": "yaṣṭavyam eveti manaḥ",
+     "ms": 3530
+    },
+    {
+     "part": 4,
+     "dev": "समाधाय स सात्त्विकः",
+     "ia": "samādhāya sa sāttvikaḥ",
+     "ms": 2752
+    }
+   ],
+   "whole_ms": 13015,
+   "speaker": []
+  },
+  {
+   "ref": "17.12",
+   "sort": 11,
+   "sanskrit": "अभिसन्धाय तु फलं दम्भार्थमपि चैव यत् ।\nइज्यते भरतश्रेष्ठ तं यज्ञं विद्धि राजसम् ॥",
+   "transliteration": "abhisandhāya tu phalaṁ dambhārtham api caiva yat\nijyate bharata-śreṣṭha taṁ yajñaṁ viddhi rājasam",
+   "translation": "But the sacrifice performed for some material benefit, or for the sake of pride, O chief of the Bhāratas, you should know to be in the mode of passion.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अभिसन्धाय तु फलं",
+     "ia": "abhisandhāya tu phalaṁ",
+     "ms": 2904
+    },
+    {
+     "part": 2,
+     "dev": "दम्भार्थमपि चैव यत्",
+     "ia": "dambhārtham api caiva yat",
+     "ms": 3660
+    },
+    {
+     "part": 3,
+     "dev": "इज्यते भरतश्रेष्ठ",
+     "ia": "ijyate bharata-śreṣṭha",
+     "ms": 3560
+    },
+    {
+     "part": 4,
+     "dev": "तं यज्ञं विद्धि राजसम्",
+     "ia": "taṁ yajñaṁ viddhi rājasam",
+     "ms": 3350
+    }
+   ],
+   "whole_ms": 13751,
+   "speaker": []
+  },
+  {
+   "ref": "17.13",
+   "sort": 12,
+   "sanskrit": "विधिहीनमसृष्टान्नं मन्त्रहीनमदक्षिणम् ।\nश्रद्धाविरहितं यज्ञं तामसं परिचक्षते ॥",
+   "transliteration": "vidhi-hīnam asṛṣṭānnaṁ mantra-hīnam adakṣiṇam\nśraddhā-virahitaṁ yajñaṁ tāmasaṁ paricakṣate",
+   "translation": "Any sacrifice performed without regard for the directions of scripture, without distribution of prasādam [spiritual food], without chanting of Vedic hymns and remunerations to the priests, and without faith is considered to be in the mode of ignorance.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "विधिहीनमसृष्टान्नं",
+     "ia": "vidhi-hīnam asṛṣṭānnaṁ",
+     "ms": 3155
+    },
+    {
+     "part": 2,
+     "dev": "मन्त्रहीनमदक्षिणम्",
+     "ia": "mantra-hīnam adakṣiṇam",
+     "ms": 3140
+    },
+    {
+     "part": 3,
+     "dev": "श्रद्धाविरहितं यज्ञं",
+     "ia": "śraddhā-virahitaṁ yajñaṁ",
+     "ms": 3480
+    },
+    {
+     "part": 4,
+     "dev": "तामसं परिचक्षते",
+     "ia": "tāmasaṁ paricakṣate",
+     "ms": 2672
+    }
+   ],
+   "whole_ms": 12535,
+   "speaker": []
+  },
+  {
+   "ref": "17.14",
+   "sort": 13,
+   "sanskrit": "देवद्विजगुरुप्राज्ञपूजनं शौचमार्जवम् ।\nब्रह्मचर्यमहिंसा च शारीरं तप उच्यते ॥",
+   "transliteration": "deva-dvija-guru-prājña- pūjanaṁ śaucam ārjavam\nbrahmacaryam ahiṁsā ca śārīraṁ tapa ucyate",
+   "translation": "Austerity of the body consists in worship of the Supreme Lord, the brāhmaṇas, the spiritual master, and superiors like the father and mother, and in cleanliness, simplicity, celibacy and nonviolence.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "देवद्विजगुरुप्राज्ञपूजनं",
+     "ia": "deva-dvija-guru-prājña-",
+     "ms": 590
+    },
+    {
+     "part": 2,
+     "dev": "शौचमार्जवम्",
+     "ia": "pūjanaṁ śaucam ārjavam",
+     "ms": 6170
+    },
+    {
+     "part": 3,
+     "dev": "ब्रह्मचर्यमहिंसा च",
+     "ia": "brahmacaryam ahiṁsā ca",
+     "ms": 3500
+    },
+    {
+     "part": 4,
+     "dev": "शारीरं तप उच्यते",
+     "ia": "śārīraṁ tapa ucyate",
+     "ms": 2574
+    }
+   ],
+   "whole_ms": 13009,
+   "speaker": []
+  },
+  {
+   "ref": "17.15",
+   "sort": 14,
+   "sanskrit": "अनुद्वेगकरं वाक्यं सत्यं प्रियहितं च यत् ।\nस्वाध्यायाभ्यसनं चैव वाङ्मयं तप उच्यते ॥",
+   "transliteration": "anudvega-karaṁ vākyaṁ satyaṁ priya-hitaṁ ca yat\nsvādhyāyābhyasanaṁ caiva vāṅ-mayaṁ tapa ucyate",
+   "translation": "Austerity of speech consists in speaking words that are truthful, pleasing, beneficial, and not agitating to others, and also in regularly reciting Vedic literature.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अनुद्वेगकरं वाक्यं",
+     "ia": "anudvega-karaṁ vākyaṁ",
+     "ms": 3275
+    },
+    {
+     "part": 2,
+     "dev": "सत्यं प्रियहितं च यत्",
+     "ia": "satyaṁ priya-hitaṁ ca yat",
+     "ms": 3420
+    },
+    {
+     "part": 3,
+     "dev": "स्वाध्यायाभ्यसनं चैव",
+     "ia": "svādhyāyābhyasanaṁ caiva",
+     "ms": 4090
+    },
+    {
+     "part": 4,
+     "dev": "वाङ्मयं तप उच्यते",
+     "ia": "vāṅ-mayaṁ tapa ucyate",
+     "ms": 2757
+    }
+   ],
+   "whole_ms": 13644,
+   "speaker": []
+  },
+  {
+   "ref": "17.16",
+   "sort": 15,
+   "sanskrit": "मनःप्रसादः सौम्यत्वं मौनमात्मविनिग्रहः ।\nभावसंशुद्धिरित्येतत्तपो मानसमुच्यते ॥",
+   "transliteration": "manaḥ-prasādaḥ saumyatvaṁ maunam ātma-vinigrahaḥ\nbhāva-saṁśuddhir ity etat tapo mānasam ucyate",
+   "translation": "And satisfaction, simplicity, gravity, self-control and purification of one’s existence are the austerities of the mind.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "मनःप्रसादः सौम्यत्वं",
+     "ia": "manaḥ-prasādaḥ saumyatvaṁ",
+     "ms": 3565
+    },
+    {
+     "part": 2,
+     "dev": "मौनमात्मविनिग्रहः",
+     "ia": "maunam ātma-vinigrahaḥ",
+     "ms": 3580
+    },
+    {
+     "part": 3,
+     "dev": "भावसंशुद्धिरित्येतत्तपो",
+     "ia": "bhāva-saṁśuddhir ity etat",
+     "ms": 3290
+    },
+    {
+     "part": 4,
+     "dev": "मानसमुच्यते",
+     "ia": "tapo mānasam ucyate",
+     "ms": 2239
+    }
+   ],
+   "whole_ms": 12989,
+   "speaker": []
+  },
+  {
+   "ref": "17.17",
+   "sort": 16,
+   "sanskrit": "श्रद्धया परया तप्तं तपस्तत्त्रिविधं नरैः ।\nअफलाकाङ्क्षिभिर्युक्तैः सात्त्विकं परिचक्षते ॥",
+   "transliteration": "śraddhayā parayā taptaṁ tapas tat tri-vidhaṁ naraiḥ\naphalākāṅkṣibhir yuktaiḥ sāttvikaṁ paricakṣate",
+   "translation": "This threefold austerity, performed with transcendental faith by men not expecting material benefits but engaged only for the sake of the Supreme, is called austerity in goodness.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "श्रद्धया परया तप्तं",
+     "ia": "śraddhayā parayā taptaṁ",
+     "ms": 3445
+    },
+    {
+     "part": 2,
+     "dev": "तपस्तत्त्रिविधं नरैः",
+     "ia": "tapas tat tri-vidhaṁ naraiḥ",
+     "ms": 3620
+    },
+    {
+     "part": 3,
+     "dev": "अफलाकाङ्क्षिभिर्युक्तैः",
+     "ia": "aphalākāṅkṣibhir yuktaiḥ",
+     "ms": 3860
+    },
+    {
+     "part": 4,
+     "dev": "सात्त्विकं परिचक्षते",
+     "ia": "sāttvikaṁ paricakṣate",
+     "ms": 2474
+    }
+   ],
+   "whole_ms": 13599,
+   "speaker": []
+  },
+  {
+   "ref": "17.18",
+   "sort": 17,
+   "sanskrit": "सत्कारमानपूजार्थं तपो दम्भेन चैव यत् ।\nक्रियते तदिह प्रोक्तं राजसं चलमध्रुवम् ॥",
+   "transliteration": "satkāra-māna-pūjārthaṁ tapo dambhena caiva yat\nkriyate tad iha proktaṁ rājasaṁ calam adhruvam",
+   "translation": "Penance performed out of pride and for the sake of gaining respect, honor and worship is said to be in the mode of passion. It is neither stable nor permanent.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "सत्कारमानपूजार्थं",
+     "ia": "satkāra-māna-pūjārthaṁ",
+     "ms": 3555
+    },
+    {
+     "part": 2,
+     "dev": "तपो दम्भेन चैव यत्",
+     "ia": "tapo dambhena caiva yat",
+     "ms": 3660
+    },
+    {
+     "part": 3,
+     "dev": "क्रियते तदिह प्रोक्तं",
+     "ia": "kriyate tad iha proktaṁ",
+     "ms": 3420
+    },
+    {
+     "part": 4,
+     "dev": "राजसं चलमध्रुवम्",
+     "ia": "rājasaṁ calam adhruvam",
+     "ms": 2813
+    }
+   ],
+   "whole_ms": 13637,
+   "speaker": []
+  },
+  {
+   "ref": "17.19",
+   "sort": 18,
+   "sanskrit": "मूढग्राहेणात्मनो यत्पीडया क्रियते तपः ।\nपरस्योत्सादनार्थं वा तत्तामसमुदाहृतम् ॥",
+   "transliteration": "mūḍha-grāheṇātmano yat pīḍayā kriyate tapaḥ\nparasyotsādanārthaṁ vā tat tāmasam udāhṛtam",
+   "translation": "Penance performed out of foolishness, with self-torture or to destroy or injure others, is said to be in the mode of ignorance.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "मूढग्राहेणात्मनो",
+     "ia": "mūḍha-grāheṇātmano yat",
+     "ms": 3055
+    },
+    {
+     "part": 2,
+     "dev": "यत्पीडया क्रियते तपः",
+     "ia": "pīḍayā kriyate tapaḥ",
+     "ms": 3460
+    },
+    {
+     "part": 3,
+     "dev": "परस्योत्सादनार्थं वा",
+     "ia": "parasyotsādanārthaṁ vā",
+     "ms": 3940
+    },
+    {
+     "part": 4,
+     "dev": "तत्तामसमुदाहृतम्",
+     "ia": "tat tāmasam udāhṛtam",
+     "ms": 2997
+    }
+   ],
+   "whole_ms": 13803,
+   "speaker": []
+  },
+  {
+   "ref": "17.20",
+   "sort": 19,
+   "sanskrit": "दातव्यमिति यद्दानं दीयतेऽनुपकारिणे ।\nदेशे काले च पात्रे च तद्दानं सात्त्विकं स्मृतम् ॥",
+   "transliteration": "dātavyam iti yad dānaṁ dīyate ’nupakāriṇe\ndeśe kāle ca pātre ca tad dānaṁ sāttvikaṁ smṛtam",
+   "translation": "Charity given out of duty, without expectation of return, at the proper time and place, and to a worthy person is considered to be in the mode of goodness.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "दातव्यमिति यद्दानं",
+     "ia": "dātavyam iti yad dānaṁ",
+     "ms": 3205
+    },
+    {
+     "part": 2,
+     "dev": "दीयतेऽनुपकारिणे",
+     "ia": "dīyate ’nupakāriṇe",
+     "ms": 3510
+    },
+    {
+     "part": 3,
+     "dev": "देशे काले च पात्रे च",
+     "ia": "deśe kāle ca pātre ca",
+     "ms": 4110
+    },
+    {
+     "part": 4,
+     "dev": "तद्दानं सात्त्विकं स्मृतम्",
+     "ia": "tad dānaṁ sāttvikaṁ smṛtam",
+     "ms": 3582
+    }
+   ],
+   "whole_ms": 14954,
+   "speaker": []
+  },
+  {
+   "ref": "17.21",
+   "sort": 20,
+   "sanskrit": "यत्तु प्रत्युपकारार्थं फलमुद्दिश्य वा पुनः ।\nदीयते च परिक्लिष्टं तद्दानं राजसं स्मृतम् ॥",
+   "transliteration": "yat tu pratyupakārārthaṁ phalam uddiśya vā punaḥ\ndīyate ca parikliṣṭaṁ tad dānaṁ rājasaṁ smṛtam",
+   "translation": "But charity performed with the expectation of some return, or with a desire for fruitive results, or in a grudging mood, is said to be charity in the mode of passion.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यत्तु प्रत्युपकारार्थं",
+     "ia": "yat tu pratyupakārārthaṁ",
+     "ms": 3685
+    },
+    {
+     "part": 2,
+     "dev": "फलमुद्दिश्य वा पुनः",
+     "ia": "phalam uddiśya vā punaḥ",
+     "ms": 3440
+    },
+    {
+     "part": 3,
+     "dev": "दीयते च परिक्लिष्टं",
+     "ia": "dīyate ca parikliṣṭaṁ",
+     "ms": 3620
+    },
+    {
+     "part": 4,
+     "dev": "तद्दानं राजसं स्मृतम्",
+     "ia": "tad dānaṁ rājasaṁ smṛtam",
+     "ms": 3291
+    }
+   ],
+   "whole_ms": 14193,
+   "speaker": []
+  },
+  {
+   "ref": "17.22",
+   "sort": 21,
+   "sanskrit": "अदेशकाले यद्दानमपात्रेभ्यश्च दीयते ।\nअसत्कृतमवज्ञातं तत्तामसमुदाहृतम् ॥",
+   "transliteration": "adeśa-kāle yad dānam apātrebhyaś ca dīyate\nasat-kṛtam avajñātaṁ tat tāmasam udāhṛtam",
+   "translation": "And charity performed at an impure place, at an improper time, to unworthy persons, or without proper attention and respect is said to be in the mode of ignorance.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अदेशकाले",
+     "ia": "adeśa-kāle yad dānam",
+     "ms": 2885
+    },
+    {
+     "part": 2,
+     "dev": "यद्दानमपात्रेभ्यश्च दीयते",
+     "ia": "apātrebhyaś ca dīyate",
+     "ms": 3230
+    },
+    {
+     "part": 3,
+     "dev": "असत्कृतमवज्ञातं",
+     "ia": "asat-kṛtam avajñātaṁ",
+     "ms": 3200
+    },
+    {
+     "part": 4,
+     "dev": "तत्तामसमुदाहृतम्",
+     "ia": "tat tāmasam udāhṛtam",
+     "ms": 2675
+    }
+   ],
+   "whole_ms": 12200,
+   "speaker": []
+  },
+  {
+   "ref": "17.23",
+   "sort": 22,
+   "sanskrit": "ॐ तत्सदिति निर्देशो ब्रह्मणस्त्रिविधः स्मृतः ।\nब्राह्मणास्तेन वेदाश्च यज्ञाश्च विहिताः पुरा ॥",
+   "transliteration": "oṁ tat sad iti nirdeśo brahmaṇas tri-vidhaḥ smṛtaḥ\nbrāhmaṇās tena vedāś ca yajñāś ca vihitāḥ purā",
+   "translation": "From the beginning of creation, the three words oṁ tat sat were used to indicate the Supreme Absolute Truth. These three symbolic representations were used by brāhmaṇas while chanting the hymns of the Vedas and during sacrifices for the satisfaction of the Supreme.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "ॐ तत्सदिति निर्देशो",
+     "ia": "oṁ tat sad iti nirdeśo",
+     "ms": 3365
+    },
+    {
+     "part": 2,
+     "dev": "ब्रह्मणस्त्रिविधः स्मृतः",
+     "ia": "brahmaṇas tri-vidhaḥ smṛtaḥ",
+     "ms": 3489
+    },
+    {
+     "part": 3,
+     "dev": "ब्राह्मणास्तेन वेदाश्च",
+     "ia": "brāhmaṇās tena vedāś ca",
+     "ms": 4200
+    },
+    {
+     "part": 4,
+     "dev": "यज्ञाश्च विहिताः पुरा",
+     "ia": "yajñāś ca vihitāḥ purā",
+     "ms": 3338
+    }
+   ],
+   "whole_ms": 14526,
+   "speaker": []
+  },
+  {
+   "ref": "17.24",
+   "sort": 23,
+   "sanskrit": "तस्माद् ॐ इत्युदाहृत्य यज्ञदानतपःक्रियाः ।\nप्रवर्तन्ते विधानोक्ताः सततं ब्रह्मवादिनाम् ॥",
+   "transliteration": "tasmād oṁ ity udāhṛtya yajña-dāna-tapaḥ-kriyāḥ\npravartante vidhānoktāḥ satataṁ brahma-vādinām",
+   "translation": "Therefore, transcendentalists undertaking performances of sacrifice, charity and penance in accordance with scriptural regulations begin always with oṁ, to attain the Supreme.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "तस्माद् ॐ इत्युदाहृत्य",
+     "ia": "tasmād oṁ ity udāhṛtya",
+     "ms": 3574
+    },
+    {
+     "part": 2,
+     "dev": "यज्ञदानतपःक्रियाः",
+     "ia": "yajña-dāna-tapaḥ-kriyāḥ",
+     "ms": 3800
+    },
+    {
+     "part": 3,
+     "dev": "प्रवर्तन्ते विधानोक्ताः",
+     "ia": "pravartante vidhānoktāḥ",
+     "ms": 4090
+    },
+    {
+     "part": 4,
+     "dev": "सततं ब्रह्मवादिनाम्",
+     "ia": "satataṁ brahma-vādinām",
+     "ms": 2453
+    }
+   ],
+   "whole_ms": 14157,
+   "speaker": []
+  },
+  {
+   "ref": "17.25",
+   "sort": 24,
+   "sanskrit": "तदित्यनभिसन्धाय फलं यज्ञतपःक्रियाः ।\nदानक्रियाश्च विविधाः क्रियन्ते मोक्षकाङ्क्षिभिः ॥",
+   "transliteration": "tad ity anabhisandhāya phalaṁ yajña-tapaḥ-kriyāḥ\ndāna-kriyāś ca vividhāḥ kriyante mokṣa-kāṅkṣibhiḥ",
+   "translation": "Without desiring fruitive results, one should perform various kinds of sacrifice, penance and charity with the word tat. The purpose of such transcendental activities is to get free from material entanglement.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "तदित्यनभिसन्धाय",
+     "ia": "tad ity anabhisandhāya",
+     "ms": 3115
+    },
+    {
+     "part": 2,
+     "dev": "फलं यज्ञतपःक्रियाः",
+     "ia": "phalaṁ yajña-tapaḥ-kriyāḥ",
+     "ms": 3989
+    },
+    {
+     "part": 3,
+     "dev": "दानक्रियाश्च विविधाः",
+     "ia": "dāna-kriyāś ca vividhāḥ",
+     "ms": 4070
+    },
+    {
+     "part": 4,
+     "dev": "क्रियन्ते मोक्षकाङ्क्षिभिः",
+     "ia": "kriyante mokṣa-kāṅkṣibhiḥ",
+     "ms": 2835
+    }
+   ],
+   "whole_ms": 14280,
+   "speaker": []
+  },
+  {
+   "ref": "17.26-27",
+   "sort": 25,
+   "sanskrit": "सद्भावे साधुभावे च सदित्येतत्प्रयुज्यते ।\nप्रशस्ते कर्मणि तथा सच्छब्दः पार्थ युज्यते ॥\nयज्ञे तपसि दाने च स्थितिः सदिति चोच्यते ।\nकर्म चैव तदर्थीयं सदित्येवाभिधीयते ॥",
+   "transliteration": "sad-bhāve sādhu-bhāve ca sad ity etat prayujyate\npraśaste karmaṇi tathā sac-chabdaḥ pārtha yujyate\nyajñe tapasi dāne ca sthitiḥ sad iti cocyate\nkarma caiva tad-arthīyaṁ sad ity evābhidhīyate",
+   "translation": "The Absolute Truth is the objective of devotional sacrifice, and it is indicated by the word sat. The performer of such sacrifice is also called sat, as are all works of sacrifice, penance and charity which, true to the absolute nature, are performed to please the Supreme Person, O son of Pṛthā.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "सद्भावे साधुभावे च सदित्येतत्प्रयुज्यते",
+     "ia": "sad-bhāve sādhu-bhāve ca sad ity etat prayujyate",
+     "ms": 7515
+    },
+    {
+     "part": 2,
+     "dev": "प्रशस्ते कर्मणि तथा सच्छब्दः पार्थ युज्यते",
+     "ia": "praśaste karmaṇi tathā sac-chabdaḥ pārtha yujyate",
+     "ms": 7260
+    },
+    {
+     "part": 3,
+     "dev": "यज्ञे तपसि दाने च स्थितिः सदिति चोच्यते",
+     "ia": "yajñe tapasi dāne ca sthitiḥ sad iti cocyate",
+     "ms": 6789
+    },
+    {
+     "part": 4,
+     "dev": "कर्म चैव तदर्थीयं सदित्येवाभिधीयते",
+     "ia": "karma caiva tad-arthīyaṁ sad ity evābhidhīyate",
+     "ms": 6490
+    }
+   ],
+   "whole_ms": 28467,
+   "speaker": []
+  },
+  {
+   "ref": "17.28",
+   "sort": 26,
+   "sanskrit": "अश्रद्धया हुतं दत्तं तपस्तप्तं कृतं च यत् ।\nअसदित्युच्यते पार्थ न च तत्प्रेत्य नो इह ॥",
+   "transliteration": "aśraddhayā hutaṁ dattaṁ tapas taptaṁ kṛtaṁ ca yat\nasad ity ucyate pārtha na ca tat pretya no iha",
+   "translation": "Anything done as sacrifice, charity or penance without faith in the Supreme, O son of Pṛthā, is impermanent. It is called asat and is useless both in this life and the next.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अश्रद्धया हुतं दत्तं",
+     "ia": "aśraddhayā hutaṁ dattaṁ",
+     "ms": 3225
+    },
+    {
+     "part": 2,
+     "dev": "तपस्तप्तं कृतं च यत्",
+     "ia": "tapas taptaṁ kṛtaṁ ca yat",
+     "ms": 3460
+    },
+    {
+     "part": 3,
+     "dev": "असदित्युच्यते पार्थ",
+     "ia": "asad ity ucyate pārtha",
+     "ms": 3539
+    },
+    {
+     "part": 4,
+     "dev": "न च तत्प्रेत्य नो इह",
+     "ia": "na ca tat pretya no iha",
+     "ms": 2771
+    }
+   ],
+   "whole_ms": 13194,
+   "speaker": []
+  }
+ ]
+}
