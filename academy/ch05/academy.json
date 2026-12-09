@@ -1,0 +1,957 @@
+{
+ "scripture": "BG",
+ "chapter": 5,
+ "audio_base": "https://raw.githubusercontent.com/ratikantadas/gita-daily/reels/academy/ch05",
+ "reciter": "Swami Brahmananda",
+ "verses": [
+  {
+   "ref": "5.1",
+   "sort": 1,
+   "sanskrit": "अर्जुन उवाच\nसन्न्यासं कर्मणां कृष्ण पुनर्योगं च शंससि ।\nयच्छ्रेय एतयोरेकं तन्मे ब्रूहि सुनिश्चितम् ॥",
+   "transliteration": "arjuna uvāca\nsannyāsaṁ karmaṇāṁ kṛṣṇa punar yogaṁ ca śaṁsasi\nyac chreya etayor ekaṁ tan me brūhi su-niścitam",
+   "translation": "Arjuna said: O Kṛṣṇa, first of all You ask me to renounce work, and then again You recommend work with devotion. Now will You kindly tell me definitely which of the two is more beneficial?",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "सन्न्यासं कर्मणां कृष्ण",
+     "ia": "sannyāsaṁ karmaṇāṁ kṛṣṇa",
+     "ms": 3730
+    },
+    {
+     "part": 2,
+     "dev": "पुनर्योगं च शंससि",
+     "ia": "punar yogaṁ ca śaṁsasi",
+     "ms": 3289
+    },
+    {
+     "part": 3,
+     "dev": "यच्छ्रेय एतयोरेकं",
+     "ia": "yac chreya etayor ekaṁ",
+     "ms": 3590
+    },
+    {
+     "part": 4,
+     "dev": "तन्मे ब्रूहि सुनिश्चितम्",
+     "ia": "tan me brūhi su-niścitam",
+     "ms": 2935
+    }
+   ],
+   "whole_ms": 16641,
+   "speaker": [
+    "arjuna uvāca"
+   ]
+  },
+  {
+   "ref": "5.2",
+   "sort": 2,
+   "sanskrit": "श्रीभगवानुवाच\nसन्न्यासः कर्मयोगश्च निःश्रेयसकरावुभौ ।\nतयोस्तु कर्मसन्न्यासात्कर्मयोगो विशिष्यते ॥",
+   "transliteration": "śrī-bhagavān uvāca\nsannyāsaḥ karma-yogaś ca niḥśreyasa-karāv ubhau\ntayos tu karma-sannyāsāt karma-yogo viśiṣyate",
+   "translation": "The Personality of Godhead replied: The renunciation of work and work in devotion are both good for liberation. But, of the two, work in devotional service is better than renunciation of work.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "सन्न्यासः कर्मयोगश्च",
+     "ia": "sannyāsaḥ karma-yogaś ca",
+     "ms": 3660
+    },
+    {
+     "part": 2,
+     "dev": "निःश्रेयसकरावुभौ",
+     "ia": "niḥśreyasa-karāv ubhau",
+     "ms": 3359
+    },
+    {
+     "part": 3,
+     "dev": "तयोस्तु कर्मसन्न्यासात्कर्मयोगो",
+     "ia": "tayos tu karma-sannyāsāt",
+     "ms": 2960
+    },
+    {
+     "part": 4,
+     "dev": "विशिष्यते",
+     "ia": "karma-yogo viśiṣyate",
+     "ms": 2719
+    }
+   ],
+   "whole_ms": 16939,
+   "speaker": [
+    "śrī-bhagavān uvāca"
+   ]
+  },
+  {
+   "ref": "5.3",
+   "sort": 3,
+   "sanskrit": "ज्ञेयः स नित्यसन्न्यासी यो न द्वेष्टि न काङ्क्षति ।\nनिर्द्वन्द्वो हि महाबाहो सुखं बन्धात्प्रमुच्यते ॥",
+   "transliteration": "jñeyaḥ sa nitya-sannyāsī yo na dveṣṭi na kāṅkṣati\nnirdvandvo hi mahā-bāho sukhaṁ bandhāt pramucyate",
+   "translation": "One who neither hates nor desires the fruits of his activities is known to be always renounced. Such a person, free from all dualities, easily overcomes material bondage and is completely liberated, O mighty-armed Arjuna.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "ज्ञेयः स नित्यसन्न्यासी",
+     "ia": "jñeyaḥ sa nitya-sannyāsī",
+     "ms": 3445
+    },
+    {
+     "part": 2,
+     "dev": "यो न द्वेष्टि न काङ्क्षति",
+     "ia": "yo na dveṣṭi na kāṅkṣati",
+     "ms": 3610
+    },
+    {
+     "part": 3,
+     "dev": "निर्द्वन्द्वो हि महाबाहो",
+     "ia": "nirdvandvo hi mahā-bāho",
+     "ms": 3510
+    },
+    {
+     "part": 4,
+     "dev": "सुखं बन्धात्प्रमुच्यते",
+     "ia": "sukhaṁ bandhāt pramucyate",
+     "ms": 2491
+    }
+   ],
+   "whole_ms": 13213,
+   "speaker": []
+  },
+  {
+   "ref": "5.4",
+   "sort": 4,
+   "sanskrit": "सांख्ययोगौ पृथग्बालाः प्रवदन्ति न पण्डिताः ।\nएकमप्यास्थितः सम्यगुभयोर्विन्दते फलम् ॥",
+   "transliteration": "sāṅkhya-yogau pṛthag bālāḥ pravadanti na paṇḍitāḥ\nekam apy āsthitaḥ samyag ubhayor vindate phalam",
+   "translation": "Only the ignorant speak of devotional service [karma-yoga] as being different from the analytical study of the material world [Sāṅkhya]. Those who are actually learned say that he who applies himself well to one of these paths achieves the results of both.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "सांख्ययोगौ पृथग्बालाः",
+     "ia": "sāṅkhya-yogau pṛthag bālāḥ",
+     "ms": 3845
+    },
+    {
+     "part": 2,
+     "dev": "प्रवदन्ति न पण्डिताः",
+     "ia": "pravadanti na paṇḍitāḥ",
+     "ms": 3490
+    },
+    {
+     "part": 3,
+     "dev": "एकमप्यास्थितः",
+     "ia": "ekam apy āsthitaḥ samyag",
+     "ms": 2559
+    },
+    {
+     "part": 4,
+     "dev": "सम्यगुभयोर्विन्दते फलम्",
+     "ia": "ubhayor vindate phalam",
+     "ms": 2317
+    }
+   ],
+   "whole_ms": 12385,
+   "speaker": []
+  },
+  {
+   "ref": "5.5",
+   "sort": 5,
+   "sanskrit": "यत्सांख्यैः प्राप्यते स्थानं तद्योगैरपि गम्यते ।\nएकं सांख्यं च योगं च यः पश्यति स पश्यति ॥",
+   "transliteration": "yat sāṅkhyaiḥ prāpyate sthānaṁ tad yogair api gamyate\nekaṁ sāṅkhyaṁ ca yogaṁ ca yaḥ paśyati sa paśyati",
+   "translation": "One who knows that the position reached by means of analytical study can also be attained by devotional service, and who therefore sees analytical study and devotional service to be on the same level, sees things as they are.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यत्सांख्यैः प्राप्यते स्थानं",
+     "ia": "yat sāṅkhyaiḥ prāpyate sthānaṁ",
+     "ms": 3935
+    },
+    {
+     "part": 2,
+     "dev": "तद्योगैरपि गम्यते",
+     "ia": "tad yogair api gamyate",
+     "ms": 3339
+    },
+    {
+     "part": 3,
+     "dev": "एकं सांख्यं च योगं च",
+     "ia": "ekaṁ sāṅkhyaṁ ca yogaṁ ca",
+     "ms": 3740
+    },
+    {
+     "part": 4,
+     "dev": "यः पश्यति स पश्यति",
+     "ia": "yaḥ paśyati sa paśyati",
+     "ms": 2319
+    }
+   ],
+   "whole_ms": 13548,
+   "speaker": []
+  },
+  {
+   "ref": "5.6",
+   "sort": 6,
+   "sanskrit": "सन्न्यासस्तु महाबाहो दुःखमाप्तुमयोगतः ।\nयोगयुक्तो मुनिर्ब्रह्म न चिरेणाधिगच्छति ॥",
+   "transliteration": "sannyāsas tu mahā-bāho duḥkham āptum ayogataḥ\nyoga-yukto munir brahma na cireṇādhigacchati",
+   "translation": "Merely renouncing all activities yet not engaging in the devotional service of the Lord cannot make one happy. But a thoughtful person engaged in devotional service can achieve the Supreme without delay.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "सन्न्यासस्तु महाबाहो",
+     "ia": "sannyāsas tu mahā-bāho",
+     "ms": 2904
+    },
+    {
+     "part": 2,
+     "dev": "दुःखमाप्तुमयोगतः",
+     "ia": "duḥkham āptum ayogataḥ",
+     "ms": 3420
+    },
+    {
+     "part": 3,
+     "dev": "योगयुक्तो मुनिर्ब्रह्म",
+     "ia": "yoga-yukto munir brahma",
+     "ms": 3430
+    },
+    {
+     "part": 4,
+     "dev": "न चिरेणाधिगच्छति",
+     "ia": "na cireṇādhigacchati",
+     "ms": 2877
+    }
+   ],
+   "whole_ms": 12784,
+   "speaker": []
+  },
+  {
+   "ref": "5.7",
+   "sort": 7,
+   "sanskrit": "योगयुक्तो विशुद्धात्मा विजितात्मा जितेन्द्रियः ।\nसर्वभूतात्मभूतात्मा कुर्वन्नपि न लिप्यते ॥",
+   "transliteration": "yoga-yukto viśuddhātmā vijitātmā jitendriyaḥ\nsarva-bhūtātma-bhūtātmā kurvann api na lipyate",
+   "translation": "One who works in devotion, who is a pure soul, and who controls his mind and senses is dear to everyone, and everyone is dear to him. Though always working, such a man is never entangled.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "योगयुक्तो विशुद्धात्मा",
+     "ia": "yoga-yukto viśuddhātmā",
+     "ms": 3435
+    },
+    {
+     "part": 2,
+     "dev": "विजितात्मा जितेन्द्रियः",
+     "ia": "vijitātmā jitendriyaḥ",
+     "ms": 3620
+    },
+    {
+     "part": 3,
+     "dev": "सर्वभूतात्मभूतात्मा",
+     "ia": "sarva-bhūtātma-bhūtātmā",
+     "ms": 3910
+    },
+    {
+     "part": 4,
+     "dev": "कुर्वन्नपि न लिप्यते",
+     "ia": "kurvann api na lipyate",
+     "ms": 2158
+    }
+   ],
+   "whole_ms": 13285,
+   "speaker": []
+  },
+  {
+   "ref": "5.8-9",
+   "sort": 8,
+   "sanskrit": "नैव किञ्चित्करोमीति युक्तो मन्येत तत्त्ववित् ।\nपश्यञ्शृण्वन्स्पृशञ्जिघ्रन्नश्नन्गच्छन्स्वपन्श्वसन् ॥\nप्रलपन्विसृजन्गृह्णन्नुन्मिषन्निमिषन्नपि ।\nइन्द्रियाणीन्द्रियार्थेषु वर्तन्त इति धारयन् ॥",
+   "transliteration": "naiva kiñcit karomīti yukto manyeta tattva-vit\npaśyañ śṛṇvan spṛśañ jighrann aśnan gacchan svapañ śvasan\npralapan visṛjan gṛhṇann unmiṣan nimiṣann api\nindriyāṇīndriyārtheṣu vartanta iti dhārayan",
+   "translation": "A person in the divine consciousness always knows within himself that he actually does nothing at all, because while engaged in seeing, hearing, touching, smelling, eating, moving about, sleeping, breathing, speaking, evacuating, receiving, or opening or closing his eyes, he always knows that only the material senses are engaged with their objects and that he is aloof from them.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "नैव किञ्चित्करोमीति युक्तो मन्येत तत्त्ववित्",
+     "ia": "naiva kiñcit karomīti yukto manyeta tattva-vit",
+     "ms": 6995
+    },
+    {
+     "part": 2,
+     "dev": "पश्यञ्शृण्वन्स्पृशञ्जिघ्रन्नश्नन्गच्छन्स्वपन्श्वसन्",
+     "ia": "paśyañ śṛṇvan spṛśañ jighrann aśnan gacchan svapañ śvasan",
+     "ms": 6020
+    },
+    {
+     "part": 3,
+     "dev": "प्रलपन्विसृजन्गृह्णन्नुन्मिषन्निमिषन्नपि",
+     "ia": "pralapan visṛjan gṛhṇann unmiṣan nimiṣann api",
+     "ms": 5280
+    },
+    {
+     "part": 4,
+     "dev": "इन्द्रियाणीन्द्रियार्थेषु वर्तन्त इति धारयन्",
+     "ia": "indriyāṇīndriyārtheṣu vartanta iti dhārayan",
+     "ms": 6632
+    }
+   ],
+   "whole_ms": 25396,
+   "speaker": []
+  },
+  {
+   "ref": "5.10",
+   "sort": 9,
+   "sanskrit": "ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः ।\nलिप्यते न स पापेन पद्मपत्रमिवाम्भसा ॥",
+   "transliteration": "brahmaṇy ādhāya karmāṇi saṅgaṁ tyaktvā karoti yaḥ\nlipyate na sa pāpena padma-patram ivāmbhasā",
+   "translation": "One who performs his duty without attachment, surrendering the results unto the Supreme Lord, is unaffected by sinful action, as the lotus leaf is untouched by water.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "ब्रह्मण्याधाय कर्माणि",
+     "ia": "brahmaṇy ādhāya karmāṇi",
+     "ms": 3594
+    },
+    {
+     "part": 2,
+     "dev": "सङ्गं त्यक्त्वा करोति यः",
+     "ia": "saṅgaṁ tyaktvā karoti yaḥ",
+     "ms": 3680
+    },
+    {
+     "part": 3,
+     "dev": "लिप्यते न स पापेन",
+     "ia": "lipyate na sa pāpena",
+     "ms": 3449
+    },
+    {
+     "part": 4,
+     "dev": "पद्मपत्रमिवाम्भसा",
+     "ia": "padma-patram ivāmbhasā",
+     "ms": 2431
+    }
+   ],
+   "whole_ms": 13272,
+   "speaker": []
+  },
+  {
+   "ref": "5.11",
+   "sort": 10,
+   "sanskrit": "कायेन मनसा बुद्ध्या केवलैरिन्द्रियैरपि ।\nयोगिनः कर्म कुर्वन्ति सङ्गं त्यक्त्वात्मशुद्धये ॥",
+   "transliteration": "kāyena manasā buddhyā kevalair indriyair api\nyoginaḥ karma kurvanti saṅgaṁ tyaktvātma-śuddhaye",
+   "translation": "The yogīs, abandoning attachment, act with body, mind, and intelligence, and even with the senses, only for the purpose of purification.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "कायेन मनसा बुद्ध्या",
+     "ia": "kāyena manasā buddhyā",
+     "ms": 3175
+    },
+    {
+     "part": 2,
+     "dev": "केवलैरिन्द्रियैरपि",
+     "ia": "kevalair indriyair api",
+     "ms": 3330
+    },
+    {
+     "part": 3,
+     "dev": "योगिनः कर्म कुर्वन्ति",
+     "ia": "yoginaḥ karma kurvanti",
+     "ms": 3550
+    },
+    {
+     "part": 4,
+     "dev": "सङ्गं त्यक्त्वात्मशुद्धये",
+     "ia": "saṅgaṁ tyaktvātma-śuddhaye",
+     "ms": 3251
+    }
+   ],
+   "whole_ms": 13593,
+   "speaker": []
+  },
+  {
+   "ref": "5.12",
+   "sort": 11,
+   "sanskrit": "युक्तः कर्मफलं त्यक्त्वा शान्तिमाप्नोति नैष्ठिकीम् ।\nअयुक्तः कामकारेण फले सक्तो निबध्यते ॥",
+   "transliteration": "yuktaḥ karma-phalaṁ tyaktvā śāntim āpnoti naiṣṭhikīm\nayuktaḥ kāma-kāreṇa phale sakto nibadhyate",
+   "translation": "The steadily devoted soul attains unadulterated peace because he offers the result of all activities to Me, whereas a person who is not in union with the Divine, who is greedy for the fruits of his labor, becomes entangled.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "युक्तः कर्मफलं त्यक्त्वा",
+     "ia": "yuktaḥ karma-phalaṁ tyaktvā",
+     "ms": 3710
+    },
+    {
+     "part": 2,
+     "dev": "शान्तिमाप्नोति नैष्ठिकीम्",
+     "ia": "śāntim āpnoti naiṣṭhikīm",
+     "ms": 3810
+    },
+    {
+     "part": 3,
+     "dev": "अयुक्तः कामकारेण",
+     "ia": "ayuktaḥ kāma-kāreṇa",
+     "ms": 3320
+    },
+    {
+     "part": 4,
+     "dev": "फले सक्तो निबध्यते",
+     "ia": "phale sakto nibadhyate",
+     "ms": 3028
+    }
+   ],
+   "whole_ms": 13956,
+   "speaker": []
+  },
+  {
+   "ref": "5.13",
+   "sort": 12,
+   "sanskrit": "सर्वकर्माणि मनसा सन्न्यस्यास्ते सुखं वशी ।\nनवद्वारे पुरे देही नैव कुर्वन्न कारयन् ॥",
+   "transliteration": "sarva-karmāṇi manasā sannyasyāste sukhaṁ vaśī\nnava-dvāre pure dehī naiva kurvan na kārayan",
+   "translation": "When the embodied living being controls his nature and mentally renounces all actions, he resides happily in the city of nine gates [the material body], neither working nor causing work to be done.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "सर्वकर्माणि मनसा",
+     "ia": "sarva-karmāṇi manasā",
+     "ms": 2975
+    },
+    {
+     "part": 2,
+     "dev": "सन्न्यस्यास्ते सुखं वशी",
+     "ia": "sannyasyāste sukhaṁ vaśī",
+     "ms": 3830
+    },
+    {
+     "part": 3,
+     "dev": "नवद्वारे पुरे देही",
+     "ia": "nava-dvāre pure dehī",
+     "ms": 3580
+    },
+    {
+     "part": 4,
+     "dev": "नैव कुर्वन्न कारयन्",
+     "ia": "naiva kurvan na kārayan",
+     "ms": 2891
+    }
+   ],
+   "whole_ms": 13393,
+   "speaker": []
+  },
+  {
+   "ref": "5.14",
+   "sort": 13,
+   "sanskrit": "न कर्तृत्वं न कर्माणि लोकस्य सृजति प्रभुः ।\nन कर्मफलसंयोगं स्वभावस्तु प्रवर्तते ॥",
+   "transliteration": "na kartṛtvaṁ na karmāṇi lokasya sṛjati prabhuḥ\nna karma-phala-saṁyogaṁ svabhāvas tu pravartate",
+   "translation": "The embodied spirit, master of the city of his body, does not create activities, nor does he induce people to act, nor does he create the fruits of action. All this is enacted by the modes of material nature.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "न कर्तृत्वं न कर्माणि",
+     "ia": "na kartṛtvaṁ na karmāṇi",
+     "ms": 3265
+    },
+    {
+     "part": 2,
+     "dev": "लोकस्य सृजति प्रभुः",
+     "ia": "lokasya sṛjati prabhuḥ",
+     "ms": 3380
+    },
+    {
+     "part": 3,
+     "dev": "न कर्मफलसंयोगं",
+     "ia": "na karma-phala-saṁyogaṁ",
+     "ms": 3169
+    },
+    {
+     "part": 4,
+     "dev": "स्वभावस्तु प्रवर्तते",
+     "ia": "svabhāvas tu pravartate",
+     "ms": 2918
+    }
+   ],
+   "whole_ms": 12907,
+   "speaker": []
+  },
+  {
+   "ref": "5.15",
+   "sort": 14,
+   "sanskrit": "नादत्ते कस्यचित्पापं न चैव सुकृतं विभुः ।\nअज्ञानेनावृतं ज्ञानं तेन मुह्यन्ति जन्तवः ॥",
+   "transliteration": "nādatte kasyacit pāpaṁ na caiva sukṛtaṁ vibhuḥ\najñānenāvṛtaṁ jñānaṁ tena muhyanti jantavaḥ",
+   "translation": "Nor does the Supreme Lord assume anyone’s sinful or pious activities. Embodied beings, however, are bewildered because of the ignorance which covers their real knowledge.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "नादत्ते कस्यचित्पापं",
+     "ia": "nādatte kasyacit pāpaṁ",
+     "ms": 4279
+    },
+    {
+     "part": 2,
+     "dev": "न चैव सुकृतं विभुः",
+     "ia": "na caiva sukṛtaṁ vibhuḥ",
+     "ms": 3130
+    },
+    {
+     "part": 3,
+     "dev": "अज्ञानेनावृतं ज्ञानं",
+     "ia": "ajñānenāvṛtaṁ jñānaṁ",
+     "ms": 3790
+    },
+    {
+     "part": 4,
+     "dev": "तेन मुह्यन्ति जन्तवः",
+     "ia": "tena muhyanti jantavaḥ",
+     "ms": 2654
+    }
+   ],
+   "whole_ms": 13990,
+   "speaker": []
+  },
+  {
+   "ref": "5.16",
+   "sort": 15,
+   "sanskrit": "ज्ञानेन तु तदज्ञानं येषां नाशितमात्मनः ।\nतेषामादित्यवज्ज्ञानं प्रकाशयति तत्परम् ॥",
+   "transliteration": "jñānena tu tad ajñānaṁ yeṣāṁ nāśitam ātmanaḥ\nteṣām āditya-vaj jñānaṁ prakāśayati tat param",
+   "translation": "When, however, one is enlightened with the knowledge by which nescience is destroyed, then his knowledge reveals everything, as the sun lights up everything in the daytime.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "ज्ञानेन तु तदज्ञानं",
+     "ia": "jñānena tu tad ajñānaṁ",
+     "ms": 4210
+    },
+    {
+     "part": 2,
+     "dev": "येषां नाशितमात्मनः",
+     "ia": "yeṣāṁ nāśitam ātmanaḥ",
+     "ms": 3930
+    },
+    {
+     "part": 3,
+     "dev": "तेषामादित्यवज्ज्ञानं",
+     "ia": "teṣām āditya-vaj jñānaṁ",
+     "ms": 3530
+    },
+    {
+     "part": 4,
+     "dev": "प्रकाशयति तत्परम्",
+     "ia": "prakāśayati tat param",
+     "ms": 2213
+    }
+   ],
+   "whole_ms": 13988,
+   "speaker": []
+  },
+  {
+   "ref": "5.17",
+   "sort": 16,
+   "sanskrit": "तद्बुद्धयस्तदात्मानस्तन्निष्ठास्तत्परायणाः ।\nगच्छन्त्यपुनरावृत्तिं ज्ञाननिर्धूतकल्मषाः ॥",
+   "transliteration": "tad-buddhayas tad-ātmānas tan-niṣṭhās tat-parāyaṇāḥ\ngacchanty apunar-āvṛttiṁ jñāna-nirdhūta-kalmaṣāḥ",
+   "translation": "When one’s intelligence, mind, faith and refuge are all fixed in the Supreme, then one becomes fully cleansed of misgivings through complete knowledge and thus proceeds straight on the path of liberation.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "तद्बुद्धयस्तदात्मानस्",
+     "ia": "tad-buddhayas tad-ātmānas",
+     "ms": 3165
+    },
+    {
+     "part": 2,
+     "dev": "तन्निष्ठास्तत्परायणाः",
+     "ia": "tan-niṣṭhās tat-parāyaṇāḥ",
+     "ms": 3580
+    },
+    {
+     "part": 3,
+     "dev": "गच्छन्त्यपुनरावृत्तिं",
+     "ia": "gacchanty apunar-āvṛttiṁ",
+     "ms": 3349
+    },
+    {
+     "part": 4,
+     "dev": "ज्ञाननिर्धूतकल्मषाः",
+     "ia": "jñāna-nirdhūta-kalmaṣāḥ",
+     "ms": 3648
+    }
+   ],
+   "whole_ms": 13966,
+   "speaker": []
+  },
+  {
+   "ref": "5.18",
+   "sort": 17,
+   "sanskrit": "विद्याविनयसम्पन्ने ब्राह्मणे गवि हस्तिनि ।\nशुनि चैव श्वपाके च पण्डिताः समदर्शिनः ॥",
+   "transliteration": "vidyā-vinaya-sampanne brāhmaṇe gavi hastini\nśuni caiva śva-pāke ca paṇḍitāḥ sama-darśinaḥ",
+   "translation": "The humble sages, by virtue of true knowledge, see with equal vision a learned and gentle brāhmaṇa, a cow, an elephant, a dog and a dog-eater [outcaste].",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "विद्याविनयसम्पन्ने",
+     "ia": "vidyā-vinaya-sampanne",
+     "ms": 3035
+    },
+    {
+     "part": 2,
+     "dev": "ब्राह्मणे गवि हस्तिनि",
+     "ia": "brāhmaṇe gavi hastini",
+     "ms": 3400
+    },
+    {
+     "part": 3,
+     "dev": "शुनि चैव श्वपाके च",
+     "ia": "śuni caiva śva-pāke ca",
+     "ms": 3249
+    },
+    {
+     "part": 4,
+     "dev": "पण्डिताः समदर्शिनः",
+     "ia": "paṇḍitāḥ sama-darśinaḥ",
+     "ms": 2554
+    }
+   ],
+   "whole_ms": 12379,
+   "speaker": []
+  },
+  {
+   "ref": "5.19",
+   "sort": 18,
+   "sanskrit": "इहैव तैर्जितः सर्गो येषां साम्ये स्थितं मनः ।\nनिर्दोषं हि समं ब्रह्म तस्माद्ब्रह्मणि ते स्थिताः ॥",
+   "transliteration": "ihaiva tair jitaḥ sargo yeṣāṁ sāmye sthitaṁ manaḥ\nnirdoṣaṁ hi samaṁ brahma tasmād brahmaṇi te sthitāḥ",
+   "translation": "Those whose minds are established in sameness and equanimity have already conquered the conditions of birth and death. They are flawless like Brahman, and thus they are already situated in Brahman.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "इहैव तैर्जितः सर्गो",
+     "ia": "ihaiva tair jitaḥ sargo",
+     "ms": 3085
+    },
+    {
+     "part": 2,
+     "dev": "येषां साम्ये स्थितं मनः",
+     "ia": "yeṣāṁ sāmye sthitaṁ manaḥ",
+     "ms": 4160
+    },
+    {
+     "part": 3,
+     "dev": "निर्दोषं हि समं ब्रह्म",
+     "ia": "nirdoṣaṁ hi samaṁ brahma",
+     "ms": 3409
+    },
+    {
+     "part": 4,
+     "dev": "तस्माद्ब्रह्मणि ते स्थिताः",
+     "ia": "tasmād brahmaṇi te sthitāḥ",
+     "ms": 3750
+    }
+   ],
+   "whole_ms": 14651,
+   "speaker": []
+  },
+  {
+   "ref": "5.20",
+   "sort": 19,
+   "sanskrit": "न प्रहृष्येत्प्रियं प्राप्य नोद्विजेत्प्राप्य चाप्रियम् ।\nस्थिरबुद्धिरसम्मूढो ब्रह्मविद्ब्रह्मणि स्थितः ॥",
+   "transliteration": "na prahṛṣyet priyaṁ prāpya nodvijet prāpya cāpriyam\nsthira-buddhir asammūḍho brahma-vid brahmaṇi sthitaḥ",
+   "translation": "A person who neither rejoices upon achieving something pleasant nor laments upon obtaining something unpleasant, who is self-intelligent, who is unbewildered, and who knows the science of God, is already situated in transcendence.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "न प्रहृष्येत्प्रियं प्राप्य",
+     "ia": "na prahṛṣyet priyaṁ prāpya",
+     "ms": 3375
+    },
+    {
+     "part": 2,
+     "dev": "नोद्विजेत्प्राप्य चाप्रियम्",
+     "ia": "nodvijet prāpya cāpriyam",
+     "ms": 3640
+    },
+    {
+     "part": 3,
+     "dev": "स्थिरबुद्धिरसम्मूढो",
+     "ia": "sthira-buddhir asammūḍho",
+     "ms": 3170
+    },
+    {
+     "part": 4,
+     "dev": "ब्रह्मविद्ब्रह्मणि स्थितः",
+     "ia": "brahma-vid brahmaṇi sthitaḥ",
+     "ms": 3015
+    }
+   ],
+   "whole_ms": 13261,
+   "speaker": []
+  },
+  {
+   "ref": "5.21",
+   "sort": 20,
+   "sanskrit": "बाह्यस्पर्शेष्वसक्तात्मा विन्दत्यात्मनि यत्सुखम् ।\nस ब्रह्मयोगयुक्तात्मा सुखमक्षयमश्नुते ॥",
+   "transliteration": "bāhya-sparśeṣv asaktātmā vindaty ātmani yat sukham\nsa brahma-yoga-yuktātmā sukham akṣayam aśnute",
+   "translation": "Such a liberated person is not attracted to material sense pleasure but is always in trance, enjoying the pleasure within. In this way the self-realized person enjoys unlimited happiness, for he concentrates on the Supreme.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "बाह्यस्पर्शेष्वसक्तात्मा",
+     "ia": "bāhya-sparśeṣv asaktātmā",
+     "ms": 3785
+    },
+    {
+     "part": 2,
+     "dev": "विन्दत्यात्मनि यत्सुखम्",
+     "ia": "vindaty ātmani yat sukham",
+     "ms": 3390
+    },
+    {
+     "part": 3,
+     "dev": "स ब्रह्मयोगयुक्तात्मा",
+     "ia": "sa brahma-yoga-yuktātmā",
+     "ms": 3530
+    },
+    {
+     "part": 4,
+     "dev": "सुखमक्षयमश्नुते",
+     "ia": "sukham akṣayam aśnute",
+     "ms": 2700
+    }
+   ],
+   "whole_ms": 13470,
+   "speaker": []
+  },
+  {
+   "ref": "5.22",
+   "sort": 21,
+   "sanskrit": "ये हि संस्पर्शजा भोगा दुःखयोनय एव ते ।\nआद्यन्तवन्तः कौन्तेय न तेषु रमते बुधः ॥",
+   "transliteration": "ye hi saṁsparśa-jā bhogā duḥkha-yonaya eva te\nādy-antavantaḥ kaunteya na teṣu ramate budhaḥ",
+   "translation": "An intelligent person does not take part in pleasures which are due to contact with the material senses. O son of Kuntī, such pleasures are the sources of misery and have a beginning and an end, and so an intelligent person does not delight in them.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "ये हि संस्पर्शजा भोगा",
+     "ia": "ye hi saṁsparśa-jā bhogā",
+     "ms": 3435
+    },
+    {
+     "part": 2,
+     "dev": "दुःखयोनय एव ते",
+     "ia": "duḥkha-yonaya eva te",
+     "ms": 3350
+    },
+    {
+     "part": 3,
+     "dev": "आद्यन्तवन्तः कौन्तेय",
+     "ia": "ādy-antavantaḥ kaunteya",
+     "ms": 3590
+    },
+    {
+     "part": 4,
+     "dev": "न तेषु रमते बुधः",
+     "ia": "na teṣu ramate budhaḥ",
+     "ms": 2772
+    }
+   ],
+   "whole_ms": 13275,
+   "speaker": []
+  },
+  {
+   "ref": "5.23",
+   "sort": 22,
+   "sanskrit": "शक्नोतीहैव यः सोढुं प्राक्शरीरविमोक्षणात् ।\nकामक्रोधोद्भवं वेगं स युक्तः स सुखी नरः ॥",
+   "transliteration": "śaknotīhaiva yaḥ soḍhuṁ prāk śarīra-vimokṣaṇāt\nkāma-krodhodbhavaṁ vegaṁ sa yuktaḥ sa sukhī naraḥ",
+   "translation": "Before giving up this present body, if one is able to tolerate the urges of the material senses and check the force of desire and anger, he is well situated and is happy in this world.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "शक्नोतीहैव यः सोढुं",
+     "ia": "śaknotīhaiva yaḥ soḍhuṁ",
+     "ms": 4310
+    },
+    {
+     "part": 2,
+     "dev": "प्राक्शरीरविमोक्षणात्",
+     "ia": "prāk śarīra-vimokṣaṇāt",
+     "ms": 3780
+    },
+    {
+     "part": 3,
+     "dev": "कामक्रोधोद्भवं वेगं",
+     "ia": "kāma-krodhodbhavaṁ vegaṁ",
+     "ms": 3650
+    },
+    {
+     "part": 4,
+     "dev": "स युक्तः स सुखी नरः",
+     "ia": "sa yuktaḥ sa sukhī naraḥ",
+     "ms": 2991
+    }
+   ],
+   "whole_ms": 14962,
+   "speaker": []
+  },
+  {
+   "ref": "5.24",
+   "sort": 23,
+   "sanskrit": "योऽन्तःसुखोऽन्तरारामस्तथान्तर्ज्योतिरेव यः ।\nस योगी ब्रह्मनिर्वाणं ब्रह्मभूतोऽधिगच्छति ॥",
+   "transliteration": "yo ’ntaḥ-sukho ’ntar-ārāmas tathāntar-jyotir eva yaḥ\nsa yogī brahma-nirvāṇaṁ brahma-bhūto ’dhigacchati",
+   "translation": "One whose happiness is within, who is active and rejoices within, and whose aim is inward is actually the perfect mystic. He is liberated in the Supreme, and ultimately he attains the Supreme.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "योऽन्तःसुखोऽन्तरारामस्तथान्तर्ज्योतिरेव",
+     "ia": "yo ’ntaḥ-sukho ’ntar-ārāmas",
+     "ms": 2995
+    },
+    {
+     "part": 2,
+     "dev": "यः",
+     "ia": "tathāntar-jyotir eva yaḥ",
+     "ms": 3310
+    },
+    {
+     "part": 3,
+     "dev": "स योगी ब्रह्मनिर्वाणं",
+     "ia": "sa yogī brahma-nirvāṇaṁ",
+     "ms": 3510
+    },
+    {
+     "part": 4,
+     "dev": "ब्रह्मभूतोऽधिगच्छति",
+     "ia": "brahma-bhūto ’dhigacchati",
+     "ms": 3117
+    }
+   ],
+   "whole_ms": 13104,
+   "speaker": []
+  },
+  {
+   "ref": "5.25",
+   "sort": 24,
+   "sanskrit": "लभन्ते ब्रह्मनिर्वाणमृषयः क्षीणकल्मषाः ।\nछिन्नद्वैधा यतात्मानः सर्वभूतहिते रताः ॥",
+   "transliteration": "labhante brahma-nirvāṇam ṛṣayaḥ kṣīṇa-kalmaṣāḥ\nchinna-dvaidhā yatātmānaḥ sarva-bhūta-hite ratāḥ",
+   "translation": "Those who are beyond the dualities that arise from doubts, whose minds are engaged within, who are always busy working for the welfare of all living beings, and who are free from all sins achieve liberation in the Supreme.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "लभन्ते ब्रह्मनिर्वाणमृषयः",
+     "ia": "labhante brahma-nirvāṇam",
+     "ms": 2795
+    },
+    {
+     "part": 2,
+     "dev": "क्षीणकल्मषाः",
+     "ia": "ṛṣayaḥ kṣīṇa-kalmaṣāḥ",
+     "ms": 3220
+    },
+    {
+     "part": 3,
+     "dev": "छिन्नद्वैधा यतात्मानः",
+     "ia": "chinna-dvaidhā yatātmānaḥ",
+     "ms": 3160
+    },
+    {
+     "part": 4,
+     "dev": "सर्वभूतहिते रताः",
+     "ia": "sarva-bhūta-hite ratāḥ",
+     "ms": 2946
+    }
+   ],
+   "whole_ms": 12502,
+   "speaker": []
+  },
+  {
+   "ref": "5.26",
+   "sort": 25,
+   "sanskrit": "कामक्रोधविमुक्तानां यतीनां यतचेतसाम् ।\nअभितो ब्रह्मनिर्वाणं वर्तते विदितात्मनाम् ॥",
+   "transliteration": "kāma-krodha-vimuktānāṁ yatīnāṁ yata-cetasām\nabhito brahma-nirvāṇaṁ vartate viditātmanām",
+   "translation": "Those who are free from anger and all material desires, who are self-realized, self-disciplined and constantly endeavoring for perfection, are assured of liberation in the Supreme in the very near future.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "कामक्रोधविमुक्तानां",
+     "ia": "kāma-krodha-vimuktānāṁ",
+     "ms": 3115
+    },
+    {
+     "part": 2,
+     "dev": "यतीनां यतचेतसाम्",
+     "ia": "yatīnāṁ yata-cetasām",
+     "ms": 3470
+    },
+    {
+     "part": 3,
+     "dev": "अभितो ब्रह्मनिर्वाणं",
+     "ia": "abhito brahma-nirvāṇaṁ",
+     "ms": 3250
+    },
+    {
+     "part": 4,
+     "dev": "वर्तते विदितात्मनाम्",
+     "ia": "vartate viditātmanām",
+     "ms": 3137
+    }
+   ],
+   "whole_ms": 13065,
+   "speaker": []
+  },
+  {
+   "ref": "5.27-28",
+   "sort": 26,
+   "sanskrit": "स्पर्शान्कृत्वा बहिर्बाह्यांश्चक्षुश्चैवान्तरे भ्रुवोः ।\nप्राणापानौ समौ कृत्वा नासाभ्यन्तरचारिणौ ॥\nयतेन्द्रियमनोबुद्धिर्मुनिर्मोक्षपरायणः ।\nविगतेच्छाभयक्रोधो यः सदा मुक्त एव सः ॥",
+   "transliteration": "sparśān kṛtvā bahir bāhyāṁś cakṣuś caivāntare bhruvoḥ\nprāṇāpānau samau kṛtvā nāsābhyantara-cāriṇau\nyatendriya-mano-buddhir munir mokṣa-parāyaṇaḥ\nvigatecchā-bhaya-krodho yaḥ sadā mukta eva saḥ",
+   "translation": "Shutting out all external sense objects, keeping the eyes and vision concentrated between the two eyebrows, suspending the inward and outward breaths within the nostrils, and thus controlling the mind, senses and intelligence, the transcendentalist aiming at liberation becomes free from desire, fear and anger. One who is always in this state is certainly liberated.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "स्पर्शान्कृत्वा बहिर्बाह्यांश्चक्षुश्चैवान्तरे भ्रुवोः",
+     "ia": "sparśān kṛtvā bahir bāhyāṁś cakṣuś caivāntare bhruvoḥ",
+     "ms": 7345
+    },
+    {
+     "part": 2,
+     "dev": "प्राणापानौ समौ कृत्वा नासाभ्यन्तरचारिणौ",
+     "ia": "prāṇāpānau samau kṛtvā nāsābhyantara-cāriṇau",
+     "ms": 6220
+    },
+    {
+     "part": 3,
+     "dev": "यतेन्द्रियमनोबुद्धिर्मुनिर्मोक्षपरायणः",
+     "ia": "yatendriya-mano-buddhir munir mokṣa-parāyaṇaḥ",
+     "ms": 5830
+    },
+    {
+     "part": 4,
+     "dev": "विगतेच्छाभयक्रोधो यः सदा मुक्त एव सः",
+     "ia": "vigatecchā-bhaya-krodho yaḥ sadā mukta eva saḥ",
+     "ms": 5073
+    }
+   ],
+   "whole_ms": 25124,
+   "speaker": []
+  },
+  {
+   "ref": "5.29",
+   "sort": 27,
+   "sanskrit": "भोक्तारं यज्ञतपसां सर्वलोकमहेश्वरम् ।\nसुहृदं सर्वभूतानां ज्ञात्वा मां शान्तिमृच्छति ॥",
+   "transliteration": "bhoktāraṁ yajña-tapasāṁ sarva-loka-maheśvaram\nsuhṛdaṁ sarva-bhūtānāṁ jñātvā māṁ śāntim ṛcchati",
+   "translation": "A person in full consciousness of Me, knowing Me to be the ultimate beneficiary of all sacrifices and austerities, the Supreme Lord of all planets and demigods, and the benefactor and well-wisher of all living entities, attains peace from the pangs of material miseries.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "भोक्तारं यज्ञतपसां",
+     "ia": "bhoktāraṁ yajña-tapasāṁ",
+     "ms": 2824
+    },
+    {
+     "part": 2,
+     "dev": "सर्वलोकमहेश्वरम्",
+     "ia": "sarva-loka-maheśvaram",
+     "ms": 3230
+    },
+    {
+     "part": 3,
+     "dev": "सुहृदं सर्वभूतानां",
+     "ia": "suhṛdaṁ sarva-bhūtānāṁ",
+     "ms": 3390
+    },
+    {
+     "part": 4,
+     "dev": "ज्ञात्वा मां शान्तिमृच्छति",
+     "ia": "jñātvā māṁ śāntim ṛcchati",
+     "ms": 1881
+    }
+   ],
+   "whole_ms": 11533,
+   "speaker": []
+  }
+ ]
+}
