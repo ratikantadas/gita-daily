@@ -1069,15 +1069,27 @@
    "parts": [
     {
      "part": 1,
-     "dev": "नायं लोकोऽस्त्ययज्ञस्य",
-     "ia": "nāyaṁ loko ’sty ayajñasya",
-     "ms": 3834
+     "dev": "नायं",
+     "ia": "nāyaṁ",
+     "ms": 1040
     },
     {
      "part": 2,
-     "dev": "कुतोऽन्यः कुरुसत्तम",
-     "ia": "kuto ’nyaḥ kuru-sattama",
-     "ms": 2795
+     "dev": "लोकोऽस्त्ययज्ञस्य",
+     "ia": "loko ’sty ayajñasya",
+     "ms": 2519
+    },
+    {
+     "part": 3,
+     "dev": "कुतोऽन्यः",
+     "ia": "kuto ’nyaḥ",
+     "ms": 952
+    },
+    {
+     "part": 4,
+     "dev": "कुरुसत्तम",
+     "ia": "kuru-sattama",
+     "ms": 1598
     }
    ],
    "whole_ms": 6861,
