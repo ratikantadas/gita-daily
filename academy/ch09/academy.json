@@ -1,0 +1,1200 @@
+{
+ "scripture": "BG",
+ "chapter": 9,
+ "audio_base": "https://raw.githubusercontent.com/ratikantadas/gita-daily/reels/academy/ch09",
+ "reciter": "Swami Brahmananda",
+ "verses": [
+  {
+   "ref": "9.1",
+   "sort": 1,
+   "sanskrit": "श्रीभगवानुवाच\nइदं तु ते गुह्यतमं प्रवक्ष्याम्यनसूयवे ।\nज्ञानं विज्ञानसहितं यज्ज्ञात्वा मोक्ष्यसेऽशुभात् ॥",
+   "transliteration": "śrī-bhagavān uvāca\nidaṁ tu te guhya-tamaṁ pravakṣyāmy anasūyave\njñānaṁ vijñāna-sahitaṁ yaj jñātvā mokṣyase ’śubhāt",
+   "translation": "The Supreme Personality of Godhead said: My dear Arjuna, because you are never envious of Me, I shall impart to you this most confidential knowledge and realization, knowing which you shall be relieved of the miseries of material existence.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "इदं तु ते गुह्यतमं",
+     "ia": "idaṁ tu te guhya-tamaṁ",
+     "ms": 2990
+    },
+    {
+     "part": 2,
+     "dev": "प्रवक्ष्याम्यनसूयवे",
+     "ia": "pravakṣyāmy anasūyave",
+     "ms": 3320
+    },
+    {
+     "part": 3,
+     "dev": "ज्ञानं विज्ञानसहितं",
+     "ia": "jñānaṁ vijñāna-sahitaṁ",
+     "ms": 3360
+    },
+    {
+     "part": 4,
+     "dev": "यज्ज्ञात्वा मोक्ष्यसेऽशुभात्",
+     "ia": "yaj jñātvā mokṣyase ’śubhāt",
+     "ms": 4135
+    }
+   ],
+   "whole_ms": 17341,
+   "speaker": [
+    "śrī-bhagavān uvāca"
+   ]
+  },
+  {
+   "ref": "9.2",
+   "sort": 2,
+   "sanskrit": "राजविद्या राजगुह्यं पवित्रमिदमुत्तमम् ।\nप्रत्यक्षावगमं धर्म्यं सुसुखं कर्तुमव्ययम् ॥",
+   "transliteration": "rāja-vidyā rāja-guhyaṁ pavitram idam uttamam\npratyakṣāvagamaṁ dharmyaṁ su-sukhaṁ kartum avyayam",
+   "translation": "This knowledge is the king of education, the most secret of all secrets. It is the purest knowledge, and because it gives direct perception of the self by realization, it is the perfection of religion. It is everlasting, and it is joyfully performed.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "राजविद्या राजगुह्यं",
+     "ia": "rāja-vidyā rāja-guhyaṁ",
+     "ms": 3095
+    },
+    {
+     "part": 2,
+     "dev": "पवित्रमिदमुत्तमम्",
+     "ia": "pavitram idam uttamam",
+     "ms": 2799
+    },
+    {
+     "part": 3,
+     "dev": "प्रत्यक्षावगमं धर्म्यं",
+     "ia": "pratyakṣāvagamaṁ dharmyaṁ",
+     "ms": 3360
+    },
+    {
+     "part": 4,
+     "dev": "सुसुखं कर्तुमव्ययम्",
+     "ia": "su-sukhaṁ kartum avyayam",
+     "ms": 2019
+    }
+   ],
+   "whole_ms": 11469,
+   "speaker": []
+  },
+  {
+   "ref": "9.3",
+   "sort": 3,
+   "sanskrit": "अश्रद्दधानाः पुरुषा धर्मस्यास्य परन्तप ।\nअप्राप्य मां निवर्तन्ते मृत्युसंसारवर्त्मनि ॥",
+   "transliteration": "aśraddadhānāḥ puruṣā dharmasyāsya paran-tapa\naprāpya māṁ nivartante mṛtyu-saṁsāra-vartmani",
+   "translation": "Those who are not faithful in this devotional service cannot attain Me, O conqueror of enemies. Therefore they return to the path of birth and death in this material world.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अश्रद्दधानाः पुरुषा",
+     "ia": "aśraddadhānāḥ puruṣā",
+     "ms": 3155
+    },
+    {
+     "part": 2,
+     "dev": "धर्मस्यास्य परन्तप",
+     "ia": "dharmasyāsya paran-tapa",
+     "ms": 3510
+    },
+    {
+     "part": 3,
+     "dev": "अप्राप्य मां निवर्तन्ते",
+     "ia": "aprāpya māṁ nivartante",
+     "ms": 3580
+    },
+    {
+     "part": 4,
+     "dev": "मृत्युसंसारवर्त्मनि",
+     "ia": "mṛtyu-saṁsāra-vartmani",
+     "ms": 2972
+    }
+   ],
+   "whole_ms": 13355,
+   "speaker": []
+  },
+  {
+   "ref": "9.4",
+   "sort": 4,
+   "sanskrit": "मया ततमिदं सर्वं जगदव्यक्तमूर्तिना ।\nमत्स्थानि सर्वभूतानि न चाहं तेष्ववस्थितः ॥",
+   "transliteration": "mayā tatam idaṁ sarvaṁ jagad avyakta-mūrtinā\nmat-sthāni sarva-bhūtāni na cāhaṁ teṣv avasthitaḥ",
+   "translation": "By Me, in My unmanifested form, this entire universe is pervaded. All beings are in Me, but I am not in them.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "मया ततमिदं सर्वं",
+     "ia": "mayā tatam idaṁ sarvaṁ",
+     "ms": 2785
+    },
+    {
+     "part": 2,
+     "dev": "जगदव्यक्तमूर्तिना",
+     "ia": "jagad avyakta-mūrtinā",
+     "ms": 3170
+    },
+    {
+     "part": 3,
+     "dev": "मत्स्थानि सर्वभूतानि",
+     "ia": "mat-sthāni sarva-bhūtāni",
+     "ms": 3420
+    },
+    {
+     "part": 4,
+     "dev": "न चाहं तेष्ववस्थितः",
+     "ia": "na cāhaṁ teṣv avasthitaḥ",
+     "ms": 2830
+    }
+   ],
+   "whole_ms": 12312,
+   "speaker": []
+  },
+  {
+   "ref": "9.5",
+   "sort": 5,
+   "sanskrit": "न च मत्स्थानि भूतानि पश्य मे योगमैश्वरम् ।\nभूतभृन्न च भूतस्थो ममात्मा भूतभावनः ॥",
+   "transliteration": "na ca mat-sthāni bhūtāni paśya me yogam aiśvaram\nbhūta-bhṛn na ca bhūta-stho mamātmā bhūta-bhāvanaḥ",
+   "translation": "And yet everything that is created does not rest in Me. Behold My mystic opulence! Although I am the maintainer of all living entities and although I am everywhere, I am not a part of this cosmic manifestation, for My Self is the very source of creation.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "न च मत्स्थानि भूतानि",
+     "ia": "na ca mat-sthāni bhūtāni",
+     "ms": 3820
+    },
+    {
+     "part": 2,
+     "dev": "पश्य मे योगमैश्वरम्",
+     "ia": "paśya me yogam aiśvaram",
+     "ms": 3160
+    },
+    {
+     "part": 3,
+     "dev": "भूतभृन्न च भूतस्थो",
+     "ia": "bhūta-bhṛn na ca bhūta-stho",
+     "ms": 3299
+    },
+    {
+     "part": 4,
+     "dev": "ममात्मा भूतभावनः",
+     "ia": "mamātmā bhūta-bhāvanaḥ",
+     "ms": 2637
+    }
+   ],
+   "whole_ms": 13015,
+   "speaker": []
+  },
+  {
+   "ref": "9.6",
+   "sort": 6,
+   "sanskrit": "यथाकाशस्थितो नित्यं वायुः सर्वत्रगो महान् ।\nतथा सर्वाणि भूतानि मत्स्थानीत्युपधारय ॥",
+   "transliteration": "yathākāśa-sthito nityaṁ vāyuḥ sarvatra-go mahān\ntathā sarvāṇi bhūtāni mat-sthānīty upadhāraya",
+   "translation": "Understand that as the mighty wind, blowing everywhere, rests always in the sky, all created beings rest in Me.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यथाकाशस्थितो नित्यं",
+     "ia": "yathākāśa-sthito nityaṁ",
+     "ms": 3325
+    },
+    {
+     "part": 2,
+     "dev": "वायुः सर्वत्रगो महान्",
+     "ia": "vāyuḥ sarvatra-go mahān",
+     "ms": 3920
+    },
+    {
+     "part": 3,
+     "dev": "तथा सर्वाणि भूतानि",
+     "ia": "tathā sarvāṇi bhūtāni",
+     "ms": 3380
+    },
+    {
+     "part": 4,
+     "dev": "मत्स्थानीत्युपधारय",
+     "ia": "mat-sthānīty upadhāraya",
+     "ms": 2614
+    }
+   ],
+   "whole_ms": 13419,
+   "speaker": []
+  },
+  {
+   "ref": "9.7",
+   "sort": 7,
+   "sanskrit": "सर्वभूतानि कौन्तेय प्रकृतिं यान्ति मामिकाम् ।\nकल्पक्षये पुनस्तानि कल्पादौ विसृजाम्यहम् ॥",
+   "transliteration": "sarva-bhūtāni kaunteya prakṛtiṁ yānti māmikām\nkalpa-kṣaye punas tāni kalpādau visṛjāmy aham",
+   "translation": "O son of Kuntī, at the end of the millennium all material manifestations enter into My nature, and at the beginning of another millennium, by My potency, I create them again.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "सर्वभूतानि कौन्तेय",
+     "ia": "sarva-bhūtāni kaunteya",
+     "ms": 3295
+    },
+    {
+     "part": 2,
+     "dev": "प्रकृतिं यान्ति मामिकाम्",
+     "ia": "prakṛtiṁ yānti māmikām",
+     "ms": 3260
+    },
+    {
+     "part": 3,
+     "dev": "कल्पक्षये पुनस्तानि",
+     "ia": "kalpa-kṣaye punas tāni",
+     "ms": 3180
+    },
+    {
+     "part": 4,
+     "dev": "कल्पादौ विसृजाम्यहम्",
+     "ia": "kalpādau visṛjāmy aham",
+     "ms": 2952
+    }
+   ],
+   "whole_ms": 12795,
+   "speaker": []
+  },
+  {
+   "ref": "9.8",
+   "sort": 8,
+   "sanskrit": "प्रकृतिं स्वामवष्टभ्य विसृजामि पुनः पुनः ।\nभूतग्राममिमं कृत्स्नमवशं प्रकृतेर्वशात् ॥",
+   "transliteration": "prakṛtiṁ svām avaṣṭabhya visṛjāmi punaḥ punaḥ\nbhūta-grāmam imaṁ kṛtsnam avaśaṁ prakṛter vaśāt",
+   "translation": "The whole cosmic order is under Me. Under My will it is automatically manifested again and again, and under My will it is annihilated at the end.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "प्रकृतिं स्वामवष्टभ्य",
+     "ia": "prakṛtiṁ svām avaṣṭabhya",
+     "ms": 2915
+    },
+    {
+     "part": 2,
+     "dev": "विसृजामि पुनः पुनः",
+     "ia": "visṛjāmi punaḥ punaḥ",
+     "ms": 3100
+    },
+    {
+     "part": 3,
+     "dev": "भूतग्राममिमं",
+     "ia": "bhūta-grāmam imaṁ kṛtsnam",
+     "ms": 2740
+    },
+    {
+     "part": 4,
+     "dev": "कृत्स्नमवशं प्रकृतेर्वशात्",
+     "ia": "avaśaṁ prakṛter vaśāt",
+     "ms": 2499
+    }
+   ],
+   "whole_ms": 11329,
+   "speaker": []
+  },
+  {
+   "ref": "9.9",
+   "sort": 9,
+   "sanskrit": "न च मां तानि कर्माणि निबध्नन्ति धनञ्जय ।\nउदासीनवदासीनमसक्तं तेषु कर्मसु ॥",
+   "transliteration": "na ca māṁ tāni karmāṇi nibadhnanti dhanañ-jaya\nudāsīna-vad āsīnam asaktaṁ teṣu karmasu",
+   "translation": "O Dhanañjaya, all this work cannot bind Me. I am ever detached from all these material activities, seated as though neutral.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "न च मां तानि कर्माणि",
+     "ia": "na ca māṁ tāni karmāṇi",
+     "ms": 3769
+    },
+    {
+     "part": 2,
+     "dev": "निबध्नन्ति धनञ्जय",
+     "ia": "nibadhnanti dhanañ-jaya",
+     "ms": 3050
+    },
+    {
+     "part": 3,
+     "dev": "उदासीनवदासीनमसक्तं",
+     "ia": "udāsīna-vad āsīnam",
+     "ms": 2629
+    },
+    {
+     "part": 4,
+     "dev": "तेषु कर्मसु",
+     "ia": "asaktaṁ teṣu karmasu",
+     "ms": 2387
+    }
+   ],
+   "whole_ms": 11953,
+   "speaker": []
+  },
+  {
+   "ref": "9.10",
+   "sort": 10,
+   "sanskrit": "मयाध्यक्षेण प्रकृतिः सूयते सचराचरम् ।\nहेतुनानेन कौन्तेय जगद्विपरिवर्तते ॥",
+   "transliteration": "mayādhyakṣeṇa prakṛtiḥ sūyate sa-carācaram\nhetunānena kaunteya jagad viparivartate",
+   "translation": "This material nature, which is one of My energies, is working under My direction, O son of Kuntī, producing all moving and nonmoving beings. Under its rule this manifestation is created and annihilated again and again.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "मयाध्यक्षेण प्रकृतिः",
+     "ia": "mayādhyakṣeṇa prakṛtiḥ",
+     "ms": 3185
+    },
+    {
+     "part": 2,
+     "dev": "सूयते सचराचरम्",
+     "ia": "sūyate sa-carācaram",
+     "ms": 3240
+    },
+    {
+     "part": 3,
+     "dev": "हेतुनानेन कौन्तेय",
+     "ia": "hetunānena kaunteya",
+     "ms": 3409
+    },
+    {
+     "part": 4,
+     "dev": "जगद्विपरिवर्तते",
+     "ia": "jagad viparivartate",
+     "ms": 2318
+    }
+   ],
+   "whole_ms": 12346,
+   "speaker": []
+  },
+  {
+   "ref": "9.11",
+   "sort": 11,
+   "sanskrit": "अवजानन्ति मां मूढा मानुषीं तनुमाश्रितम् ।\nपरं भावमजानन्तो मम भूतमहेश्वरम् ॥",
+   "transliteration": "avajānanti māṁ mūḍhā mānuṣīṁ tanum āśritam\nparaṁ bhāvam ajānanto mama bhūta-maheśvaram",
+   "translation": "Fools deride Me when I descend in the human form. They do not know My transcendental nature as the Supreme Lord of all that be.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अवजानन्ति मां मूढा",
+     "ia": "avajānanti māṁ mūḍhā",
+     "ms": 3355
+    },
+    {
+     "part": 2,
+     "dev": "मानुषीं तनुमाश्रितम्",
+     "ia": "mānuṣīṁ tanum āśritam",
+     "ms": 3470
+    },
+    {
+     "part": 3,
+     "dev": "परं भावमजानन्तो",
+     "ia": "paraṁ bhāvam ajānanto",
+     "ms": 3320
+    },
+    {
+     "part": 4,
+     "dev": "मम भूतमहेश्वरम्",
+     "ia": "mama bhūta-maheśvaram",
+     "ms": 2536
+    }
+   ],
+   "whole_ms": 12883,
+   "speaker": []
+  },
+  {
+   "ref": "9.12",
+   "sort": 12,
+   "sanskrit": "मोघाशा मोघकर्माणो मोघज्ञाना विचेतसः ।\nराक्षसीमासुरीं चैव प्रकृतिं मोहिनीं श्रिताः ॥",
+   "transliteration": "moghāśā mogha-karmāṇo mogha-jñānā vicetasaḥ\nrākṣasīm āsurīṁ caiva prakṛtiṁ mohinīṁ śritāḥ",
+   "translation": "Those who are thus bewildered are attracted by demonic and atheistic views. In that deluded condition, their hopes for liberation, their fruitive activities, and their culture of knowledge are all defeated.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "मोघाशा मोघकर्माणो",
+     "ia": "moghāśā mogha-karmāṇo",
+     "ms": 3625
+    },
+    {
+     "part": 2,
+     "dev": "मोघज्ञाना विचेतसः",
+     "ia": "mogha-jñānā vicetasaḥ",
+     "ms": 3820
+    },
+    {
+     "part": 3,
+     "dev": "राक्षसीमासुरीं चैव",
+     "ia": "rākṣasīm āsurīṁ caiva",
+     "ms": 3740
+    },
+    {
+     "part": 4,
+     "dev": "प्रकृतिं मोहिनीं श्रिताः",
+     "ia": "prakṛtiṁ mohinīṁ śritāḥ",
+     "ms": 3396
+    }
+   ],
+   "whole_ms": 14801,
+   "speaker": []
+  },
+  {
+   "ref": "9.13",
+   "sort": 13,
+   "sanskrit": "महात्मानस्तु मां पार्थ दैवीं प्रकृतिमाश्रिताः ।\nभजन्त्यनन्यमनसो ज्ञात्वा भूतादिमव्ययम् ॥",
+   "transliteration": "mahātmānas tu māṁ pārtha daivīṁ prakṛtim āśritāḥ\nbhajanty ananya-manaso jñātvā bhūtādim avyayam",
+   "translation": "O son of Pṛthā, those who are not deluded, the great souls, are under the protection of the divine nature. They are fully engaged in devotional service because they know Me as the Supreme Personality of Godhead, original and inexhaustible.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "महात्मानस्तु मां पार्थ",
+     "ia": "mahātmānas tu māṁ pārtha",
+     "ms": 3665
+    },
+    {
+     "part": 2,
+     "dev": "दैवीं प्रकृतिमाश्रिताः",
+     "ia": "daivīṁ prakṛtim āśritāḥ",
+     "ms": 3880
+    },
+    {
+     "part": 3,
+     "dev": "भजन्त्यनन्यमनसो",
+     "ia": "bhajanty ananya-manaso",
+     "ms": 3000
+    },
+    {
+     "part": 4,
+     "dev": "ज्ञात्वा भूतादिमव्ययम्",
+     "ia": "jñātvā bhūtādim avyayam",
+     "ms": 3444
+    }
+   ],
+   "whole_ms": 14079,
+   "speaker": []
+  },
+  {
+   "ref": "9.14",
+   "sort": 14,
+   "sanskrit": "सततं कीर्तयन्तो मां यतन्तश्च दृढव्रताः ।\nनमस्यन्तश्च मां भक्त्या नित्ययुक्ता उपासते ॥",
+   "transliteration": "satataṁ kīrtayanto māṁ yatantaś ca dṛḍha-vratāḥ\nnamasyantaś ca māṁ bhaktyā nitya-yuktā upāsate",
+   "translation": "Always chanting My glories, endeavoring with great determination, bowing down before Me, these great souls perpetually worship Me with devotion.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "सततं कीर्तयन्तो मां",
+     "ia": "satataṁ kīrtayanto māṁ",
+     "ms": 3275
+    },
+    {
+     "part": 2,
+     "dev": "यतन्तश्च दृढव्रताः",
+     "ia": "yatantaś ca dṛḍha-vratāḥ",
+     "ms": 3700
+    },
+    {
+     "part": 3,
+     "dev": "नमस्यन्तश्च मां भक्त्या",
+     "ia": "namasyantaś ca māṁ bhaktyā",
+     "ms": 3690
+    },
+    {
+     "part": 4,
+     "dev": "नित्ययुक्ता उपासते",
+     "ia": "nitya-yuktā upāsate",
+     "ms": 2558
+    }
+   ],
+   "whole_ms": 13347,
+   "speaker": []
+  },
+  {
+   "ref": "9.15",
+   "sort": 15,
+   "sanskrit": "ज्ञानयज्ञेन चाप्यन्ये यजन्तो मामुपासते ।\nएकत्वेन पृथक्त्वेन बहुधा विश्वतोमुखम् ॥",
+   "transliteration": "jñāna-yajñena cāpy anye yajanto mām upāsate\nekatvena pṛthaktvena bahudhā viśvato-mukham",
+   "translation": "Others, who engage in sacrifice by the cultivation of knowledge, worship the Supreme Lord as the one without a second, as diverse in many, and in the universal form.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "ज्ञानयज्ञेन चाप्यन्ये",
+     "ia": "jñāna-yajñena cāpy anye",
+     "ms": 3505
+    },
+    {
+     "part": 2,
+     "dev": "यजन्तो मामुपासते",
+     "ia": "yajanto mām upāsate",
+     "ms": 3470
+    },
+    {
+     "part": 3,
+     "dev": "एकत्वेन पृथक्त्वेन",
+     "ia": "ekatvena pṛthaktvena",
+     "ms": 3349
+    },
+    {
+     "part": 4,
+     "dev": "बहुधा विश्वतोमुखम्",
+     "ia": "bahudhā viśvato-mukham",
+     "ms": 2187
+    }
+   ],
+   "whole_ms": 12645,
+   "speaker": []
+  },
+  {
+   "ref": "9.16",
+   "sort": 16,
+   "sanskrit": "अहं क्रतुरहं यज्ञः स्वधाहमहमौषधम् ।\nमन्त्रोऽहमहमेवाज्यमहमग्निरहं हुतम् ॥",
+   "transliteration": "ahaṁ kratur ahaṁ yajñaḥ svadhāham aham auṣadham\nmantro ’ham aham evājyam aham agnir ahaṁ hutam",
+   "translation": "But it is I who am the ritual, I the sacrifice, the offering to the ancestors, the healing herb, the transcendental chant. I am the butter and the fire and the offering.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अहं क्रतुरहं यज्ञः",
+     "ia": "ahaṁ kratur ahaṁ yajñaḥ",
+     "ms": 2955
+    },
+    {
+     "part": 2,
+     "dev": "स्वधाहमहमौषधम्",
+     "ia": "svadhāham aham auṣadham",
+     "ms": 3040
+    },
+    {
+     "part": 3,
+     "dev": "मन्त्रोऽहमहमेवाज्यमहमग्निरहं",
+     "ia": "mantro ’ham aham evājyam",
+     "ms": 2689
+    },
+    {
+     "part": 4,
+     "dev": "हुतम्",
+     "ia": "aham agnir ahaṁ hutam",
+     "ms": 2518
+    }
+   ],
+   "whole_ms": 11387,
+   "speaker": []
+  },
+  {
+   "ref": "9.17",
+   "sort": 17,
+   "sanskrit": "पिताहमस्य जगतो माता धाता पितामहः ।\nवेद्यं पवित्रम् ॐकार ऋक् साम यजुरेव च ॥",
+   "transliteration": "pitāham asya jagato mātā dhātā pitāmahaḥ\nvedyaṁ pavitram oṁ-kāra ṛk sāma yajur eva ca",
+   "translation": "I am the father of this universe, the mother, the support and the grandsire. I am the object of knowledge, the purifier and the syllable oṁ. I am also the Ṛg, the Sāma and the Yajur Vedas.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "पिताहमस्य जगतो",
+     "ia": "pitāham asya jagato",
+     "ms": 2524
+    },
+    {
+     "part": 2,
+     "dev": "माता धाता पितामहः",
+     "ia": "mātā dhātā pitāmahaḥ",
+     "ms": 3790
+    },
+    {
+     "part": 3,
+     "dev": "वेद्यं पवित्रम् ॐकार",
+     "ia": "vedyaṁ pavitram oṁ-kāra",
+     "ms": 2510
+    },
+    {
+     "part": 4,
+     "dev": "ऋक् साम यजुरेव च",
+     "ia": "ṛk sāma yajur eva ca",
+     "ms": 2262
+    }
+   ],
+   "whole_ms": 11236,
+   "speaker": []
+  },
+  {
+   "ref": "9.18",
+   "sort": 18,
+   "sanskrit": "गतिर्भर्ता प्रभुः साक्षी निवासः शरणं सुहृत् ।\nप्रभवः प्रलयः स्थानं निधानं बीजमव्ययम् ॥",
+   "transliteration": "gatir bhartā prabhuḥ sākṣī nivāsaḥ śaraṇaṁ suhṛt\nprabhavaḥ pralayaḥ sthānaṁ nidhānaṁ bījam avyayam",
+   "translation": "I am the goal, the sustainer, the master, the witness, the abode, the refuge, and the most dear friend. I am the creation and the annihilation, the basis of everything, the resting place and the eternal seed.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "गतिर्भर्ता प्रभुः साक्षी",
+     "ia": "gatir bhartā prabhuḥ sākṣī",
+     "ms": 3475
+    },
+    {
+     "part": 2,
+     "dev": "निवासः शरणं सुहृत्",
+     "ia": "nivāsaḥ śaraṇaṁ suhṛt",
+     "ms": 3310
+    },
+    {
+     "part": 3,
+     "dev": "प्रभवः प्रलयः स्थानं",
+     "ia": "prabhavaḥ pralayaḥ sthānaṁ",
+     "ms": 3130
+    },
+    {
+     "part": 4,
+     "dev": "निधानं बीजमव्ययम्",
+     "ia": "nidhānaṁ bījam avyayam",
+     "ms": 2397
+    }
+   ],
+   "whole_ms": 12524,
+   "speaker": []
+  },
+  {
+   "ref": "9.19",
+   "sort": 19,
+   "sanskrit": "तपाम्यहमहं वर्षं निगृह्णाम्युत्सृजामि च ।\nअमृतं चैव मृत्युश्च सदसच्चाहमर्जुन ॥",
+   "transliteration": "tapāmy aham ahaṁ varṣaṁ nigṛhṇāmy utsṛjāmi ca\namṛtaṁ caiva mṛtyuś ca sad asac cāham arjuna",
+   "translation": "O Arjuna, I give heat, and I withhold and send forth the rain. I am immortality, and I am also death personified. Both spirit and matter are in Me.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "तपाम्यहमहं वर्षं",
+     "ia": "tapāmy aham ahaṁ varṣaṁ",
+     "ms": 2755
+    },
+    {
+     "part": 2,
+     "dev": "निगृह्णाम्युत्सृजामि च",
+     "ia": "nigṛhṇāmy utsṛjāmi ca",
+     "ms": 3500
+    },
+    {
+     "part": 3,
+     "dev": "अमृतं चैव मृत्युश्च",
+     "ia": "amṛtaṁ caiva mṛtyuś ca",
+     "ms": 3129
+    },
+    {
+     "part": 4,
+     "dev": "सदसच्चाहमर्जुन",
+     "ia": "sad asac cāham arjuna",
+     "ms": 2348
+    }
+   ],
+   "whole_ms": 11847,
+   "speaker": []
+  },
+  {
+   "ref": "9.20",
+   "sort": 20,
+   "sanskrit": "त्रैविद्या मां सोमपाः पूतपापा\nयज्ञैरिष्ट्वा स्वर्गतिं प्रार्थयन्ते ।\nते पुण्यमासाद्य सुरेन्द्रलोक-\nमश्नन्ति दिव्यान्दिवि देवभोगान् ॥",
+   "transliteration": "trai-vidyā māṁ soma-pāḥ pūta-pāpā\nyajñair iṣṭvā svar-gatiṁ prārthayante\nte puṇyam āsādya surendra-lokam\naśnanti divyān divi deva-bhogān",
+   "translation": "Those who study the Vedas and drink the soma juice, seeking the heavenly planets, worship Me indirectly. Purified of sinful reactions, they take birth on the pious, heavenly planet of Indra, where they enjoy godly delights.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "त्रैविद्या मां सोमपाः पूतपापा",
+     "ia": "trai-vidyā māṁ soma-pāḥ pūta-pāpā",
+     "ms": 630
+    },
+    {
+     "part": 2,
+     "dev": "यज्ञैरिष्ट्वा स्वर्गतिं प्रार्थयन्ते",
+     "ia": "yajñair iṣṭvā svar-gatiṁ prārthayante",
+     "ms": 4490
+    },
+    {
+     "part": 3,
+     "dev": "ते पुण्यमासाद्य सुरेन्द्रलोक-",
+     "ia": "te puṇyam āsādya surendra-lokam",
+     "ms": 4690
+    },
+    {
+     "part": 4,
+     "dev": "मश्नन्ति दिव्यान्दिवि देवभोगान्",
+     "ia": "aśnanti divyān divi deva-bhogān",
+     "ms": 7237
+    }
+   ],
+   "whole_ms": 17955,
+   "speaker": []
+  },
+  {
+   "ref": "9.21",
+   "sort": 21,
+   "sanskrit": "ते तं भुक्त्वा स्वर्गलोकं विशालं\nक्षीणे पुण्ये मर्त्यलोकं विशन्ति ।\nएवं त्रयीधर्ममनुप्रपन्ना\nगतागतं कामकामा लभन्ते ॥",
+   "transliteration": "te taṁ bhuktvā svarga-lokaṁ viśālaṁ\nkṣīṇe puṇye martya-lokaṁ viśanti\nevaṁ trayī-dharmam anuprapannā\ngatāgataṁ kāma-kāmā labhante",
+   "translation": "When they have thus enjoyed vast heavenly sense pleasure and the results of their pious activities are exhausted, they return to this mortal planet again. Thus those who seek sense enjoyment by adhering to the principles of the three Vedas achieve only repeated birth and death.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "ते तं भुक्त्वा स्वर्गलोकं विशालं",
+     "ia": "te taṁ bhuktvā svarga-lokaṁ viśālaṁ",
+     "ms": 975
+    },
+    {
+     "part": 2,
+     "dev": "क्षीणे पुण्ये मर्त्यलोकं विशन्ति",
+     "ia": "kṣīṇe puṇye martya-lokaṁ viśanti",
+     "ms": 7719
+    },
+    {
+     "part": 3,
+     "dev": "एवं त्रयीधर्ममनुप्रपन्ना",
+     "ia": "evaṁ trayī-dharmam anuprapannā",
+     "ms": 3980
+    },
+    {
+     "part": 4,
+     "dev": "गतागतं कामकामा लभन्ते",
+     "ia": "gatāgataṁ kāma-kāmā labhante",
+     "ms": 3856
+    }
+   ],
+   "whole_ms": 17202,
+   "speaker": []
+  },
+  {
+   "ref": "9.22",
+   "sort": 22,
+   "sanskrit": "अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते ।\nतेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम् ॥",
+   "transliteration": "ananyāś cintayanto māṁ ye janāḥ paryupāsate\nteṣāṁ nityābhiyuktānāṁ yoga-kṣemaṁ vahāmy aham",
+   "translation": "But those who always worship Me with exclusive devotion, meditating on My transcendental form – to them I carry what they lack, and I preserve what they have.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अनन्याश्चिन्तयन्तो मां",
+     "ia": "ananyāś cintayanto māṁ",
+     "ms": 3565
+    },
+    {
+     "part": 2,
+     "dev": "ये जनाः पर्युपासते",
+     "ia": "ye janāḥ paryupāsate",
+     "ms": 3770
+    },
+    {
+     "part": 3,
+     "dev": "तेषां नित्याभियुक्तानां",
+     "ia": "teṣāṁ nityābhiyuktānāṁ",
+     "ms": 4019
+    },
+    {
+     "part": 4,
+     "dev": "योगक्षेमं वहाम्यहम्",
+     "ia": "yoga-kṣemaṁ vahāmy aham",
+     "ms": 3557
+    }
+   ],
+   "whole_ms": 15123,
+   "speaker": []
+  },
+  {
+   "ref": "9.23",
+   "sort": 23,
+   "sanskrit": "येऽप्यन्यदेवताभक्ता यजन्ते श्रद्धयान्विताः ।\nतेऽपि मामेव कौन्तेय यजन्त्यविधिपूर्वकम् ॥",
+   "transliteration": "ye ’py anya-devatā-bhaktā yajante śraddhayānvitāḥ\nte ’pi mām eva kaunteya yajanty avidhi-pūrvakam",
+   "translation": "Those who are devotees of other gods and who worship them with faith actually worship only Me, O son of Kuntī, but they do so in a wrong way.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "येऽप्यन्यदेवताभक्ता",
+     "ia": "ye ’py anya-devatā-bhaktā",
+     "ms": 3525
+    },
+    {
+     "part": 2,
+     "dev": "यजन्ते श्रद्धयान्विताः",
+     "ia": "yajante śraddhayānvitāḥ",
+     "ms": 4369
+    },
+    {
+     "part": 3,
+     "dev": "तेऽपि मामेव कौन्तेय",
+     "ia": "te ’pi mām eva kaunteya",
+     "ms": 3630
+    },
+    {
+     "part": 4,
+     "dev": "यजन्त्यविधिपूर्वकम्",
+     "ia": "yajanty avidhi-pūrvakam",
+     "ms": 2375
+    }
+   ],
+   "whole_ms": 14141,
+   "speaker": []
+  },
+  {
+   "ref": "9.24",
+   "sort": 24,
+   "sanskrit": "अहं हि सर्वयज्ञानां भोक्ता च प्रभुरेव च ।\nन तु मामभिजानन्ति तत्त्वेनातश्च्यवन्ति ते ॥",
+   "transliteration": "ahaṁ hi sarva-yajñānāṁ bhoktā ca prabhur eva ca\nna tu mām abhijānanti tattvenātaś cyavanti te",
+   "translation": "I am the only enjoyer and master of all sacrifices. Therefore, those who do not recognize My true transcendental nature fall down.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अहं हि सर्वयज्ञानां",
+     "ia": "ahaṁ hi sarva-yajñānāṁ",
+     "ms": 3135
+    },
+    {
+     "part": 2,
+     "dev": "भोक्ता च प्रभुरेव च",
+     "ia": "bhoktā ca prabhur eva ca",
+     "ms": 3750
+    },
+    {
+     "part": 3,
+     "dev": "न तु मामभिजानन्ति",
+     "ia": "na tu mām abhijānanti",
+     "ms": 3160
+    },
+    {
+     "part": 4,
+     "dev": "तत्त्वेनातश्च्यवन्ति ते",
+     "ia": "tattvenātaś cyavanti te",
+     "ms": 2398
+    }
+   ],
+   "whole_ms": 12687,
+   "speaker": []
+  },
+  {
+   "ref": "9.25",
+   "sort": 25,
+   "sanskrit": "यान्ति देवव्रता देवान्पितॄन्यान्ति पितृव्रताः ।\nभूतानि यान्ति भूतेज्या यान्ति मद्याजिनोऽपि माम् ॥",
+   "transliteration": "yānti deva-vratā devān pitṝn yānti pitṛ-vratāḥ\nbhūtāni yānti bhūtejyā yānti mad-yājino ’pi mām",
+   "translation": "Those who worship the demigods will take birth among the demigods; those who worship the ancestors go to the ancestors; those who worship ghosts and spirits will take birth among such beings; and those who worship Me will live with Me.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यान्ति देवव्रता",
+     "ia": "yānti deva-vratā devān",
+     "ms": 3175
+    },
+    {
+     "part": 2,
+     "dev": "देवान्पितॄन्यान्ति पितृव्रताः",
+     "ia": "pitṝn yānti pitṛ-vratāḥ",
+     "ms": 3570
+    },
+    {
+     "part": 3,
+     "dev": "भूतानि यान्ति भूतेज्या",
+     "ia": "bhūtāni yānti bhūtejyā",
+     "ms": 3840
+    },
+    {
+     "part": 4,
+     "dev": "यान्ति मद्याजिनोऽपि माम्",
+     "ia": "yānti mad-yājino ’pi mām",
+     "ms": 3423
+    }
+   ],
+   "whole_ms": 14396,
+   "speaker": []
+  },
+  {
+   "ref": "9.26",
+   "sort": 26,
+   "sanskrit": "पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति ।\nतदहं भक्त्युपहृतमश्नामि प्रयतात्मनः ॥",
+   "transliteration": "patraṁ puṣpaṁ phalaṁ toyaṁ yo me bhaktyā prayacchati\ntad ahaṁ bhakty-upahṛtam aśnāmi prayatātmanaḥ",
+   "translation": "If one offers Me with love and devotion a leaf, a flower, a fruit or water, I will accept it.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "पत्रं पुष्पं फलं तोयं",
+     "ia": "patraṁ puṣpaṁ phalaṁ toyaṁ",
+     "ms": 3305
+    },
+    {
+     "part": 2,
+     "dev": "यो मे भक्त्या प्रयच्छति",
+     "ia": "yo me bhaktyā prayacchati",
+     "ms": 3750
+    },
+    {
+     "part": 3,
+     "dev": "तदहं भक्त्युपहृतमश्नामि",
+     "ia": "tad ahaṁ bhakty-upahṛtam",
+     "ms": 2870
+    },
+    {
+     "part": 4,
+     "dev": "प्रयतात्मनः",
+     "ia": "aśnāmi prayatātmanaḥ",
+     "ms": 3222
+    }
+   ],
+   "whole_ms": 13316,
+   "speaker": []
+  },
+  {
+   "ref": "9.27",
+   "sort": 27,
+   "sanskrit": "यत्करोषि यदश्नासि यज्जुहोषि ददासि यत् ।\nयत्तपस्यसि कौन्तेय तत्कुरुष्व मदर्पणम् ॥",
+   "transliteration": "yat karoṣi yad aśnāsi yaj juhoṣi dadāsi yat\nyat tapasyasi kaunteya tat kuruṣva mad-arpaṇam",
+   "translation": "Whatever you do, whatever you eat, whatever you offer or give away, and whatever austerities you perform – do that, O son of Kuntī, as an offering to Me.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यत्करोषि यदश्नासि",
+     "ia": "yat karoṣi yad aśnāsi",
+     "ms": 3045
+    },
+    {
+     "part": 2,
+     "dev": "यज्जुहोषि ददासि यत्",
+     "ia": "yaj juhoṣi dadāsi yat",
+     "ms": 3430
+    },
+    {
+     "part": 3,
+     "dev": "यत्तपस्यसि कौन्तेय",
+     "ia": "yat tapasyasi kaunteya",
+     "ms": 3420
+    },
+    {
+     "part": 4,
+     "dev": "तत्कुरुष्व मदर्पणम्",
+     "ia": "tat kuruṣva mad-arpaṇam",
+     "ms": 2119
+    }
+   ],
+   "whole_ms": 12289,
+   "speaker": []
+  },
+  {
+   "ref": "9.28",
+   "sort": 28,
+   "sanskrit": "शुभाशुभफलैरेवं मोक्ष्यसे कर्मबन्धनैः ।\nसन्न्यासयोगयुक्तात्मा विमुक्तो मामुपैष्यसि ॥",
+   "transliteration": "śubhāśubha-phalair evaṁ mokṣyase karma-bandhanaiḥ\nsannyāsa-yoga-yuktātmā vimukto mām upaiṣyasi",
+   "translation": "In this way you will be freed from bondage to work and its auspicious and inauspicious results. With your mind fixed on Me in this principle of renunciation, you will be liberated and come to Me.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "शुभाशुभफलैरेवं",
+     "ia": "śubhāśubha-phalair evaṁ",
+     "ms": 2935
+    },
+    {
+     "part": 2,
+     "dev": "मोक्ष्यसे कर्मबन्धनैः",
+     "ia": "mokṣyase karma-bandhanaiḥ",
+     "ms": 3850
+    },
+    {
+     "part": 3,
+     "dev": "सन्न्यासयोगयुक्तात्मा",
+     "ia": "sannyāsa-yoga-yuktātmā",
+     "ms": 3759
+    },
+    {
+     "part": 4,
+     "dev": "विमुक्तो मामुपैष्यसि",
+     "ia": "vimukto mām upaiṣyasi",
+     "ms": 3034
+    }
+   ],
+   "whole_ms": 13780,
+   "speaker": []
+  },
+  {
+   "ref": "9.29",
+   "sort": 29,
+   "sanskrit": "समोऽहं सर्वभूतेषु न मे द्वेष्योऽस्ति न प्रियः ।\nये भजन्ति तु मां भक्त्या मयि ते तेषु चाप्यहम् ॥",
+   "transliteration": "samo ’haṁ sarva-bhūteṣu na me dveṣyo ’sti na priyaḥ\nye bhajanti tu māṁ bhaktyā mayi te teṣu cāpy aham",
+   "translation": "I envy no one, nor am I partial to anyone. I am equal to all. But whoever renders service unto Me in devotion is a friend, is in Me, and I am also a friend to him.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "समोऽहं सर्वभूतेषु",
+     "ia": "samo ’haṁ sarva-bhūteṣu",
+     "ms": 3355
+    },
+    {
+     "part": 2,
+     "dev": "न मे द्वेष्योऽस्ति न प्रियः",
+     "ia": "na me dveṣyo ’sti na priyaḥ",
+     "ms": 3840
+    },
+    {
+     "part": 3,
+     "dev": "ये भजन्ति तु मां भक्त्या",
+     "ia": "ye bhajanti tu māṁ bhaktyā",
+     "ms": 3600
+    },
+    {
+     "part": 4,
+     "dev": "मयि ते तेषु चाप्यहम्",
+     "ia": "mayi te teṣu cāpy aham",
+     "ms": 2878
+    }
+   ],
+   "whole_ms": 13946,
+   "speaker": []
+  },
+  {
+   "ref": "9.30",
+   "sort": 30,
+   "sanskrit": "अपि चेत्सुदुराचारो भजते मामनन्यभाक् ।\nसाधुरेव स मन्तव्यः सम्यग्व्यवसितो हि सः ॥",
+   "transliteration": "api cet su-durācāro bhajate mām ananya-bhāk\nsādhur eva sa mantavyaḥ samyag vyavasito hi saḥ",
+   "translation": "Even if one commits the most abominable action, if he is engaged in devotional service he is to be considered saintly because he is properly situated in his determination.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अपि चेत्सुदुराचारो",
+     "ia": "api cet su-durācāro",
+     "ms": 3195
+    },
+    {
+     "part": 2,
+     "dev": "भजते मामनन्यभाक्",
+     "ia": "bhajate mām ananya-bhāk",
+     "ms": 3830
+    },
+    {
+     "part": 3,
+     "dev": "साधुरेव स मन्तव्यः",
+     "ia": "sādhur eva sa mantavyaḥ",
+     "ms": 3520
+    },
+    {
+     "part": 4,
+     "dev": "सम्यग्व्यवसितो हि सः",
+     "ia": "samyag vyavasito hi saḥ",
+     "ms": 3179
+    }
+   ],
+   "whole_ms": 13889,
+   "speaker": []
+  },
+  {
+   "ref": "9.31",
+   "sort": 31,
+   "sanskrit": "क्षिप्रं भवति धर्मात्मा शश्वच्छान्तिं निगच्छति ।\nकौन्तेय प्रतिजानीहि न मे भक्तः प्रणश्यति ॥",
+   "transliteration": "kṣipraṁ bhavati dharmātmā śaśvac-chāntiṁ nigacchati\nkaunteya pratijānīhi na me bhaktaḥ praṇaśyati",
+   "translation": "He quickly becomes righteous and attains lasting peace. O son of Kuntī, declare it boldly that My devotee never perishes.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "क्षिप्रं भवति धर्मात्मा",
+     "ia": "kṣipraṁ bhavati dharmātmā",
+     "ms": 3265
+    },
+    {
+     "part": 2,
+     "dev": "शश्वच्छान्तिं निगच्छति",
+     "ia": "śaśvac-chāntiṁ nigacchati",
+     "ms": 3780
+    },
+    {
+     "part": 3,
+     "dev": "कौन्तेय प्रतिजानीहि",
+     "ia": "kaunteya pratijānīhi",
+     "ms": 3600
+    },
+    {
+     "part": 4,
+     "dev": "न मे भक्तः प्रणश्यति",
+     "ia": "na me bhaktaḥ praṇaśyati",
+     "ms": 2455
+    }
+   ],
+   "whole_ms": 13401,
+   "speaker": []
+  },
+  {
+   "ref": "9.32",
+   "sort": 32,
+   "sanskrit": "मां हि पार्थ व्यपाश्रित्य येऽपि स्युः पापयोनयः ।\nस्त्रियो वैश्यास्तथा शूद्रास्तेऽपि यान्ति परां गतिम् ॥",
+   "transliteration": "māṁ hi pārtha vyapāśritya ye ’pi syuḥ pāpa-yonayaḥ\nstriyo vaiśyās tathā śūdrās te ’pi yānti parāṁ gatim",
+   "translation": "O son of Pṛthā, those who take shelter in Me, though they be lowborn, women, vaiśyas [merchants] or śūdras [workers], can attain the supreme destination.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "मां हि पार्थ व्यपाश्रित्य",
+     "ia": "māṁ hi pārtha vyapāśritya",
+     "ms": 3545
+    },
+    {
+     "part": 2,
+     "dev": "येऽपि स्युः पापयोनयः",
+     "ia": "ye ’pi syuḥ pāpa-yonayaḥ",
+     "ms": 3729
+    },
+    {
+     "part": 3,
+     "dev": "स्त्रियो वैश्यास्तथा",
+     "ia": "striyo vaiśyās tathā śūdrās",
+     "ms": 3160
+    },
+    {
+     "part": 4,
+     "dev": "शूद्रास्तेऽपि यान्ति परां गतिम्",
+     "ia": "te ’pi yānti parāṁ gatim",
+     "ms": 2910
+    }
+   ],
+   "whole_ms": 13650,
+   "speaker": []
+  },
+  {
+   "ref": "9.33",
+   "sort": 33,
+   "sanskrit": "किं पुनर्ब्राह्मणाः पुण्या भक्ता राजर्षयस्तथा ।\nअनित्यमसुखं लोकमिमं प्राप्य भजस्व माम् ॥",
+   "transliteration": "kiṁ punar brāhmaṇāḥ puṇyā bhaktā rājarṣayas tathā\nanityam asukhaṁ lokam imaṁ prāpya bhajasva mām",
+   "translation": "How much more this is so of the righteous brāhmaṇas, the devotees and the saintly kings. Therefore, having come to this temporary, miserable world, engage in loving service unto Me.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "किं पुनर्ब्राह्मणाः पुण्या",
+     "ia": "kiṁ punar brāhmaṇāḥ puṇyā",
+     "ms": 3545
+    },
+    {
+     "part": 2,
+     "dev": "भक्ता राजर्षयस्तथा",
+     "ia": "bhaktā rājarṣayas tathā",
+     "ms": 3660
+    },
+    {
+     "part": 3,
+     "dev": "अनित्यमसुखं",
+     "ia": "anityam asukhaṁ lokam",
+     "ms": 2710
+    },
+    {
+     "part": 4,
+     "dev": "लोकमिमं प्राप्य भजस्व माम्",
+     "ia": "imaṁ prāpya bhajasva mām",
+     "ms": 2479
+    }
+   ],
+   "whole_ms": 12589,
+   "speaker": []
+  },
+  {
+   "ref": "9.34",
+   "sort": 34,
+   "sanskrit": "मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु ।\nमामेवैष्यसि युक्त्वैवमात्मानं मत्परायणः ॥",
+   "transliteration": "man-manā bhava mad-bhakto mad-yājī māṁ namaskuru\nmām evaiṣyasi yuktvaivam ātmānaṁ mat-parāyaṇaḥ",
+   "translation": "Engage your mind always in thinking of Me, become My devotee, offer obeisances to Me and worship Me. Being completely absorbed in Me, surely you will come to Me.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "मन्मना भव मद्भक्तो",
+     "ia": "man-manā bhava mad-bhakto",
+     "ms": 3145
+    },
+    {
+     "part": 2,
+     "dev": "मद्याजी मां नमस्कुरु",
+     "ia": "mad-yājī māṁ namaskuru",
+     "ms": 3740
+    },
+    {
+     "part": 3,
+     "dev": "मामेवैष्यसि",
+     "ia": "mām evaiṣyasi yuktvaivam",
+     "ms": 2650
+    },
+    {
+     "part": 4,
+     "dev": "युक्त्वैवमात्मानं मत्परायणः",
+     "ia": "ātmānaṁ mat-parāyaṇaḥ",
+     "ms": 2402
+    }
+   ],
+   "whole_ms": 12174,
+   "speaker": []
+  }
+ ]
+}
