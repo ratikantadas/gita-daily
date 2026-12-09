@@ -1,0 +1,26 @@
+name: hf-audio
+on:
+  push:
+    branches: [reels]
+    paths: ["relay/**", ".github/workflows/hf-audio.yml"]
+permissions:
+  contents: write
+jobs:
+  relay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: relay }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install huggingface_hub pyarrow soundfile numpy
+      - run: python relay/relay.py
+      - name: Publish one tar per chapter as release assets
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh release delete audio-hf --repo "$GITHUB_REPOSITORY" --yes --cleanup-tag || true
+          gh release create audio-hf --repo "$GITHUB_REPOSITORY" --target reels --prerelease \
+            --title "Recitation audio for the reel pipeline (temporary)" \
+            --notes "Source: Hugging Face dataset Akpro047/Bhagavad-Gita_Audio (Apache-2.0). Temporary; delete after the reels are made." \
+            out/hf-ch*.tar
