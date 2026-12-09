@@ -1,0 +1,64 @@
+name: render-reels
+on:
+  push:
+    branches: [reels]
+    paths: ["pipeline/**", ".github/workflows/render.yml"]
+permissions:
+  contents: write
+concurrency: { group: render-reels, cancel-in-progress: false }
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 17
+      matrix:
+        ch: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: pipeline, path: src }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libraqm0 >/dev/null
+          pip install -q "pillow>=11" numpy soundfile "kokoro-onnx==0.6.1" onnxruntime
+      - name: Pipeline, model and audio
+        run: |
+          sudo mkdir -p /home/claude && sudo chown "$USER" /home/claude
+          mkdir -p /home/claude/reels/audio/hf /home/claude/reels/tts /home/claude/reels/out
+          cat src/pipeline/pipeline.tgz.part* > p.tgz
+          test "$(sha256sum p.tgz | cut -d' ' -f1)" = "$(cat src/pipeline/sha256)"
+          tar xzf p.tgz -C /home/claude/reels && mkdir -p /home/claude/academy && mv /home/claude/reels/academy/make_academy.py /home/claude/academy/
+          base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          curl -sSL -o /home/claude/reels/tts/kokoro-v1.0.onnx $base/kokoro-v1.0.onnx
+          curl -sSL -o /home/claude/reels/tts/voices-v1.0.bin $base/voices-v1.0.bin
+          C=$(printf %02d ${{ matrix.ch }})
+          curl -sSL -o a.tar https://github.com/${{ github.repository }}/releases/download/audio-hf/hf-ch$C.tar
+          tar xf a.tar
+          for f in ch$C/*.flac; do ffmpeg -v error -y -i "$f" -ar 44100 -ac 1 -c:a pcm_s16le /home/claude/reels/audio/hf/$(basename "$f" .flac).wav; done
+          cp ch$C/meta-ch$C.json /home/claude/reels/audio/hf/
+      - name: Render reels
+        working-directory: /home/claude/reels
+        run: |
+          read A B < <(python3 -c "import json;r=[v['ref'] for v in json.load(open('verses.json')) if v['ref'].startswith('${{ matrix.ch }}.')];print(r[0],r[-1])")
+          python3 batch.py $A $B
+      - name: Academy parts
+        run: python3 /home/claude/academy/make_academy.py ${{ matrix.ch }}
+      - name: Commit to the reels branch
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          C=$(printf %02d ${{ matrix.ch }})
+          git clone -q --filter=blob:none --no-checkout --depth 1 --branch reels https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }} repo
+          cd repo
+          git sparse-checkout set --no-cone /README.md
+          git checkout -q reels
+          mkdir -p reels/ch$C academy/ch$C
+          cp /home/claude/reels/out/GFY-BG-${{ matrix.ch }}.*.mp4 /home/claude/reels/out/GFY-BG-${{ matrix.ch }}.*-cover.jpg /home/claude/reels/out/GFY-BG-${{ matrix.ch }}.*.json reels/ch$C/
+          cp /home/claude/academy/ch$C/* academy/ch$C/
+          git config user.name "gita-daily render"; git config user.email "actions@users.noreply.github.com"
+          git add --sparse reels/ch$C academy/ch$C
+          git commit -q -m "Reels and Academy parts for chapter ${{ matrix.ch }}"
+          for i in 1 2 3 4 5 6 7 8; do git push -q origin HEAD:reels && break; sleep $((RANDOM % 20 + 5)); git pull -q --rebase origin reels || true; done
+          echo "pushed chapter ${{ matrix.ch }}: $(ls reels/ch$C/*.mp4 | wc -l) reels"
