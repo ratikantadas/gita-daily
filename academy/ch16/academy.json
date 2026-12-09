@@ -1,0 +1,675 @@
+{
+ "scripture": "BG",
+ "chapter": 16,
+ "audio_base": "https://raw.githubusercontent.com/ratikantadas/gita-daily/reels/academy/ch16",
+ "reciter": "Swami Brahmananda",
+ "verses": [
+  {
+   "ref": "16.1-3",
+   "sort": 1,
+   "sanskrit": "श्रीभगवानुवाच\nअभयं सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः ।\nदानं दमश्च यज्ञश्च स्वाध्यायस्तप आर्जवम् ॥\nअहिंसा सत्यमक्रोधस्त्यागः शान्तिरपैशुनम् ।\nदया भूतेष्वलोलुप्त्वं मार्दवं ह्रीरचापलम् ॥\nतेजः क्षमा धृतिः शौचमद्रोहो नातिमानिता ।\nभवन्ति सम्पदं दैवीमभिजातस्य भारत ॥",
+   "transliteration": "śrī-bhagavān uvāca\nabhayaṁ sattva-saṁśuddhir jñāna-yoga-vyavasthitiḥ\ndānaṁ damaś ca yajñaś ca svādhyāyas tapa ārjavam\nahiṁsā satyam akrodhas tyāgaḥ śāntir apaiśunam\ndayā bhūteṣv aloluptvaṁ mārdavaṁ hrīr acāpalam\ntejaḥ kṣamā dhṛtiḥ śaucam adroho nāti-mānitā\nbhavanti sampadaṁ daivīm abhijātasya bhārata",
+   "translation": "The Supreme Personality of Godhead said: Fearlessness; purification of one’s existence; cultivation of spiritual knowledge; charity; self-control; performance of sacrifice; study of the Vedas; austerity; simplicity; nonviolence; truthfulness; freedom from anger; renunciation; tranquillity; aversion to faultfinding; compassion for all living entities; freedom from covetousness; gentleness; modesty; steady determination; vigor; forgiveness; fortitude; cleanliness; and freedom from envy and from the passion for honor – these transcendental qualities, O son of Bharata, belong to godly men endowed with divine nature.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अभयं सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः दानं दमश्च यज्ञश्च",
+     "ia": "abhayaṁ sattva-saṁśuddhir jñāna-yoga-vyavasthitiḥ dānaṁ damaś ca yajñaś ca",
+     "ms": 9900
+    },
+    {
+     "part": 2,
+     "dev": "स्वाध्यायस्तप आर्जवम् अहिंसा सत्यमक्रोधस्त्यागः शान्तिरपैशुनम्",
+     "ia": "svādhyāyas tapa ārjavam ahiṁsā satyam akrodhas tyāgaḥ śāntir apaiśunam",
+     "ms": 10621
+    },
+    {
+     "part": 3,
+     "dev": "दया भूतेष्वलोलुप्त्वं मार्दवं ह्रीरचापलम् तेजः क्षमा धृतिः",
+     "ia": "dayā bhūteṣv aloluptvaṁ mārdavaṁ hrīr acāpalam tejaḥ kṣamā dhṛtiḥ śaucam",
+     "ms": 10645
+    },
+    {
+     "part": 4,
+     "dev": "शौचमद्रोहो नातिमानिता भवन्ति सम्पदं दैवीमभिजातस्य भारत",
+     "ia": "adroho nāti-mānitā bhavanti sampadaṁ daivīm abhijātasya bhārata",
+     "ms": 9395
+    }
+   ],
+   "whole_ms": 44538,
+   "speaker": [
+    "śrī-bhagavān uvāca"
+   ]
+  },
+  {
+   "ref": "16.4",
+   "sort": 2,
+   "sanskrit": "दम्भो दर्पोऽभिमानश्च क्रोधः पारुष्यमेव च ।\nअज्ञानं चाभिजातस्य पार्थ सम्पदमासुरीम् ॥",
+   "transliteration": "dambho darpo ’bhimānaś ca krodhaḥ pāruṣyam eva ca\najñānaṁ cābhijātasya pārtha sampadam āsurīm",
+   "translation": "Pride, arrogance, conceit, anger, harshness and ignorance – these qualities belong to those of demoniac nature, O son of Pṛthā.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "दम्भो दर्पोऽभिमानश्च",
+     "ia": "dambho darpo ’bhimānaś ca",
+     "ms": 3765
+    },
+    {
+     "part": 2,
+     "dev": "क्रोधः पारुष्यमेव च",
+     "ia": "krodhaḥ pāruṣyam eva ca",
+     "ms": 3750
+    },
+    {
+     "part": 3,
+     "dev": "अज्ञानं चाभिजातस्य",
+     "ia": "ajñānaṁ cābhijātasya",
+     "ms": 3850
+    },
+    {
+     "part": 4,
+     "dev": "पार्थ सम्पदमासुरीम्",
+     "ia": "pārtha sampadam āsurīm",
+     "ms": 2696
+    }
+   ],
+   "whole_ms": 14383,
+   "speaker": []
+  },
+  {
+   "ref": "16.5",
+   "sort": 3,
+   "sanskrit": "दैवी सम्पद्विमोक्षाय निबन्धायासुरी मता ।\nमा शुचः सम्पदं दैवीमभिजातोऽसि पाण्डव ॥",
+   "transliteration": "daivī sampad vimokṣāya nibandhāyāsurī matā\nmā śucaḥ sampadaṁ daivīm abhijāto ’si pāṇḍava",
+   "translation": "The transcendental qualities are conducive to liberation, whereas the demoniac qualities make for bondage. Do not worry, O son of Pāṇḍu, for you are born with the divine qualities.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "दैवी सम्पद्विमोक्षाय",
+     "ia": "daivī sampad vimokṣāya",
+     "ms": 3745
+    },
+    {
+     "part": 2,
+     "dev": "निबन्धायासुरी मता",
+     "ia": "nibandhāyāsurī matā",
+     "ms": 3720
+    },
+    {
+     "part": 3,
+     "dev": "मा शुचः सम्पदं",
+     "ia": "mā śucaḥ sampadaṁ daivīm",
+     "ms": 2949
+    },
+    {
+     "part": 4,
+     "dev": "दैवीमभिजातोऽसि पाण्डव",
+     "ia": "abhijāto ’si pāṇḍava",
+     "ms": 2706
+    }
+   ],
+   "whole_ms": 13503,
+   "speaker": []
+  },
+  {
+   "ref": "16.6",
+   "sort": 4,
+   "sanskrit": "द्वौ भूतसर्गौ लोकेऽस्मिन्दैव आसुर एव च ।\nदैवो विस्तरशः प्रोक्त आसुरं पार्थ मे शृणु ॥",
+   "transliteration": "dvau bhūta-sargau loke ’smin daiva āsura eva ca\ndaivo vistaraśaḥ prokta āsuraṁ pārtha me śṛṇu",
+   "translation": "O son of Pṛthā, in this world there are two kinds of created beings. One is called divine and the other demoniac. I have already explained to you at length the divine qualities. Now hear from Me of the demoniac.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "द्वौ भूतसर्गौ लोकेऽस्मिन्दैव",
+     "ia": "dvau bhūta-sargau loke ’smin",
+     "ms": 4065
+    },
+    {
+     "part": 2,
+     "dev": "आसुर एव च",
+     "ia": "daiva āsura eva ca",
+     "ms": 3630
+    },
+    {
+     "part": 3,
+     "dev": "दैवो विस्तरशः प्रोक्त",
+     "ia": "daivo vistaraśaḥ prokta",
+     "ms": 3860
+    },
+    {
+     "part": 4,
+     "dev": "आसुरं पार्थ मे शृणु",
+     "ia": "āsuraṁ pārtha me śṛṇu",
+     "ms": 3510
+    }
+   ],
+   "whole_ms": 15450,
+   "speaker": []
+  },
+  {
+   "ref": "16.7",
+   "sort": 5,
+   "sanskrit": "प्रवृत्तिं च निवृत्तिं च जना न विदुरासुराः ।\nन शौचं नापि चाचारो न सत्यं तेषु विद्यते ॥",
+   "transliteration": "pravṛttiṁ ca nivṛttiṁ ca janā na vidur āsurāḥ\nna śaucaṁ nāpi cācāro na satyaṁ teṣu vidyate",
+   "translation": "Those who are demoniac do not know what is to be done and what is not to be done. Neither cleanliness nor proper behavior nor truth is found in them.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "प्रवृत्तिं च निवृत्तिं च",
+     "ia": "pravṛttiṁ ca nivṛttiṁ ca",
+     "ms": 3155
+    },
+    {
+     "part": 2,
+     "dev": "जना न विदुरासुराः",
+     "ia": "janā na vidur āsurāḥ",
+     "ms": 3880
+    },
+    {
+     "part": 3,
+     "dev": "न शौचं नापि चाचारो",
+     "ia": "na śaucaṁ nāpi cācāro",
+     "ms": 3879
+    },
+    {
+     "part": 4,
+     "dev": "न सत्यं तेषु विद्यते",
+     "ia": "na satyaṁ teṣu vidyate",
+     "ms": 2871
+    }
+   ],
+   "whole_ms": 14252,
+   "speaker": []
+  },
+  {
+   "ref": "16.8",
+   "sort": 6,
+   "sanskrit": "असत्यमप्रतिष्ठं ते जगदाहुरनीश्वरम् ।\nअपरस्परसम्भूतं किमन्यत्कामहैतुकम् ॥",
+   "transliteration": "asatyam apratiṣṭhaṁ te jagad āhur anīśvaram\naparaspara-sambhūtaṁ kim anyat kāma-haitukam",
+   "translation": "They say that this world is unreal, with no foundation, no God in control. They say it is produced of sex desire and has no cause other than lust.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "असत्यमप्रतिष्ठं ते",
+     "ia": "asatyam apratiṣṭhaṁ te",
+     "ms": 3205
+    },
+    {
+     "part": 2,
+     "dev": "जगदाहुरनीश्वरम्",
+     "ia": "jagad āhur anīśvaram",
+     "ms": 3620
+    },
+    {
+     "part": 3,
+     "dev": "अपरस्परसम्भूतं",
+     "ia": "aparaspara-sambhūtaṁ",
+     "ms": 3430
+    },
+    {
+     "part": 4,
+     "dev": "किमन्यत्कामहैतुकम्",
+     "ia": "kim anyat kāma-haitukam",
+     "ms": 3131
+    }
+   ],
+   "whole_ms": 13712,
+   "speaker": []
+  },
+  {
+   "ref": "16.9",
+   "sort": 7,
+   "sanskrit": "एतां दृष्टिमवष्टभ्य नष्टात्मानोऽल्पबुद्धयः ।\nप्रभवन्त्युग्रकर्माणः क्षयाय जगतोऽहिताः ॥",
+   "transliteration": "etāṁ dṛṣṭim avaṣṭabhya naṣṭātmāno ’lpa-buddhayaḥ\nprabhavanty ugra-karmāṇaḥ kṣayāya jagato ’hitāḥ",
+   "translation": "Following such conclusions, the demoniac, who are lost to themselves and who have no intelligence, engage in unbeneficial, horrible works meant to destroy the world.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "एतां दृष्टिमवष्टभ्य",
+     "ia": "etāṁ dṛṣṭim avaṣṭabhya",
+     "ms": 3505
+    },
+    {
+     "part": 2,
+     "dev": "नष्टात्मानोऽल्पबुद्धयः",
+     "ia": "naṣṭātmāno ’lpa-buddhayaḥ",
+     "ms": 4240
+    },
+    {
+     "part": 3,
+     "dev": "प्रभवन्त्युग्रकर्माणः",
+     "ia": "prabhavanty ugra-karmāṇaḥ",
+     "ms": 3629
+    },
+    {
+     "part": 4,
+     "dev": "क्षयाय जगतोऽहिताः",
+     "ia": "kṣayāya jagato ’hitāḥ",
+     "ms": 2633
+    }
+   ],
+   "whole_ms": 14396,
+   "speaker": []
+  },
+  {
+   "ref": "16.10",
+   "sort": 8,
+   "sanskrit": "काममाश्रित्य दुष्पूरं दम्भमानमदान्विताः ।\nमोहाद्गृहीत्वासद्ग्राहान्प्रवर्तन्तेऽशुचिव्रताः ॥",
+   "transliteration": "kāmam āśritya duṣpūraṁ dambha-māna-madānvitāḥ\nmohād gṛhītvāsad-grāhān pravartante ’śuci-vratāḥ",
+   "translation": "Taking shelter of insatiable lust and absorbed in the conceit of pride and false prestige, the demoniac, thus illusioned, are always sworn to unclean work, attracted by the impermanent.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "काममाश्रित्य दुष्पूरं",
+     "ia": "kāmam āśritya duṣpūraṁ",
+     "ms": 3275
+    },
+    {
+     "part": 2,
+     "dev": "दम्भमानमदान्विताः",
+     "ia": "dambha-māna-madānvitāḥ",
+     "ms": 3740
+    },
+    {
+     "part": 3,
+     "dev": "मोहाद्गृहीत्वासद्ग्राहान्",
+     "ia": "mohād gṛhītvāsad-grāhān",
+     "ms": 4000
+    },
+    {
+     "part": 4,
+     "dev": "प्रवर्तन्तेऽशुचिव्रताः",
+     "ia": "pravartante ’śuci-vratāḥ",
+     "ms": 3011
+    }
+   ],
+   "whole_ms": 14914,
+   "speaker": []
+  },
+  {
+   "ref": "16.11-12",
+   "sort": 9,
+   "sanskrit": "चिन्तामपरिमेयां च प्रलयान्तामुपाश्रिताः ।\nकामोपभोगपरमा एतावदिति निश्चिताः ॥\nआशापाशशतैर्बद्धाः कामक्रोधपरायणाः ।\nईहन्ते कामभोगार्थमन्यायेनार्थसञ्चयान् ॥",
+   "transliteration": "cintām aparimeyāṁ ca pralayāntām upāśritāḥ\nkāmopabhoga-paramā etāvad iti niścitāḥ\nāśā-pāśa-śatair baddhāḥ kāma-krodha-parāyaṇāḥ\nīhante kāma-bhogārtham anyāyenārtha-sañcayān",
+   "translation": "They believe that to gratify the senses is the prime necessity of human civilization. Thus until the end of life their anxiety is immeasurable. Bound by a network of hundreds of thousands of desires and absorbed in lust and anger, they secure money by illegal means for sense gratification.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "चिन्तामपरिमेयां च प्रलयान्तामुपाश्रिताः",
+     "ia": "cintām aparimeyāṁ ca pralayāntām upāśritāḥ",
+     "ms": 8155
+    },
+    {
+     "part": 2,
+     "dev": "कामोपभोगपरमा एतावदिति निश्चिताः",
+     "ia": "kāmopabhoga-paramā etāvad iti niścitāḥ",
+     "ms": 6559
+    },
+    {
+     "part": 3,
+     "dev": "आशापाशशतैर्बद्धाः कामक्रोधपरायणाः",
+     "ia": "āśā-pāśa-śatair baddhāḥ kāma-krodha-parāyaṇāḥ",
+     "ms": 8760
+    },
+    {
+     "part": 4,
+     "dev": "ईहन्ते कामभोगार्थमन्यायेनार्थसञ्चयान्",
+     "ia": "īhante kāma-bhogārtham anyāyenārtha-sañcayān",
+     "ms": 6298
+    }
+   ],
+   "whole_ms": 30447,
+   "speaker": []
+  },
+  {
+   "ref": "16.13-15",
+   "sort": 10,
+   "sanskrit": "इदमद्य मया लब्धमिमं प्राप्स्ये मनोरथम् ।\nइदमस्तीदमपि मे भविष्यति पुनर्धनम् ॥\nअसौ मया हतः शत्रुर्हनिष्ये चापरानपि ।\nईश्वरोऽहमहं भोगी सिद्धोऽहं बलवान्सुखी ॥\nआढ्योऽभिजनवानस्मि कोऽन्योऽस्ति सदृशो मया ।\nयक्ष्ये दास्यामि मोदिष्य इत्यज्ञानविमोहिताः ॥",
+   "transliteration": "idam adya mayā labdham imaṁ prāpsye manoratham\nidam astīdam api me bhaviṣyati punar dhanam\nasau mayā hataḥ śatrur haniṣye cāparān api\nīśvaro ’ham ahaṁ bhogī siddho ’haṁ balavān sukhī\nāḍhyo ’bhijanavān asmi ko ’nyo ’sti sadṛśo mayā\nyakṣye dāsyāmi modiṣya ity ajñāna-vimohitāḥ",
+   "translation": "The demoniac person thinks: “So much wealth do I have today, and I will gain more according to my schemes. So much is mine now, and it will increase in the future, more and more. He is my enemy, and I have killed him, and my other enemies will also be killed. I am the lord of everything. I am the enjoyer. I am perfect, powerful and happy. I am the richest man, surrounded by aristocratic relatives. There is none so powerful and happy as I am. I shall perform sacrifices, I shall give some charity, and thus I shall rejoice.” In this way, such persons are deluded by ignorance.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "इदमद्य मया लब्धमिमं प्राप्स्ये मनोरथम् इदमस्तीदमपि मे",
+     "ia": "idam adya mayā labdham imaṁ prāpsye manoratham idam astīdam api me",
+     "ms": 8225
+    },
+    {
+     "part": 2,
+     "dev": "भविष्यति पुनर्धनम् असौ मया हतः शत्रुर्हनिष्ये चापरानपि",
+     "ia": "bhaviṣyati punar dhanam asau mayā hataḥ śatrur haniṣye cāparān api",
+     "ms": 8564
+    },
+    {
+     "part": 3,
+     "dev": "ईश्वरोऽहमहं भोगी सिद्धोऽहं बलवान्सुखी आढ्योऽभिजनवानस्मि",
+     "ia": "īśvaro ’ham ahaṁ bhogī siddho ’haṁ balavān sukhī āḍhyo ’bhijanavān asmi",
+     "ms": 10434
+    },
+    {
+     "part": 4,
+     "dev": "कोऽन्योऽस्ति सदृशो मया यक्ष्ये दास्यामि मोदिष्य इत्यज्ञानविमोहिताः",
+     "ia": "ko ’nyo ’sti sadṛśo mayā yakṣye dāsyāmi modiṣya ity ajñāna-vimohitāḥ",
+     "ms": 11396
+    }
+   ],
+   "whole_ms": 39153,
+   "speaker": []
+  },
+  {
+   "ref": "16.16",
+   "sort": 11,
+   "sanskrit": "अनेकचित्तविभ्रान्ता मोहजालसमावृताः ।\nप्रसक्ताः कामभोगेषु पतन्ति नरकेऽशुचौ ॥",
+   "transliteration": "aneka-citta-vibhrāntā moha-jāla-samāvṛtāḥ\nprasaktāḥ kāma-bhogeṣu patanti narake ’śucau",
+   "translation": "Thus perplexed by various anxieties and bound by a network of illusions, they become too strongly attached to sense enjoyment and fall down into hell.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अनेकचित्तविभ्रान्ता",
+     "ia": "aneka-citta-vibhrāntā",
+     "ms": 3465
+    },
+    {
+     "part": 2,
+     "dev": "मोहजालसमावृताः",
+     "ia": "moha-jāla-samāvṛtāḥ",
+     "ms": 4130
+    },
+    {
+     "part": 3,
+     "dev": "प्रसक्ताः कामभोगेषु",
+     "ia": "prasaktāḥ kāma-bhogeṣu",
+     "ms": 3980
+    },
+    {
+     "part": 4,
+     "dev": "पतन्ति नरकेऽशुचौ",
+     "ia": "patanti narake ’śucau",
+     "ms": 2578
+    }
+   ],
+   "whole_ms": 14446,
+   "speaker": []
+  },
+  {
+   "ref": "16.17",
+   "sort": 12,
+   "sanskrit": "आत्मसम्भाविताः स्तब्धा धनमानमदान्विताः ।\nयजन्ते नामयज्ञैस्ते दम्भेनाविधिपूर्वकम् ॥",
+   "transliteration": "ātma-sambhāvitāḥ stabdhā dhana-māna-madānvitāḥ\nyajante nāma-yajñais te dambhenāvidhi-pūrvakam",
+   "translation": "Self-complacent and always impudent, deluded by wealth and false prestige, they sometimes proudly perform sacrifices in name only, without following any rules or regulations.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "आत्मसम्भाविताः स्तब्धा",
+     "ia": "ātma-sambhāvitāḥ stabdhā",
+     "ms": 3905
+    },
+    {
+     "part": 2,
+     "dev": "धनमानमदान्विताः",
+     "ia": "dhana-māna-madānvitāḥ",
+     "ms": 4170
+    },
+    {
+     "part": 3,
+     "dev": "यजन्ते नामयज्ञैस्ते",
+     "ia": "yajante nāma-yajñais te",
+     "ms": 4130
+    },
+    {
+     "part": 4,
+     "dev": "दम्भेनाविधिपूर्वकम्",
+     "ia": "dambhenāvidhi-pūrvakam",
+     "ms": 3339
+    }
+   ],
+   "whole_ms": 15849,
+   "speaker": []
+  },
+  {
+   "ref": "16.18",
+   "sort": 13,
+   "sanskrit": "अहङ्कारं बलं दर्पं कामं क्रोधं च संश्रिताः ।\nमामात्मपरदेहेषु प्रद्विषन्तोऽभ्यसूयकाः ॥",
+   "transliteration": "ahaṅkāraṁ balaṁ darpaṁ kāmaṁ krodhaṁ ca saṁśritāḥ\nmām ātma-para-deheṣu pradviṣanto ’bhyasūyakāḥ",
+   "translation": "Bewildered by false ego, strength, pride, lust and anger, the demons become envious of the Supreme Personality of Godhead, who is situated in their own bodies and in the bodies of others, and blaspheme against the real religion.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अहङ्कारं बलं दर्पं",
+     "ia": "ahaṅkāraṁ balaṁ darpaṁ",
+     "ms": 3335
+    },
+    {
+     "part": 2,
+     "dev": "कामं क्रोधं च संश्रिताः",
+     "ia": "kāmaṁ krodhaṁ ca saṁśritāḥ",
+     "ms": 4490
+    },
+    {
+     "part": 3,
+     "dev": "मामात्मपरदेहेषु",
+     "ia": "mām ātma-para-deheṣu",
+     "ms": 3680
+    },
+    {
+     "part": 4,
+     "dev": "प्रद्विषन्तोऽभ्यसूयकाः",
+     "ia": "pradviṣanto ’bhyasūyakāḥ",
+     "ms": 3135
+    }
+   ],
+   "whole_ms": 15160,
+   "speaker": []
+  },
+  {
+   "ref": "16.19",
+   "sort": 14,
+   "sanskrit": "तानहं द्विषतः क्रूरान्संसारेषु नराधमान् ।\nक्षिपाम्यजस्रमशुभानासुरीष्वेव योनिषु ॥",
+   "transliteration": "tān ahaṁ dviṣataḥ krūrān saṁsāreṣu narādhamān\nkṣipāmy ajasram aśubhān āsurīṣv eva yoniṣu",
+   "translation": "Those who are envious and mischievous, who are the lowest among men, I perpetually cast into the ocean of material existence, into various demoniac species of life.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "तानहं द्विषतः",
+     "ia": "tān ahaṁ dviṣataḥ krūrān",
+     "ms": 2875
+    },
+    {
+     "part": 2,
+     "dev": "क्रूरान्संसारेषु नराधमान्",
+     "ia": "saṁsāreṣu narādhamān",
+     "ms": 3300
+    },
+    {
+     "part": 3,
+     "dev": "क्षिपाम्यजस्रमशुभानासुरीष्वेव",
+     "ia": "kṣipāmy ajasram aśubhān",
+     "ms": 2860
+    },
+    {
+     "part": 4,
+     "dev": "योनिषु",
+     "ia": "āsurīṣv eva yoniṣu",
+     "ms": 2646
+    }
+   ],
+   "whole_ms": 12302,
+   "speaker": []
+  },
+  {
+   "ref": "16.20",
+   "sort": 15,
+   "sanskrit": "आसुरीं योनिमापन्ना मूढा जन्मनि जन्मनि ।\nमामप्राप्यैव कौन्तेय ततो यान्त्यधमां गतिम् ॥",
+   "transliteration": "āsurīṁ yonim āpannā mūḍhā janmani janmani\nmām aprāpyaiva kaunteya tato yānty adhamāṁ gatim",
+   "translation": "Attaining repeated birth amongst the species of demoniac life, O son of Kuntī, such persons can never approach Me. Gradually they sink down to the most abominable type of existence.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "आसुरीं योनिमापन्ना",
+     "ia": "āsurīṁ yonim āpannā",
+     "ms": 3645
+    },
+    {
+     "part": 2,
+     "dev": "मूढा जन्मनि जन्मनि",
+     "ia": "mūḍhā janmani janmani",
+     "ms": 3930
+    },
+    {
+     "part": 3,
+     "dev": "मामप्राप्यैव कौन्तेय",
+     "ia": "mām aprāpyaiva kaunteya",
+     "ms": 4210
+    },
+    {
+     "part": 4,
+     "dev": "ततो यान्त्यधमां गतिम्",
+     "ia": "tato yānty adhamāṁ gatim",
+     "ms": 3405
+    }
+   ],
+   "whole_ms": 15300,
+   "speaker": []
+  },
+  {
+   "ref": "16.21",
+   "sort": 16,
+   "sanskrit": "त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः ।\nकामः क्रोधस्तथा लोभस्तस्मादेतत्त्रयं त्यजेत् ॥",
+   "transliteration": "tri-vidhaṁ narakasyedaṁ dvāraṁ nāśanam ātmanaḥ\nkāmaḥ krodhas tathā lobhas tasmād etat trayaṁ tyajet",
+   "translation": "There are three gates leading to this hell – lust, anger and greed. Every sane man should give these up, for they lead to the degradation of the soul.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "त्रिविधं नरकस्येदं",
+     "ia": "tri-vidhaṁ narakasyedaṁ",
+     "ms": 3690
+    },
+    {
+     "part": 2,
+     "dev": "द्वारं नाशनमात्मनः",
+     "ia": "dvāraṁ nāśanam ātmanaḥ",
+     "ms": 3840
+    },
+    {
+     "part": 3,
+     "dev": "कामः क्रोधस्तथा",
+     "ia": "kāmaḥ krodhas tathā lobhas",
+     "ms": 3230
+    },
+    {
+     "part": 4,
+     "dev": "लोभस्तस्मादेतत्त्रयं त्यजेत्",
+     "ia": "tasmād etat trayaṁ tyajet",
+     "ms": 2980
+    }
+   ],
+   "whole_ms": 13980,
+   "speaker": []
+  },
+  {
+   "ref": "16.22",
+   "sort": 17,
+   "sanskrit": "एतैर्विमुक्तः कौन्तेय तमोद्वारैस्त्रिभिर्नरः ।\nआचरत्यात्मनः श्रेयस्ततो याति परां गतिम् ॥",
+   "transliteration": "etair vimuktaḥ kaunteya tamo-dvārais tribhir naraḥ\nācaraty ātmanaḥ śreyas tato yāti parāṁ gatim",
+   "translation": "The man who has escaped these three gates of hell, O son of Kuntī, performs acts conducive to self-realization and thus gradually attains the supreme destination.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "एतैर्विमुक्तः कौन्तेय",
+     "ia": "etair vimuktaḥ kaunteya",
+     "ms": 4760
+    },
+    {
+     "part": 2,
+     "dev": "तमोद्वारैस्त्रिभिर्नरः",
+     "ia": "tamo-dvārais tribhir naraḥ",
+     "ms": 3940
+    },
+    {
+     "part": 3,
+     "dev": "आचरत्यात्मनः",
+     "ia": "ācaraty ātmanaḥ śreyas",
+     "ms": 3080
+    },
+    {
+     "part": 4,
+     "dev": "श्रेयस्ततो याति परां गतिम्",
+     "ia": "tato yāti parāṁ gatim",
+     "ms": 2834
+    }
+   ],
+   "whole_ms": 14910,
+   "speaker": []
+  },
+  {
+   "ref": "16.23",
+   "sort": 18,
+   "sanskrit": "यः शास्त्रविधिमुत्सृज्य वर्तते कामकारतः ।\nन स सिद्धिमवाप्नोति न सुखं न परां गतिम् ॥",
+   "transliteration": "yaḥ śāstra-vidhim utsṛjya vartate kāma-kārataḥ\nna sa siddhim avāpnoti na sukhaṁ na parāṁ gatim",
+   "translation": "He who discards scriptural injunctions and acts according to his own whims attains neither perfection, nor happiness, nor the supreme destination.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यः शास्त्रविधिमुत्सृज्य",
+     "ia": "yaḥ śāstra-vidhim utsṛjya",
+     "ms": 3315
+    },
+    {
+     "part": 2,
+     "dev": "वर्तते कामकारतः",
+     "ia": "vartate kāma-kārataḥ",
+     "ms": 3630
+    },
+    {
+     "part": 3,
+     "dev": "न स सिद्धिमवाप्नोति",
+     "ia": "na sa siddhim avāpnoti",
+     "ms": 3460
+    },
+    {
+     "part": 4,
+     "dev": "न सुखं न परां गतिम्",
+     "ia": "na sukhaṁ na parāṁ gatim",
+     "ms": 2416
+    }
+   ],
+   "whole_ms": 13043,
+   "speaker": []
+  },
+  {
+   "ref": "16.24",
+   "sort": 19,
+   "sanskrit": "तस्माच्छास्त्रं प्रमाणं ते कार्याकार्यव्यवस्थितौ ।\nज्ञात्वा शास्त्रविधानोक्तं कर्म कर्तुमिहार्हसि ॥",
+   "transliteration": "tasmāc chāstraṁ pramāṇaṁ te kāryākārya-vyavasthitau\njñātvā śāstra-vidhānoktaṁ karma kartum ihārhasi",
+   "translation": "One should therefore understand what is duty and what is not duty by the regulations of the scriptures. Knowing such rules and regulations, one should act so that he may gradually be elevated.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "तस्माच्छास्त्रं प्रमाणं ते",
+     "ia": "tasmāc chāstraṁ pramāṇaṁ te",
+     "ms": 3935
+    },
+    {
+     "part": 2,
+     "dev": "कार्याकार्यव्यवस्थितौ",
+     "ia": "kāryākārya-vyavasthitau",
+     "ms": 4040
+    },
+    {
+     "part": 3,
+     "dev": "ज्ञात्वा शास्त्रविधानोक्तं",
+     "ia": "jñātvā śāstra-vidhānoktaṁ",
+     "ms": 4200
+    },
+    {
+     "part": 4,
+     "dev": "कर्म कर्तुमिहार्हसि",
+     "ia": "karma kartum ihārhasi",
+     "ms": 2115
+    }
+   ],
+   "whole_ms": 14541,
+   "speaker": []
+  }
+ ]
+}
