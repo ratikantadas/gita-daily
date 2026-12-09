@@ -1,0 +1,992 @@
+{
+ "scripture": "BG",
+ "chapter": 8,
+ "audio_base": "https://raw.githubusercontent.com/ratikantadas/gita-daily/reels/academy/ch08",
+ "reciter": "Swami Brahmananda",
+ "verses": [
+  {
+   "ref": "8.1",
+   "sort": 1,
+   "sanskrit": "अर्जुन उवाच\nकिं तद्ब्रह्म किमध्यात्मं किं कर्म पुरुषोत्तम ।\nअधिभूतं च किं प्रोक्तमधिदैवं किमुच्यते ॥",
+   "transliteration": "arjuna uvāca\nkiṁ tad brahma kim adhyātmaṁ kiṁ karma puruṣottama\nadhibhūtaṁ ca kiṁ proktam adhidaivaṁ kim ucyate",
+   "translation": "Arjuna inquired: O my Lord, O Supreme Person, what is Brahman? What is the self? What are fruitive activities? What is this material manifestation? And what are the demigods? Please explain this to me.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "किं तद्ब्रह्म किमध्यात्मं",
+     "ia": "kiṁ tad brahma kim adhyātmaṁ",
+     "ms": 3440
+    },
+    {
+     "part": 2,
+     "dev": "किं कर्म पुरुषोत्तम",
+     "ia": "kiṁ karma puruṣottama",
+     "ms": 3139
+    },
+    {
+     "part": 3,
+     "dev": "अधिभूतं च किं",
+     "ia": "adhibhūtaṁ ca kiṁ proktam",
+     "ms": 2580
+    },
+    {
+     "part": 4,
+     "dev": "प्रोक्तमधिदैवं किमुच्यते",
+     "ia": "adhidaivaṁ kim ucyate",
+     "ms": 2337
+    }
+   ],
+   "whole_ms": 14604,
+   "speaker": [
+    "arjuna uvāca"
+   ]
+  },
+  {
+   "ref": "8.2",
+   "sort": 2,
+   "sanskrit": "अधियज्ञः कथं कोऽत्र देहेऽस्मिन्मधुसूदन ।\nप्रयाणकाले च कथं ज्ञेयोऽसि नियतात्मभिः ॥",
+   "transliteration": "adhiyajñaḥ kathaṁ ko ’tra dehe ’smin madhusūdana\nprayāṇa-kāle ca kathaṁ jñeyo ’si niyatātmabhiḥ",
+   "translation": "Who is the Lord of sacrifice, and how does He live in the body, O Madhusūdana? And how can those engaged in devotional service know You at the time of death?",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अधियज्ञः कथं कोऽत्र",
+     "ia": "adhiyajñaḥ kathaṁ ko ’tra",
+     "ms": 2985
+    },
+    {
+     "part": 2,
+     "dev": "देहेऽस्मिन्मधुसूदन",
+     "ia": "dehe ’smin madhusūdana",
+     "ms": 3500
+    },
+    {
+     "part": 3,
+     "dev": "प्रयाणकाले च कथं",
+     "ia": "prayāṇa-kāle ca kathaṁ",
+     "ms": 3109
+    },
+    {
+     "part": 4,
+     "dev": "ज्ञेयोऽसि नियतात्मभिः",
+     "ia": "jñeyo ’si niyatātmabhiḥ",
+     "ms": 3115
+    }
+   ],
+   "whole_ms": 12901,
+   "speaker": []
+  },
+  {
+   "ref": "8.3",
+   "sort": 3,
+   "sanskrit": "श्रीभगवानुवाच\nअक्षरं ब्रह्म परमं स्वभावोऽध्यात्ममुच्यते ।\nभूतभावोद्भवकरो विसर्गः कर्मसंज्ञितः ॥",
+   "transliteration": "śrī-bhagavān uvāca\nakṣaraṁ brahma paramaṁ svabhāvo ’dhyātmam ucyate\nbhūta-bhāvodbhava-karo visargaḥ karma-saṁjñitaḥ",
+   "translation": "The Supreme Personality of Godhead said: The indestructible, transcendental living entity is called Brahman, and his eternal nature is called adhyātma, the self. Action pertaining to the development of the material bodies of the living entities is called karma, or fruitive activities.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अक्षरं ब्रह्म परमं",
+     "ia": "akṣaraṁ brahma paramaṁ",
+     "ms": 2940
+    },
+    {
+     "part": 2,
+     "dev": "स्वभावोऽध्यात्ममुच्यते",
+     "ia": "svabhāvo ’dhyātmam ucyate",
+     "ms": 3810
+    },
+    {
+     "part": 3,
+     "dev": "भूतभावोद्भवकरो",
+     "ia": "bhūta-bhāvodbhava-karo",
+     "ms": 3180
+    },
+    {
+     "part": 4,
+     "dev": "विसर्गः कर्मसंज्ञितः",
+     "ia": "visargaḥ karma-saṁjñitaḥ",
+     "ms": 2895
+    }
+   ],
+   "whole_ms": 16220,
+   "speaker": [
+    "śrī-bhagavān uvāca"
+   ]
+  },
+  {
+   "ref": "8.4",
+   "sort": 4,
+   "sanskrit": "अधिभूतं क्षरो भावः पुरुषश्चाधिदैवतम् ।\nअधियज्ञोऽहमेवात्र देहे देहभृतां वर ॥",
+   "transliteration": "adhibhūtaṁ kṣaro bhāvaḥ puruṣaś cādhidaivatam\nadhiyajño ’ham evātra dehe deha-bhṛtāṁ vara",
+   "translation": "O best of the embodied beings, the physical nature, which is constantly changing, is called adhibhūta [the material manifestation]. The universal form of the Lord, which includes all the demigods, like those of the sun and moon, is called adhidaiva. And I, the Supreme Lord, represented as the Supersoul in the heart of every embodied being, am called adhiyajña [the Lord of sacrifice].",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अधिभूतं क्षरो भावः",
+     "ia": "adhibhūtaṁ kṣaro bhāvaḥ",
+     "ms": 4229
+    },
+    {
+     "part": 2,
+     "dev": "पुरुषश्चाधिदैवतम्",
+     "ia": "puruṣaś cādhidaivatam",
+     "ms": 3150
+    },
+    {
+     "part": 3,
+     "dev": "अधियज्ञोऽहमेवात्र",
+     "ia": "adhiyajño ’ham evātra",
+     "ms": 3430
+    },
+    {
+     "part": 4,
+     "dev": "देहे देहभृतां वर",
+     "ia": "dehe deha-bhṛtāṁ vara",
+     "ms": 2875
+    }
+   ],
+   "whole_ms": 13971,
+   "speaker": []
+  },
+  {
+   "ref": "8.5",
+   "sort": 5,
+   "sanskrit": "अन्तकाले च मामेव स्मरन्मुक्त्वा कलेवरम् ।\nयः प्रयाति स मद्भावं याति नास्त्यत्र संशयः ॥",
+   "transliteration": "anta-kāle ca mām eva smaran muktvā kalevaram\nyaḥ prayāti sa mad-bhāvaṁ yāti nāsty atra saṁśayaḥ",
+   "translation": "And whoever, at the end of his life, quits his body remembering Me alone at once attains My nature. Of this there is no doubt.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अन्तकाले च मामेव",
+     "ia": "anta-kāle ca mām eva",
+     "ms": 4200
+    },
+    {
+     "part": 2,
+     "dev": "स्मरन्मुक्त्वा कलेवरम्",
+     "ia": "smaran muktvā kalevaram",
+     "ms": 3540
+    },
+    {
+     "part": 3,
+     "dev": "यः प्रयाति स मद्भावं",
+     "ia": "yaḥ prayāti sa mad-bhāvaṁ",
+     "ms": 3290
+    },
+    {
+     "part": 4,
+     "dev": "याति नास्त्यत्र संशयः",
+     "ia": "yāti nāsty atra saṁśayaḥ",
+     "ms": 2751
+    }
+   ],
+   "whole_ms": 13983,
+   "speaker": []
+  },
+  {
+   "ref": "8.6",
+   "sort": 6,
+   "sanskrit": "यं यं वापि स्मरन्भावं त्यजत्यन्ते कलेवरम् ।\nतं तमेवैति कौन्तेय सदा तद्भावभावितः ॥",
+   "transliteration": "yaṁ yaṁ vāpi smaran bhāvaṁ tyajaty ante kalevaram\ntaṁ tam evaiti kaunteya sadā tad-bhāva-bhāvitaḥ",
+   "translation": "Whatever state of being one remembers when he quits his body, O son of Kuntī, that state he will attain without fail.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यं यं वापि स्मरन्भावं",
+     "ia": "yaṁ yaṁ vāpi smaran bhāvaṁ",
+     "ms": 3414
+    },
+    {
+     "part": 2,
+     "dev": "त्यजत्यन्ते कलेवरम्",
+     "ia": "tyajaty ante kalevaram",
+     "ms": 3360
+    },
+    {
+     "part": 3,
+     "dev": "तं तमेवैति कौन्तेय",
+     "ia": "taṁ tam evaiti kaunteya",
+     "ms": 3470
+    },
+    {
+     "part": 4,
+     "dev": "सदा तद्भावभावितः",
+     "ia": "sadā tad-bhāva-bhāvitaḥ",
+     "ms": 3090
+    }
+   ],
+   "whole_ms": 13550,
+   "speaker": []
+  },
+  {
+   "ref": "8.7",
+   "sort": 7,
+   "sanskrit": "तस्मात्सर्वेषु कालेषु मामनुस्मर युध्य च ।\nमय्यर्पितमनोबुद्धिर्मामेवैष्यस्यसंशयः ॥",
+   "transliteration": "tasmāt sarveṣu kāleṣu mām anusmara yudhya ca\nmayy arpita-mano-buddhir mām evaiṣyasy asaṁśayaḥ",
+   "translation": "Therefore, Arjuna, you should always think of Me in the form of Kṛṣṇa and at the same time carry out your prescribed duty of fighting. With your activities dedicated to Me and your mind and intelligence fixed on Me, you will attain Me without doubt.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "तस्मात्सर्वेषु कालेषु",
+     "ia": "tasmāt sarveṣu kāleṣu",
+     "ms": 570
+    },
+    {
+     "part": 2,
+     "dev": "मामनुस्मर युध्य च",
+     "ia": "mām anusmara yudhya ca",
+     "ms": 3720
+    },
+    {
+     "part": 3,
+     "dev": "मय्यर्पितमनोबुद्धिर्",
+     "ia": "mayy arpita-mano-buddhir",
+     "ms": 3170
+    },
+    {
+     "part": 4,
+     "dev": "मामेवैष्यस्यसंशयः",
+     "ia": "mām evaiṣyasy asaṁśayaḥ",
+     "ms": 5298
+    }
+   ],
+   "whole_ms": 12997,
+   "speaker": []
+  },
+  {
+   "ref": "8.8",
+   "sort": 8,
+   "sanskrit": "अभ्यासयोगयुक्तेन चेतसा नान्यगामिना ।\nपरमं पुरुषं दिव्यं याति पार्थानुचिन्तयन् ॥",
+   "transliteration": "abhyāsa-yoga-yuktena cetasā nānya-gāminā\nparamaṁ puruṣaṁ divyaṁ yāti pārthānucintayan",
+   "translation": "He who meditates on Me as the Supreme Personality of Godhead, his mind constantly engaged in remembering Me, undeviated from the path, he, O Pārtha, is sure to reach Me.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अभ्यासयोगयुक्तेन",
+     "ia": "abhyāsa-yoga-yuktena",
+     "ms": 3045
+    },
+    {
+     "part": 2,
+     "dev": "चेतसा नान्यगामिना",
+     "ia": "cetasā nānya-gāminā",
+     "ms": 3579
+    },
+    {
+     "part": 3,
+     "dev": "परमं पुरुषं दिव्यं",
+     "ia": "paramaṁ puruṣaṁ divyaṁ",
+     "ms": 2990
+    },
+    {
+     "part": 4,
+     "dev": "याति पार्थानुचिन्तयन्",
+     "ia": "yāti pārthānucintayan",
+     "ms": 2654
+    }
+   ],
+   "whole_ms": 12459,
+   "speaker": []
+  },
+  {
+   "ref": "8.9",
+   "sort": 9,
+   "sanskrit": "कविं पुराणमनुशासितार-\nमणोरणीयांसमनुस्मरेद्यः ।\nसर्वस्य धातारमचिन्त्यरूप-\nमादित्यवर्णं तमसः परस्तात् ॥",
+   "transliteration": "kaviṁ purāṇam anuśāsitāram\naṇor aṇīyāṁsam anusmared yaḥ\nsarvasya dhātāram acintya-rūpam\nāditya-varṇaṁ tamasaḥ parastāt",
+   "translation": "One should meditate upon the Supreme Person as the one who knows everything, as He who is the oldest, who is the controller, who is smaller than the smallest, who is the maintainer of everything, who is inconceivable, beyond all material conception, and who is always a person. He is luminous like the sun, and He is transcendental, beyond this material nature.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "कविं पुराणमनुशासितार-",
+     "ia": "kaviṁ purāṇam anuśāsitāram",
+     "ms": 3275
+    },
+    {
+     "part": 2,
+     "dev": "मणोरणीयांसमनुस्मरेद्यः",
+     "ia": "aṇor aṇīyāṁsam anusmared yaḥ",
+     "ms": 3690
+    },
+    {
+     "part": 3,
+     "dev": "सर्वस्य धातारमचिन्त्यरूप-",
+     "ia": "sarvasya dhātāram acintya-rūpam",
+     "ms": 3640
+    },
+    {
+     "part": 4,
+     "dev": "मादित्यवर्णं तमसः परस्तात्",
+     "ia": "āditya-varṇaṁ tamasaḥ parastāt",
+     "ms": 3396
+    }
+   ],
+   "whole_ms": 14222,
+   "speaker": []
+  },
+  {
+   "ref": "8.10",
+   "sort": 10,
+   "sanskrit": "प्रयाणकाले मनसाचलेन\nभक्त्या युक्तो योगबलेन चैव ।\nभ्रुवोर्मध्ये प्राणमावेश्य सम्य-\nक्स तं परं पुरुषमुपैति दिव्यम् ॥",
+   "transliteration": "prayāṇa-kāle manasācalena\nbhaktyā yukto yoga-balena caiva\nbhruvor madhye prāṇam āveśya samyak\nsa taṁ paraṁ puruṣam upaiti divyam",
+   "translation": "One who, at the time of death, fixes his life air between the eyebrows and, by the strength of yoga, with an undeviating mind, engages himself in remembering the Supreme Lord in full devotion, will certainly attain to the Supreme Personality of Godhead.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "प्रयाणकाले मनसाचलेन",
+     "ia": "prayāṇa-kāle manasācalena",
+     "ms": 3765
+    },
+    {
+     "part": 2,
+     "dev": "भक्त्या युक्तो योगबलेन चैव",
+     "ia": "bhaktyā yukto yoga-balena caiva",
+     "ms": 4190
+    },
+    {
+     "part": 3,
+     "dev": "भ्रुवोर्मध्ये प्राणमावेश्य सम्य-",
+     "ia": "bhruvor madhye prāṇam āveśya samyak",
+     "ms": 4280
+    },
+    {
+     "part": 4,
+     "dev": "क्स तं परं पुरुषमुपैति दिव्यम्",
+     "ia": "sa taṁ paraṁ puruṣam upaiti divyam",
+     "ms": 3570
+    }
+   ],
+   "whole_ms": 16129,
+   "speaker": []
+  },
+  {
+   "ref": "8.11",
+   "sort": 11,
+   "sanskrit": "यदक्षरं वेदविदो वदन्ति\nविशन्ति यद्यतयो वीतरागाः ।\nयदिच्छन्तो ब्रह्मचर्यं चरन्ति\nतत्ते पदं सङ्ग्रहेण प्रवक्ष्ये ॥",
+   "transliteration": "yad akṣaraṁ veda-vido vadanti\nviśanti yad yatayo vīta-rāgāḥ\nyad icchanto brahma-caryaṁ caranti\ntat te padaṁ saṅgraheṇa pravakṣye",
+   "translation": "Persons who are learned in the Vedas, who utter oṁkāra, and who are great sages in the renounced order enter into Brahman. Desiring such perfection, one practices celibacy. I shall now briefly explain to you this process by which one may attain salvation.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यदक्षरं वेदविदो वदन्ति",
+     "ia": "yad akṣaraṁ veda-vido vadanti",
+     "ms": 3865
+    },
+    {
+     "part": 2,
+     "dev": "विशन्ति यद्यतयो वीतरागाः",
+     "ia": "viśanti yad yatayo vīta-rāgāḥ",
+     "ms": 4290
+    },
+    {
+     "part": 3,
+     "dev": "यदिच्छन्तो ब्रह्मचर्यं चरन्ति",
+     "ia": "yad icchanto brahma-caryaṁ caranti",
+     "ms": 3970
+    },
+    {
+     "part": 4,
+     "dev": "तत्ते पदं सङ्ग्रहेण प्रवक्ष्ये",
+     "ia": "tat te padaṁ saṅgraheṇa pravakṣye",
+     "ms": 3726
+    }
+   ],
+   "whole_ms": 16242,
+   "speaker": []
+  },
+  {
+   "ref": "8.12",
+   "sort": 12,
+   "sanskrit": "सर्वद्वाराणि संयम्य मनो हृदि निरुध्य च ।\nमूध्न्र्याधायात्मनः प्राणमास्थितो योगधारणाम् ॥",
+   "transliteration": "sarva-dvārāṇi saṁyamya mano hṛdi nirudhya ca\nmūrdhny ādhāyātmanaḥ prāṇam āsthito yoga-dhāraṇām",
+   "translation": "The yogic situation is that of detachment from all sensual engagements. Closing all the doors of the senses and fixing the mind on the heart and the life air at the top of the head, one establishes himself in yoga.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "सर्वद्वाराणि संयम्य",
+     "ia": "sarva-dvārāṇi saṁyamya",
+     "ms": 3045
+    },
+    {
+     "part": 2,
+     "dev": "मनो हृदि निरुध्य च",
+     "ia": "mano hṛdi nirudhya ca",
+     "ms": 2880
+    },
+    {
+     "part": 3,
+     "dev": "मूध्न्र्याधायात्मनः",
+     "ia": "mūrdhny ādhāyātmanaḥ prāṇam",
+     "ms": 3320
+    },
+    {
+     "part": 4,
+     "dev": "प्राणमास्थितो योगधारणाम्",
+     "ia": "āsthito yoga-dhāraṇām",
+     "ms": 3070
+    }
+   ],
+   "whole_ms": 12750,
+   "speaker": []
+  },
+  {
+   "ref": "8.13",
+   "sort": 13,
+   "sanskrit": "ॐ इत्येकाक्षरं ब्रह्म व्याहरन्मामनुस्मरन् ।\nयः प्रयाति त्यजन्देहं स याति परमां गतिम् ॥",
+   "transliteration": "oṁ ity ekākṣaraṁ brahma vyāharan mām anusmaran\nyaḥ prayāti tyajan dehaṁ sa yāti paramāṁ gatim",
+   "translation": "After being situated in this yoga practice and vibrating the sacred syllable oṁ, the supreme combination of letters, if one thinks of the Supreme Personality of Godhead and quits his body, he will certainly reach the spiritual planets.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "ॐ इत्येकाक्षरं ब्रह्म",
+     "ia": "oṁ ity ekākṣaraṁ brahma",
+     "ms": 4470
+    },
+    {
+     "part": 2,
+     "dev": "व्याहरन्मामनुस्मरन्",
+     "ia": "vyāharan mām anusmaran",
+     "ms": 3360
+    },
+    {
+     "part": 3,
+     "dev": "यः प्रयाति त्यजन्देहं",
+     "ia": "yaḥ prayāti tyajan dehaṁ",
+     "ms": 3470
+    },
+    {
+     "part": 4,
+     "dev": "स याति परमां गतिम्",
+     "ia": "sa yāti paramāṁ gatim",
+     "ms": 2513
+    }
+   ],
+   "whole_ms": 13967,
+   "speaker": []
+  },
+  {
+   "ref": "8.14",
+   "sort": 14,
+   "sanskrit": "अनन्यचेताः सततं यो मां स्मरति नित्यशः ।\nतस्याहं सुलभः पार्थ नित्ययुक्तस्य योगिनः ॥",
+   "transliteration": "ananya-cetāḥ satataṁ yo māṁ smarati nityaśaḥ\ntasyāhaṁ su-labhaḥ pārtha nitya-yuktasya yoginaḥ",
+   "translation": "For one who always remembers Me without deviation, I am easy to obtain, O son of Pṛthā, because of his constant engagement in devotional service.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अनन्यचेताः सततं",
+     "ia": "ananya-cetāḥ satataṁ",
+     "ms": 2955
+    },
+    {
+     "part": 2,
+     "dev": "यो मां स्मरति नित्यशः",
+     "ia": "yo māṁ smarati nityaśaḥ",
+     "ms": 3670
+    },
+    {
+     "part": 3,
+     "dev": "तस्याहं सुलभः पार्थ",
+     "ia": "tasyāhaṁ su-labhaḥ pārtha",
+     "ms": 3460
+    },
+    {
+     "part": 4,
+     "dev": "नित्ययुक्तस्य योगिनः",
+     "ia": "nitya-yuktasya yoginaḥ",
+     "ms": 2610
+    }
+   ],
+   "whole_ms": 12851,
+   "speaker": []
+  },
+  {
+   "ref": "8.15",
+   "sort": 15,
+   "sanskrit": "मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम् ।\nनाप्नुवन्ति महात्मानः संसिद्धिं परमां गताः ॥",
+   "transliteration": "mām upetya punar janma duḥkhālayam aśāśvatam\nnāpnuvanti mahātmānaḥ saṁsiddhiṁ paramāṁ gatāḥ",
+   "translation": "After attaining Me, the great souls, who are yogīs in devotion, never return to this temporary world, which is full of miseries, because they have attained the highest perfection.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "मामुपेत्य पुनर्जन्म",
+     "ia": "mām upetya punar janma",
+     "ms": 3025
+    },
+    {
+     "part": 2,
+     "dev": "दुःखालयमशाश्वतम्",
+     "ia": "duḥkhālayam aśāśvatam",
+     "ms": 3420
+    },
+    {
+     "part": 3,
+     "dev": "नाप्नुवन्ति महात्मानः",
+     "ia": "nāpnuvanti mahātmānaḥ",
+     "ms": 3770
+    },
+    {
+     "part": 4,
+     "dev": "संसिद्धिं परमां गताः",
+     "ia": "saṁsiddhiṁ paramāṁ gatāḥ",
+     "ms": 3311
+    }
+   ],
+   "whole_ms": 13692,
+   "speaker": []
+  },
+  {
+   "ref": "8.16",
+   "sort": 16,
+   "sanskrit": "आब्रह्मभुवनाल्लोकाः पुनरावर्तिनोऽर्जुन ।\nमामुपेत्य तु कौन्तेय पुनर्जन्म न विद्यते ॥",
+   "transliteration": "ā-brahma-bhuvanāl lokāḥ punar āvartino ’rjuna\nmām upetya tu kaunteya punar janma na vidyate",
+   "translation": "From the highest planet in the material world down to the lowest, all are places of misery wherein repeated birth and death take place. But one who attains to My abode, O son of Kuntī, never takes birth again.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "आब्रह्मभुवनाल्लोकाः",
+     "ia": "ā-brahma-bhuvanāl lokāḥ",
+     "ms": 3835
+    },
+    {
+     "part": 2,
+     "dev": "पुनरावर्तिनोऽर्जुन",
+     "ia": "punar āvartino ’rjuna",
+     "ms": 3280
+    },
+    {
+     "part": 3,
+     "dev": "मामुपेत्य तु कौन्तेय",
+     "ia": "mām upetya tu kaunteya",
+     "ms": 3590
+    },
+    {
+     "part": 4,
+     "dev": "पुनर्जन्म न विद्यते",
+     "ia": "punar janma na vidyate",
+     "ms": 2891
+    }
+   ],
+   "whole_ms": 13873,
+   "speaker": []
+  },
+  {
+   "ref": "8.17",
+   "sort": 17,
+   "sanskrit": "सहस्रयुगपर्यन्तमहर्यद्ब्रह्मणो विदुः ।\nरात्रिं युगसहस्रान्तां तेऽहोरात्रविदो जनाः ॥",
+   "transliteration": "sahasra-yuga-paryantam ahar yad brahmaṇo viduḥ\nrātriṁ yuga-sahasrāntāṁ te ’ho-rātra-vido janāḥ",
+   "translation": "By human calculation, a thousand ages taken together form the duration of Brahmā’s one day. And such also is the duration of his night.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "सहस्रयुगपर्यन्तमहर्यद्ब्रह्मणो",
+     "ia": "sahasra-yuga-paryantam",
+     "ms": 2435
+    },
+    {
+     "part": 2,
+     "dev": "विदुः",
+     "ia": "ahar yad brahmaṇo viduḥ",
+     "ms": 2790
+    },
+    {
+     "part": 3,
+     "dev": "रात्रिं युगसहस्रान्तां",
+     "ia": "rātriṁ yuga-sahasrāntāṁ",
+     "ms": 3569
+    },
+    {
+     "part": 4,
+     "dev": "तेऽहोरात्रविदो जनाः",
+     "ia": "te ’ho-rātra-vido janāḥ",
+     "ms": 3259
+    }
+   ],
+   "whole_ms": 12268,
+   "speaker": []
+  },
+  {
+   "ref": "8.18",
+   "sort": 18,
+   "sanskrit": "अव्यक्ताद् व्यक्तयः सर्वाः प्रभवन्त्यहरागमे ।\nरात्र्यागमे प्रलीयन्ते तत्रैवाव्यक्तसंज्ञके ॥",
+   "transliteration": "avyaktād vyaktayaḥ sarvāḥ prabhavanty ahar-āgame\nrātry-āgame pralīyante tatraivāvyakta-saṁjñake",
+   "translation": "At the beginning of Brahmā’s day, all living entities become manifest from the unmanifest state, and thereafter, when the night falls, they are merged into the unmanifest again.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अव्यक्ताद् व्यक्तयः सर्वाः",
+     "ia": "avyaktād vyaktayaḥ sarvāḥ",
+     "ms": 4820
+    },
+    {
+     "part": 2,
+     "dev": "प्रभवन्त्यहरागमे",
+     "ia": "prabhavanty ahar-āgame",
+     "ms": 3070
+    },
+    {
+     "part": 3,
+     "dev": "रात्र्यागमे प्रलीयन्ते",
+     "ia": "rātry-āgame pralīyante",
+     "ms": 3860
+    },
+    {
+     "part": 4,
+     "dev": "तत्रैवाव्यक्तसंज्ञके",
+     "ia": "tatraivāvyakta-saṁjñake",
+     "ms": 3018
+    }
+   ],
+   "whole_ms": 14956,
+   "speaker": []
+  },
+  {
+   "ref": "8.19",
+   "sort": 19,
+   "sanskrit": "भूतग्रामः स एवायं भूत्वा भूत्वा प्रलीयते ।\nरात्र्यागमेऽवशः पार्थ प्रभवत्यहरागमे ॥",
+   "transliteration": "bhūta-grāmaḥ sa evāyaṁ bhūtvā bhūtvā pralīyate\nrātry-āgame ’vaśaḥ pārtha prabhavaty ahar-āgame",
+   "translation": "Again and again, when Brahmā’s day arrives, all living entities come into being, and with the arrival of Brahmā’s night they are helplessly annihilated.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "भूतग्रामः स एवायं",
+     "ia": "bhūta-grāmaḥ sa evāyaṁ",
+     "ms": 3495
+    },
+    {
+     "part": 2,
+     "dev": "भूत्वा भूत्वा प्रलीयते",
+     "ia": "bhūtvā bhūtvā pralīyate",
+     "ms": 3950
+    },
+    {
+     "part": 3,
+     "dev": "रात्र्यागमेऽवशः पार्थ",
+     "ia": "rātry-āgame ’vaśaḥ pārtha",
+     "ms": 3820
+    },
+    {
+     "part": 4,
+     "dev": "प्रभवत्यहरागमे",
+     "ia": "prabhavaty ahar-āgame",
+     "ms": 2370
+    }
+   ],
+   "whole_ms": 13870,
+   "speaker": []
+  },
+  {
+   "ref": "8.20",
+   "sort": 20,
+   "sanskrit": "परस्तस्मात्तु भावोऽन्योऽव्यक्तोऽव्यक्तात्सनातनः ।\nयः स सर्वेषु भूतेषु नश्यत्सु न विनश्यति ॥",
+   "transliteration": "paras tasmāt tu bhāvo ’nyo ’vyakto ’vyaktāt sanātanaḥ\nyaḥ sa sarveṣu bhūteṣu naśyatsu na vinaśyati",
+   "translation": "Yet there is another unmanifest nature, which is eternal and is transcendental to this manifested and unmanifested matter. It is supreme and is never annihilated. When all in this world is annihilated, that part remains as it is.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "परस्तस्मात्तु",
+     "ia": "paras tasmāt tu bhāvo ’nyo",
+     "ms": 3184
+    },
+    {
+     "part": 2,
+     "dev": "भावोऽन्योऽव्यक्तोऽव्यक्तात्सनातनः",
+     "ia": "’vyakto ’vyaktāt sanātanaḥ",
+     "ms": 3610
+    },
+    {
+     "part": 3,
+     "dev": "यः स सर्वेषु भूतेषु",
+     "ia": "yaḥ sa sarveṣu bhūteṣu",
+     "ms": 3450
+    },
+    {
+     "part": 4,
+     "dev": "नश्यत्सु न विनश्यति",
+     "ia": "naśyatsu na vinaśyati",
+     "ms": 2212
+    }
+   ],
+   "whole_ms": 12835,
+   "speaker": []
+  },
+  {
+   "ref": "8.21",
+   "sort": 21,
+   "sanskrit": "अव्यक्तोऽक्षर इत्युक्तस्तमाहुः परमां गतिम् ।\nयं प्राप्य न निवर्तन्ते तद्धाम परमं मम ॥",
+   "transliteration": "avyakto ’kṣara ity uktas tam āhuḥ paramāṁ gatim\nyaṁ prāpya na nivartante tad dhāma paramaṁ mama",
+   "translation": "That which the Vedāntists describe as unmanifest and infallible, that which is known as the supreme destination, that place from which, having attained it, one never returns – that is My supreme abode.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अव्यक्तोऽक्षर",
+     "ia": "avyakto ’kṣara ity uktas",
+     "ms": 2635
+    },
+    {
+     "part": 2,
+     "dev": "इत्युक्तस्तमाहुः परमां गतिम्",
+     "ia": "tam āhuḥ paramāṁ gatim",
+     "ms": 2930
+    },
+    {
+     "part": 3,
+     "dev": "यं प्राप्य न निवर्तन्ते",
+     "ia": "yaṁ prāpya na nivartante",
+     "ms": 3300
+    },
+    {
+     "part": 4,
+     "dev": "तद्धाम परमं मम",
+     "ia": "tad dhāma paramaṁ mama",
+     "ms": 2530
+    }
+   ],
+   "whole_ms": 11530,
+   "speaker": []
+  },
+  {
+   "ref": "8.22",
+   "sort": 22,
+   "sanskrit": "पुरुषः स परः पार्थ भक्त्या लभ्यस्त्वनन्यया ।\nयस्यान्तःस्थानि भूतानि येन सर्वमिदं ततम् ॥",
+   "transliteration": "puruṣaḥ sa paraḥ pārtha bhaktyā labhyas tv ananyayā\nyasyāntaḥ-sthāni bhūtāni yena sarvam idaṁ tatam",
+   "translation": "The Supreme Personality of Godhead, who is greater than all, is attainable by unalloyed devotion. Although He is present in His abode, He is all-pervading, and everything is situated within Him.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "पुरुषः स परः पार्थ",
+     "ia": "puruṣaḥ sa paraḥ pārtha",
+     "ms": 3760
+    },
+    {
+     "part": 2,
+     "dev": "भक्त्या लभ्यस्त्वनन्यया",
+     "ia": "bhaktyā labhyas tv ananyayā",
+     "ms": 3550
+    },
+    {
+     "part": 3,
+     "dev": "यस्यान्तःस्थानि भूतानि",
+     "ia": "yasyāntaḥ-sthāni bhūtāni",
+     "ms": 3680
+    },
+    {
+     "part": 4,
+     "dev": "येन सर्वमिदं ततम्",
+     "ia": "yena sarvam idaṁ tatam",
+     "ms": 2791
+    }
+   ],
+   "whole_ms": 13943,
+   "speaker": []
+  },
+  {
+   "ref": "8.23",
+   "sort": 23,
+   "sanskrit": "यत्र काले त्वनावृत्तिमावृत्तिं चैव योगिनः ।\nप्रयाता यान्ति तं कालं वक्ष्यामि भरतर्षभ ॥",
+   "transliteration": "yatra kāle tv anāvṛttim āvṛttiṁ caiva yoginaḥ\nprayātā yānti taṁ kālaṁ vakṣyāmi bharatarṣabha",
+   "translation": "O best of the Bhāratas, I shall now explain to you the different times at which, passing away from this world, the yogī does or does not come back.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यत्र काले त्वनावृत्तिमावृत्तिं",
+     "ia": "yatra kāle tv anāvṛttim",
+     "ms": 500
+    },
+    {
+     "part": 2,
+     "dev": "चैव योगिनः",
+     "ia": "āvṛttiṁ caiva yoginaḥ",
+     "ms": 6230
+    },
+    {
+     "part": 3,
+     "dev": "प्रयाता यान्ति तं कालं",
+     "ia": "prayātā yānti taṁ kālaṁ",
+     "ms": 3410
+    },
+    {
+     "part": 4,
+     "dev": "वक्ष्यामि भरतर्षभ",
+     "ia": "vakṣyāmi bharatarṣabha",
+     "ms": 2592
+    }
+   ],
+   "whole_ms": 12963,
+   "speaker": []
+  },
+  {
+   "ref": "8.24",
+   "sort": 24,
+   "sanskrit": "अग्निर्ज्योतिरहः शुक्लः षण्मासा उत्तरायणम् ।\nतत्र प्रयाता गच्छन्ति ब्रह्म ब्रह्मविदो जनाः ॥",
+   "transliteration": "agnir jyotir ahaḥ śuklaḥ ṣaṇ-māsā uttarāyaṇam\ntatra prayātā gacchanti brahma brahma-vido janāḥ",
+   "translation": "Those who know the Supreme Brahman attain that Supreme by passing away from the world during the influence of the fiery god, in the light, at an auspicious moment of the day, during the fortnight of the waxing moon, or during the six months when the sun travels in the north.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अग्निर्ज्योतिरहः शुक्लः",
+     "ia": "agnir jyotir ahaḥ śuklaḥ",
+     "ms": 4109
+    },
+    {
+     "part": 2,
+     "dev": "षण्मासा उत्तरायणम्",
+     "ia": "ṣaṇ-māsā uttarāyaṇam",
+     "ms": 3520
+    },
+    {
+     "part": 3,
+     "dev": "तत्र प्रयाता गच्छन्ति",
+     "ia": "tatra prayātā gacchanti",
+     "ms": 3390
+    },
+    {
+     "part": 4,
+     "dev": "ब्रह्म ब्रह्मविदो जनाः",
+     "ia": "brahma brahma-vido janāḥ",
+     "ms": 2881
+    }
+   ],
+   "whole_ms": 13983,
+   "speaker": []
+  },
+  {
+   "ref": "8.25",
+   "sort": 25,
+   "sanskrit": "धूमो रात्रिस्तथा कृष्णः षण्मासा दक्षिणायनम् ।\nतत्र चान्द्रमसं ज्योतिर्योगी प्राप्य निवर्तते ॥",
+   "transliteration": "dhūmo rātris tathā kṛṣṇaḥ ṣaṇ-māsā dakṣiṇāyanam\ntatra cāndramasaṁ jyotir yogī prāpya nivartate",
+   "translation": "The mystic who passes away from this world during the smoke, the night, the fortnight of the waning moon, or the six months when the sun passes to the south reaches the moon planet but again comes back.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "धूमो रात्रिस्तथा कृष्णः",
+     "ia": "dhūmo rātris tathā kṛṣṇaḥ",
+     "ms": 3835
+    },
+    {
+     "part": 2,
+     "dev": "षण्मासा दक्षिणायनम्",
+     "ia": "ṣaṇ-māsā dakṣiṇāyanam",
+     "ms": 3500
+    },
+    {
+     "part": 3,
+     "dev": "तत्र चान्द्रमसं",
+     "ia": "tatra cāndramasaṁ jyotir",
+     "ms": 2800
+    },
+    {
+     "part": 4,
+     "dev": "ज्योतिर्योगी प्राप्य निवर्तते",
+     "ia": "yogī prāpya nivartate",
+     "ms": 2556
+    }
+   ],
+   "whole_ms": 12823,
+   "speaker": []
+  },
+  {
+   "ref": "8.26",
+   "sort": 26,
+   "sanskrit": "शुक्लकृष्णे गती ह्येते जगतः शाश्वते मते ।\nएकया यात्यनावृत्तिमन्ययावर्तते पुनः ॥",
+   "transliteration": "śukla-kṛṣṇe gatī hy ete jagataḥ śāśvate mate\nekayā yāty anāvṛttim anyayāvartate punaḥ",
+   "translation": "According to Vedic opinion, there are two ways of passing from this world – one in light and one in darkness. When one passes in light, he does not come back; but when one passes in darkness, he returns.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "शुक्लकृष्णे गती ह्येते",
+     "ia": "śukla-kṛṣṇe gatī hy ete",
+     "ms": 3435
+    },
+    {
+     "part": 2,
+     "dev": "जगतः शाश्वते मते",
+     "ia": "jagataḥ śāśvate mate",
+     "ms": 3409
+    },
+    {
+     "part": 3,
+     "dev": "एकया",
+     "ia": "ekayā yāty anāvṛttim",
+     "ms": 2580
+    },
+    {
+     "part": 4,
+     "dev": "यात्यनावृत्तिमन्ययावर्तते पुनः",
+     "ia": "anyayāvartate punaḥ",
+     "ms": 2332
+    }
+   ],
+   "whole_ms": 11856,
+   "speaker": []
+  },
+  {
+   "ref": "8.27",
+   "sort": 27,
+   "sanskrit": "नैते सृती पार्थ जानन्योगी मुह्यति कश्चन ।\nतस्मात्सर्वेषु कालेषु योगयुक्तो भवार्जुन ॥",
+   "transliteration": "naite sṛtī pārtha jānan yogī muhyati kaścana\ntasmāt sarveṣu kāleṣu yoga-yukto bhavārjuna",
+   "translation": "Although the devotees know these two paths, O Arjuna, they are never bewildered. Therefore be always fixed in devotion.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "नैते सृती पार्थ",
+     "ia": "naite sṛtī pārtha jānan",
+     "ms": 2824
+    },
+    {
+     "part": 2,
+     "dev": "जानन्योगी मुह्यति कश्चन",
+     "ia": "yogī muhyati kaścana",
+     "ms": 3220
+    },
+    {
+     "part": 3,
+     "dev": "तस्मात्सर्वेषु कालेषु",
+     "ia": "tasmāt sarveṣu kāleṣu",
+     "ms": 3630
+    },
+    {
+     "part": 4,
+     "dev": "योगयुक्तो भवार्जुन",
+     "ia": "yoga-yukto bhavārjuna",
+     "ms": 2510
+    }
+   ],
+   "whole_ms": 12430,
+   "speaker": []
+  },
+  {
+   "ref": "8.28",
+   "sort": 28,
+   "sanskrit": "वेदेषु यज्ञेषु तपःसु चैव\nदानेषु यत्पुण्यफलं प्रदिष्टम् ।\nअत्येति तत्सर्वमिदं विदित्वा\nयोगी परं स्थानमुपैति चाद्यम् ॥",
+   "transliteration": "vedeṣu yajñeṣu tapaḥsu caiva\ndāneṣu yat puṇya-phalaṁ pradiṣṭam\natyeti tat sarvam idaṁ viditvā\nyogī paraṁ sthānam upaiti cādyam",
+   "translation": "A person who accepts the path of devotional service is not bereft of the results derived from studying the Vedas, performing sacrifices, undergoing austerities, giving charity or pursuing philosophical and fruitive activities. Simply by performing devotional service, he attains all these, and at the end he reaches the supreme eternal abode.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "वेदेषु यज्ञेषु तपःसु चैव",
+     "ia": "vedeṣu yajñeṣu tapaḥsu caiva",
+     "ms": 4075
+    },
+    {
+     "part": 2,
+     "dev": "दानेषु यत्पुण्यफलं प्रदिष्टम्",
+     "ia": "dāneṣu yat puṇya-phalaṁ pradiṣṭam",
+     "ms": 4470
+    },
+    {
+     "part": 3,
+     "dev": "अत्येति तत्सर्वमिदं विदित्वा",
+     "ia": "atyeti tat sarvam idaṁ viditvā",
+     "ms": 4200
+    },
+    {
+     "part": 4,
+     "dev": "योगी परं स्थानमुपैति चाद्यम्",
+     "ia": "yogī paraṁ sthānam upaiti cādyam",
+     "ms": 3510
+    }
+   ],
+   "whole_ms": 16431,
+   "speaker": []
+  }
+ ]
+}
