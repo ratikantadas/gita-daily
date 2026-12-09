@@ -1,0 +1,572 @@
+{
+ "scripture": "BG",
+ "chapter": 12,
+ "audio_base": "https://raw.githubusercontent.com/ratikantadas/gita-daily/reels/academy/ch12",
+ "reciter": "Swami Brahmananda",
+ "verses": [
+  {
+   "ref": "12.1",
+   "sort": 1,
+   "sanskrit": "अर्जुन उवाच\nएवं सततयुक्ता ये भक्तास्त्वां पर्युपासते ।\nये चाप्यक्षरमव्यक्तं तेषां के योगवित्तमाः ॥",
+   "transliteration": "arjuna uvāca\nevaṁ satata-yuktā ye bhaktās tvāṁ paryupāsate\nye cāpy akṣaram avyaktaṁ teṣāṁ ke yoga-vittamāḥ",
+   "translation": "Arjuna inquired: Which are considered to be more perfect, those who are always properly engaged in Your devotional service or those who worship the impersonal Brahman, the unmanifested?",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "एवं सततयुक्ता ये",
+     "ia": "evaṁ satata-yuktā ye",
+     "ms": 3300
+    },
+    {
+     "part": 2,
+     "dev": "भक्तास्त्वां पर्युपासते",
+     "ia": "bhaktās tvāṁ paryupāsate",
+     "ms": 4080
+    },
+    {
+     "part": 3,
+     "dev": "ये चाप्यक्षरमव्यक्तं",
+     "ia": "ye cāpy akṣaram avyaktaṁ",
+     "ms": 3700
+    },
+    {
+     "part": 4,
+     "dev": "तेषां के योगवित्तमाः",
+     "ia": "teṣāṁ ke yoga-vittamāḥ",
+     "ms": 3338
+    }
+   ],
+   "whole_ms": 17467,
+   "speaker": [
+    "arjuna uvāca"
+   ]
+  },
+  {
+   "ref": "12.2",
+   "sort": 2,
+   "sanskrit": "श्रीभगवानुवाच\nमय्यावेश्य मनो ये मां नित्ययुक्ता उपासते ।\nश्रद्धया परयोपेतास्ते मे युक्ततमा मताः ॥",
+   "transliteration": "śrī-bhagavān uvāca\nmayy āveśya mano ye māṁ nitya-yuktā upāsate\nśraddhayā parayopetās te me yukta-tamā matāḥ",
+   "translation": "The Supreme Personality of Godhead said: Those who fix their minds on My personal form and are always engaged in worshiping Me with great and transcendental faith are considered by Me to be most perfect.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "मय्यावेश्य मनो ये मां",
+     "ia": "mayy āveśya mano ye māṁ",
+     "ms": 4030
+    },
+    {
+     "part": 2,
+     "dev": "नित्ययुक्ता उपासते",
+     "ia": "nitya-yuktā upāsate",
+     "ms": 3550
+    },
+    {
+     "part": 3,
+     "dev": "श्रद्धया परयोपेतास्ते",
+     "ia": "śraddhayā parayopetās",
+     "ms": 4120
+    },
+    {
+     "part": 4,
+     "dev": "मे युक्ततमा मताः",
+     "ia": "te me yukta-tamā matāḥ",
+     "ms": 3493
+    }
+   ],
+   "whole_ms": 18637,
+   "speaker": [
+    "śrī-bhagavān uvāca"
+   ]
+  },
+  {
+   "ref": "12.3-4",
+   "sort": 3,
+   "sanskrit": "ये त्वक्षरमनिर्देश्यमव्यक्तं पर्युपासते ।\nसर्वत्रगमचिन्त्यं च कूटस्थमचलं ध्रुवम् ॥\nसन्नियम्येन्द्रियग्रामं सर्वत्र समबुद्धयः ।\nते प्राप्नुवन्ति मामेव सर्वभूतहिते रताः ॥",
+   "transliteration": "ye tv akṣaram anirdeśyam avyaktaṁ paryupāsate\nsarvatra-gam acintyaṁ ca kūṭa-stham acalaṁ dhruvam\nsanniyamyendriya-grāmaṁ sarvatra sama-buddhayaḥ\nte prāpnuvanti mām eva sarva-bhūta-hite ratāḥ",
+   "translation": "But those who fully worship the unmanifested, that which lies beyond the perception of the senses, the all-pervading, inconceivable, unchanging, fixed and immovable – the impersonal conception of the Absolute Truth – by controlling the various senses and being equally disposed to everyone, such persons, engaged in the welfare of all, at last achieve Me.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "ये त्वक्षरमनिर्देश्यमव्यक्तं पर्युपासते",
+     "ia": "ye tv akṣaram anirdeśyam avyaktaṁ paryupāsate",
+     "ms": 6780
+    },
+    {
+     "part": 2,
+     "dev": "सर्वत्रगमचिन्त्यं च कूटस्थमचलं ध्रुवम्",
+     "ia": "sarvatra-gam acintyaṁ ca kūṭa-stham acalaṁ dhruvam",
+     "ms": 6520
+    },
+    {
+     "part": 3,
+     "dev": "सन्नियम्येन्द्रियग्रामं सर्वत्र समबुद्धयः",
+     "ia": "sanniyamyendriya-grāmaṁ sarvatra sama-buddhayaḥ",
+     "ms": 7369
+    },
+    {
+     "part": 4,
+     "dev": "ते प्राप्नुवन्ति मामेव सर्वभूतहिते रताः",
+     "ia": "te prāpnuvanti mām eva sarva-bhūta-hite ratāḥ",
+     "ms": 7500
+    }
+   ],
+   "whole_ms": 28664,
+   "speaker": []
+  },
+  {
+   "ref": "12.5",
+   "sort": 4,
+   "sanskrit": "क्लेशोऽधिकतरस्तेषामव्यक्तासक्तचेतसाम् ।\nअव्यक्ता हि गतिर्दुःखं देहवद्भिरवाप्यते ॥",
+   "transliteration": "kleśo ’dhika-taras teṣām avyaktāsakta-cetasām\navyaktā hi gatir duḥkhaṁ dehavadbhir avāpyate",
+   "translation": "For those whose minds are attached to the unmanifested, impersonal feature of the Supreme, advancement is very troublesome. To make progress in that discipline is always difficult for those who are embodied.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "क्लेशोऽधिकतरस्तेषा",
+     "ia": "kleśo ’dhika-taras teṣām",
+     "ms": 2864
+    },
+    {
+     "part": 2,
+     "dev": "मव्यक्तासक्तचेतसाम्",
+     "ia": "avyaktāsakta-cetasām",
+     "ms": 3180
+    },
+    {
+     "part": 3,
+     "dev": "अव्यक्ता हि गतिर्दुःखं",
+     "ia": "avyaktā hi gatir duḥkhaṁ",
+     "ms": 3440
+    },
+    {
+     "part": 4,
+     "dev": "देहवद्भिरवाप्यते",
+     "ia": "dehavadbhir avāpyate",
+     "ms": 2796
+    }
+   ],
+   "whole_ms": 12442,
+   "speaker": []
+  },
+  {
+   "ref": "12.6-7",
+   "sort": 5,
+   "sanskrit": "ये तु सर्वाणि कर्माणि मयि सन्न्यस्य मत्पराः ।\nअनन्येनैव योगेन मां ध्यायन्त उपासते ॥\nतेषामहं समुद्धर्ता मृत्युसंसारसागरात् ।\nभवामि न चिरात्पार्थ मय्यावेशितचेतसाम् ॥",
+   "transliteration": "ye tu sarvāṇi karmāṇi mayi sannyasya mat-parāḥ\nananyenaiva yogena māṁ dhyāyanta upāsate\nteṣām ahaṁ samuddhartā mṛtyu-saṁsāra-sāgarāt\nbhavāmi na cirāt pārtha mayy āveśita-cetasām",
+   "translation": "But those who worship Me, giving up all their activities unto Me and being devoted to Me without deviation, engaged in devotional service and always meditating upon Me, having fixed their minds upon Me, O son of Pṛthā – for them I am the swift deliverer from the ocean of birth and death.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "ये तु सर्वाणि कर्माणि मयि सन्न्यस्य मत्पराः",
+     "ia": "ye tu sarvāṇi karmāṇi mayi sannyasya mat-parāḥ",
+     "ms": 7465
+    },
+    {
+     "part": 2,
+     "dev": "अनन्येनैव योगेन मां ध्यायन्त उपासते",
+     "ia": "ananyenaiva yogena māṁ dhyāyanta upāsate",
+     "ms": 7779
+    },
+    {
+     "part": 3,
+     "dev": "तेषामहं समुद्धर्ता मृत्युसंसारसागरात्",
+     "ia": "teṣām ahaṁ samuddhartā mṛtyu-saṁsāra-sāgarāt",
+     "ms": 7680
+    },
+    {
+     "part": 4,
+     "dev": "भवामि न चिरात्पार्थ मय्यावेशितचेतसाम्",
+     "ia": "bhavāmi na cirāt pārtha mayy āveśita-cetasām",
+     "ms": 6650
+    }
+   ],
+   "whole_ms": 30020,
+   "speaker": []
+  },
+  {
+   "ref": "12.8",
+   "sort": 6,
+   "sanskrit": "मय्येव मन आधत्स्व मयि बुद्धिं निवेशय ।\nनिवसिष्यसि मय्येव अत ऊर्ध्वं न संशयः ॥",
+   "transliteration": "mayy eva mana ādhatsva mayi buddhiṁ niveśaya\nnivasiṣyasi mayy eva ata ūrdhvaṁ na saṁśayaḥ",
+   "translation": "Just fix your mind upon Me, the Supreme Personality of Godhead, and engage all your intelligence in Me. Thus you will live in Me always, without a doubt.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "मय्येव मन आधत्स्व",
+     "ia": "mayy eva mana ādhatsva",
+     "ms": 3315
+    },
+    {
+     "part": 2,
+     "dev": "मयि बुद्धिं निवेशय",
+     "ia": "mayi buddhiṁ niveśaya",
+     "ms": 3440
+    },
+    {
+     "part": 3,
+     "dev": "निवसिष्यसि मय्येव",
+     "ia": "nivasiṣyasi mayy eva",
+     "ms": 3420
+    },
+    {
+     "part": 4,
+     "dev": "अत ऊर्ध्वं न संशयः",
+     "ia": "ata ūrdhvaṁ na saṁśayaḥ",
+     "ms": 3301
+    }
+   ],
+   "whole_ms": 13753,
+   "speaker": []
+  },
+  {
+   "ref": "12.9",
+   "sort": 7,
+   "sanskrit": "अथ चित्तं समाधातुं न शक्नोषि मयि स्थिरम् ।\nअभ्यासयोगेन ततो मामिच्छाप्तुं धनञ्जय ॥",
+   "transliteration": "atha cittaṁ samādhātuṁ na śaknoṣi mayi sthiram\nabhyāsa-yogena tato mām icchāptuṁ dhanañ-jaya",
+   "translation": "My dear Arjuna, O winner of wealth, if you cannot fix your mind upon Me without deviation, then follow the regulative principles of bhakti-yoga. In this way develop a desire to attain Me.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अथ चित्तं समाधातुं",
+     "ia": "atha cittaṁ samādhātuṁ",
+     "ms": 3235
+    },
+    {
+     "part": 2,
+     "dev": "न शक्नोषि मयि स्थिरम्",
+     "ia": "na śaknoṣi mayi sthiram",
+     "ms": 3330
+    },
+    {
+     "part": 3,
+     "dev": "अभ्यासयोगेन ततो",
+     "ia": "abhyāsa-yogena tato",
+     "ms": 3430
+    },
+    {
+     "part": 4,
+     "dev": "मामिच्छाप्तुं धनञ्जय",
+     "ia": "mām icchāptuṁ dhanañ-jaya",
+     "ms": 2995
+    }
+   ],
+   "whole_ms": 13241,
+   "speaker": []
+  },
+  {
+   "ref": "12.10",
+   "sort": 8,
+   "sanskrit": "अभ्यासेऽप्यसमर्थोऽसि मत्कर्मपरमो भव ।\nमदर्थमपि कर्माणि कुर्वन्सिद्धिमवाप्स्यसि ॥",
+   "transliteration": "abhyāse ’py asamartho ’si mat-karma-paramo bhava\nmad-artham api karmāṇi kurvan siddhim avāpsyasi",
+   "translation": "If you cannot practice the regulations of bhakti-yoga, then just try to work for Me, because by working for Me you will come to the perfect stage.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अभ्यासेऽप्यसमर्थोऽसि",
+     "ia": "abhyāse ’py asamartho ’si",
+     "ms": 3625
+    },
+    {
+     "part": 2,
+     "dev": "मत्कर्मपरमो भव",
+     "ia": "mat-karma-paramo bhava",
+     "ms": 3300
+    },
+    {
+     "part": 3,
+     "dev": "मदर्थमपि कर्माणि",
+     "ia": "mad-artham api karmāṇi",
+     "ms": 3239
+    },
+    {
+     "part": 4,
+     "dev": "कुर्वन्सिद्धिमवाप्स्यसि",
+     "ia": "kurvan siddhim avāpsyasi",
+     "ms": 3254
+    }
+   ],
+   "whole_ms": 13679,
+   "speaker": []
+  },
+  {
+   "ref": "12.11",
+   "sort": 9,
+   "sanskrit": "अथैतदप्यशक्तोऽसि कर्तुं मद्योगमाश्रितः ।\nसर्वकर्मफलत्यागं ततः कुरु यतात्मवान् ॥",
+   "transliteration": "athaitad apy aśakto ’si kartuṁ mad-yogam āśritaḥ\nsarva-karma-phala-tyāgaṁ tataḥ kuru yatātmavān",
+   "translation": "If, however, you are unable to work in this consciousness of Me, then try to act giving up all results of your work and try to be self-situated.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अथैतदप्यशक्तोऽसि",
+     "ia": "athaitad apy aśakto ’si",
+     "ms": 3115
+    },
+    {
+     "part": 2,
+     "dev": "कर्तुं मद्योगमाश्रितः",
+     "ia": "kartuṁ mad-yogam āśritaḥ",
+     "ms": 3910
+    },
+    {
+     "part": 3,
+     "dev": "सर्वकर्मफलत्यागं",
+     "ia": "sarva-karma-phala-tyāgaṁ",
+     "ms": 3460
+    },
+    {
+     "part": 4,
+     "dev": "ततः कुरु यतात्मवान्",
+     "ia": "tataḥ kuru yatātmavān",
+     "ms": 2537
+    }
+   ],
+   "whole_ms": 13264,
+   "speaker": []
+  },
+  {
+   "ref": "12.12",
+   "sort": 10,
+   "sanskrit": "श्रेयो हि ज्ञानमभ्यासाज्ज्ञानाद्ध्यानं विशिष्यते ।\nध्यानात्कर्मफलत्यागस्त्यागाच्छान्तिरनन्तरम् ॥",
+   "transliteration": "śreyo hi jñānam abhyāsāj jñānād dhyānaṁ viśiṣyate\ndhyānāt karma-phala-tyāgas tyāgāc chāntir anantaram",
+   "translation": "If you cannot take to this practice, then engage yourself in the cultivation of knowledge. Better than knowledge, however, is meditation, and better than meditation is renunciation of the fruits of action, for by such renunciation one can attain peace of mind.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "श्रेयो हि ज्ञानमभ्यासाज्ज्ञानाद्ध्यानं",
+     "ia": "śreyo hi jñānam abhyāsāj",
+     "ms": 3295
+    },
+    {
+     "part": 2,
+     "dev": "विशिष्यते",
+     "ia": "jñānād dhyānaṁ viśiṣyate",
+     "ms": 3720
+    },
+    {
+     "part": 3,
+     "dev": "ध्यानात्कर्मफलत्यागस्",
+     "ia": "dhyānāt karma-phala-tyāgas",
+     "ms": 3180
+    },
+    {
+     "part": 4,
+     "dev": "त्यागाच्छान्तिरनन्तरम्",
+     "ia": "tyāgāc chāntir anantaram",
+     "ms": 2933
+    }
+   ],
+   "whole_ms": 13396,
+   "speaker": []
+  },
+  {
+   "ref": "12.13-14",
+   "sort": 11,
+   "sanskrit": "अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च ।\nनिर्ममो निरहङ्कारः समदुःखसुखः क्षमी ॥\nसन्तुष्टः सततं योगी यतात्मा दृढनिश्चयः ।\nमय्यर्पितमनोबुद्धिर्यो मद्भक्तः स मे प्रियः ॥",
+   "transliteration": "adveṣṭā sarva-bhūtānāṁ maitraḥ karuṇa eva ca\nnirmamo nirahaṅkāraḥ sama-duḥkha-sukhaḥ kṣamī\nsantuṣṭaḥ satataṁ yogī yatātmā dṛḍha-niścayaḥ\nmayy arpita-mano-buddhir yo mad-bhaktaḥ sa me priyaḥ",
+   "translation": "One who is not envious but is a kind friend to all living entities, who does not think himself a proprietor and is free from false ego, who is equal in both happiness and distress, who is tolerant, always satisfied, self-controlled, and engaged in devotional service with determination, his mind and intelligence fixed on Me – such a devotee of Mine is very dear to Me.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च",
+     "ia": "adveṣṭā sarva-bhūtānāṁ maitraḥ karuṇa eva ca",
+     "ms": 7415
+    },
+    {
+     "part": 2,
+     "dev": "निर्ममो निरहङ्कारः समदुःखसुखः क्षमी",
+     "ia": "nirmamo nirahaṅkāraḥ sama-duḥkha-sukhaḥ kṣamī",
+     "ms": 6639
+    },
+    {
+     "part": 3,
+     "dev": "सन्तुष्टः सततं योगी यतात्मा दृढनिश्चयः",
+     "ia": "santuṣṭaḥ satataṁ yogī yatātmā dṛḍha-niścayaḥ",
+     "ms": 7450
+    },
+    {
+     "part": 4,
+     "dev": "मय्यर्पितमनोबुद्धिर्यो मद्भक्तः स मे प्रियः",
+     "ia": "mayy arpita-mano-buddhir yo mad-bhaktaḥ sa me priyaḥ",
+     "ms": 6125
+    }
+   ],
+   "whole_ms": 28143,
+   "speaker": []
+  },
+  {
+   "ref": "12.15",
+   "sort": 12,
+   "sanskrit": "यस्मान्नोद्विजते लोको लोकान्नोद्विजते च यः ।\nहर्षामर्षभयोद्वेगैर्मुक्तो यः स च मे प्रियः ॥",
+   "transliteration": "yasmān nodvijate loko lokān nodvijate ca yaḥ\nharṣāmarṣa-bhayodvegair mukto yaḥ sa ca me priyaḥ",
+   "translation": "He by whom no one is put into difficulty and who is not disturbed by anyone, who is equipoised in happiness and distress, fear and anxiety, is very dear to Me.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यस्मान्नोद्विजते लोको",
+     "ia": "yasmān nodvijate loko",
+     "ms": 3735
+    },
+    {
+     "part": 2,
+     "dev": "लोकान्नोद्विजते च यः",
+     "ia": "lokān nodvijate ca yaḥ",
+     "ms": 4030
+    },
+    {
+     "part": 3,
+     "dev": "हर्षामर्षभयोद्वेगैर्मुक्तो",
+     "ia": "harṣāmarṣa-bhayodvegair",
+     "ms": 3440
+    },
+    {
+     "part": 4,
+     "dev": "यः स च मे प्रियः",
+     "ia": "mukto yaḥ sa ca me priyaḥ",
+     "ms": 2716
+    }
+   ],
+   "whole_ms": 14142,
+   "speaker": []
+  },
+  {
+   "ref": "12.16",
+   "sort": 13,
+   "sanskrit": "अनपेक्षः शुचिर्दक्ष उदासीनो गतव्यथः ।\nसर्वारम्भपरित्यागी यो मद्भक्तः स मे प्रियः ॥",
+   "transliteration": "anapekṣaḥ śucir dakṣa udāsīno gata-vyathaḥ\nsarvārambha-parityāgī yo mad-bhaktaḥ sa me priyaḥ",
+   "translation": "My devotee who is not dependent on the ordinary course of activities, who is pure, expert, without cares, free from all pains, and not striving for some result, is very dear to Me.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अनपेक्षः शुचिर्दक्ष",
+     "ia": "anapekṣaḥ śucir dakṣa",
+     "ms": 3105
+    },
+    {
+     "part": 2,
+     "dev": "उदासीनो गतव्यथः",
+     "ia": "udāsīno gata-vyathaḥ",
+     "ms": 3510
+    },
+    {
+     "part": 3,
+     "dev": "सर्वारम्भपरित्यागी",
+     "ia": "sarvārambha-parityāgī",
+     "ms": 3559
+    },
+    {
+     "part": 4,
+     "dev": "यो मद्भक्तः स मे प्रियः",
+     "ia": "yo mad-bhaktaḥ sa me priyaḥ",
+     "ms": 3070
+    }
+   ],
+   "whole_ms": 13352,
+   "speaker": []
+  },
+  {
+   "ref": "12.17",
+   "sort": 14,
+   "sanskrit": "यो न हृष्यति न द्वेष्टि न शोचति न काङ्क्षति ।\nशुभाशुभपरित्यागी भक्तिमान्यः स मे प्रियः ॥",
+   "transliteration": "yo na hṛṣyati na dveṣṭi na śocati na kāṅkṣati\nśubhāśubha-parityāgī bhaktimān yaḥ sa me priyaḥ",
+   "translation": "One who neither rejoices nor grieves, who neither laments nor desires, and who renounces both auspicious and inauspicious things – such a devotee is very dear to Me.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यो न हृष्यति न द्वेष्टि",
+     "ia": "yo na hṛṣyati na dveṣṭi",
+     "ms": 3275
+    },
+    {
+     "part": 2,
+     "dev": "न शोचति न काङ्क्षति",
+     "ia": "na śocati na kāṅkṣati",
+     "ms": 3170
+    },
+    {
+     "part": 3,
+     "dev": "शुभाशुभपरित्यागी",
+     "ia": "śubhāśubha-parityāgī",
+     "ms": 3159
+    },
+    {
+     "part": 4,
+     "dev": "भक्तिमान्यः स मे प्रियः",
+     "ia": "bhaktimān yaḥ sa me priyaḥ",
+     "ms": 2856
+    }
+   ],
+   "whole_ms": 12581,
+   "speaker": []
+  },
+  {
+   "ref": "12.18-19",
+   "sort": 15,
+   "sanskrit": "समः शत्रौ च मित्रे च तथा मानापमानयोः ।\nशीतोष्णसुखदुःखेषु समः सङ्गविवर्जितः ॥\nतुल्यनिन्दास्तुतिर्मौनी सन्तुष्टो येन केनचित् ।\nअनिकेतः स्थिरमतिर्भक्तिमान्मे प्रियो नरः ॥",
+   "transliteration": "samaḥ śatrau ca mitre ca tathā mānāpamānayoḥ\nśītoṣṇa-sukha-duḥkheṣu samaḥ saṅga-vivarjitaḥ\ntulya-nindā-stutir maunī santuṣṭo yena kenacit\naniketaḥ sthira-matir bhaktimān me priyo naraḥ",
+   "translation": "One who is equal to friends and enemies, who is equipoised in honor and dishonor, heat and cold, happiness and distress, fame and infamy, who is always free from contaminating association, always silent and satisfied with anything, who doesn’t care for any residence, who is fixed in knowledge and who is engaged in devotional service – such a person is very dear to Me.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "समः शत्रौ च मित्रे च तथा मानापमानयोः",
+     "ia": "samaḥ śatrau ca mitre ca tathā mānāpamānayoḥ",
+     "ms": 7265
+    },
+    {
+     "part": 2,
+     "dev": "शीतोष्णसुखदुःखेषु समः सङ्गविवर्जितः",
+     "ia": "śītoṣṇa-sukha-duḥkheṣu samaḥ saṅga-vivarjitaḥ",
+     "ms": 6899
+    },
+    {
+     "part": 3,
+     "dev": "तुल्यनिन्दास्तुतिर्मौनी सन्तुष्टो येन केनचित्",
+     "ia": "tulya-nindā-stutir maunī santuṣṭo yena kenacit",
+     "ms": 8200
+    },
+    {
+     "part": 4,
+     "dev": "अनिकेतः स्थिरमतिर्भक्तिमान्मे प्रियो नरः",
+     "ia": "aniketaḥ sthira-matir bhaktimān me priyo naraḥ",
+     "ms": 4937
+    }
+   ],
+   "whole_ms": 27711,
+   "speaker": []
+  },
+  {
+   "ref": "12.20",
+   "sort": 16,
+   "sanskrit": "ये तु धर्मामृतमिदं यथोक्तं पर्युपासते ।\nश्रद्दधाना मत्परमा भक्तास्तेऽतीव मे प्रियाः ॥",
+   "transliteration": "ye tu dharmāmṛtam idaṁ yathoktaṁ paryupāsate\nśraddadhānā mat-paramā bhaktās te ’tīva me priyāḥ",
+   "translation": "Those who follow this imperishable path of devotional service and who completely engage themselves with faith, making Me the supreme goal, are very, very dear to Me.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "ये तु धर्मामृतमिदं",
+     "ia": "ye tu dharmāmṛtam idaṁ",
+     "ms": 3135
+    },
+    {
+     "part": 2,
+     "dev": "यथोक्तं पर्युपासते",
+     "ia": "yathoktaṁ paryupāsate",
+     "ms": 3540
+    },
+    {
+     "part": 3,
+     "dev": "श्रद्दधाना मत्परमा",
+     "ia": "śraddadhānā mat-paramā",
+     "ms": 3419
+    },
+    {
+     "part": 4,
+     "dev": "भक्तास्तेऽतीव मे प्रियाः",
+     "ia": "bhaktās te ’tīva me priyāḥ",
+     "ms": 3534
+    }
+   ],
+   "whole_ms": 13799,
+   "speaker": []
+  }
+ ]
+}
