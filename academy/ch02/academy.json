@@ -1,0 +1,2507 @@
+{
+ "scripture": "BG",
+ "chapter": 2,
+ "audio_base": "https://raw.githubusercontent.com/ratikantadas/gita-daily/reels/academy/ch02",
+ "reciter": "Swami Brahmananda",
+ "verses": [
+  {
+   "ref": "2.1",
+   "sort": 1,
+   "sanskrit": "सञ्जय उवाच\nतं तथा कृपयाविष्टमश्रुपूर्णाकुलेक्षणम् ।\nविषीदन्तमिदं वाक्यमुवाच मधुसूदनः ॥",
+   "transliteration": "sañjaya uvāca\ntaṁ tathā kṛpayāviṣṭam aśru-pūrṇākulekṣaṇam\nviṣīdantam idaṁ vākyam uvāca madhusūdanaḥ",
+   "translation": "Sañjaya said: Seeing Arjuna full of compassion, his mind depressed, his eyes full of tears, Madhusūdana, Kṛṣṇa, spoke the following words.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "तं तथा",
+     "ia": "taṁ tathā kṛpayāviṣṭam",
+     "ms": 2840
+    },
+    {
+     "part": 2,
+     "dev": "कृपयाविष्टमश्रुपूर्णाकुलेक्षणम्",
+     "ia": "aśru-pūrṇākulekṣaṇam",
+     "ms": 3040
+    },
+    {
+     "part": 3,
+     "dev": "विषीदन्तमिदं",
+     "ia": "viṣīdantam idaṁ vākyam",
+     "ms": 2460
+    },
+    {
+     "part": 4,
+     "dev": "वाक्यमुवाच मधुसूदनः",
+     "ia": "uvāca madhusūdanaḥ",
+     "ms": 2214
+    }
+   ],
+   "whole_ms": 13900,
+   "speaker": [
+    "sañjaya uvāca"
+   ]
+  },
+  {
+   "ref": "2.2",
+   "sort": 2,
+   "sanskrit": "श्री भगवानुवाच\nकुतस्त्वा कश्मलमिदं विषमे समुपस्थितम् ।\nअनार्यजुष्टमस्वर्ग्यकीर्तिकरमर्जुन ॥",
+   "transliteration": "śrī-bhagavān uvāca\nkutas tvā kaśmalam idaṁ viṣame samupasthitam\nanārya-juṣṭam asvargyam akīrti-karam arjuna",
+   "translation": "The Supreme Personality of Godhead said: My dear Arjuna, how have these impurities come upon you? They are not at all befitting a man who knows the spiritual values of life. They lead not to higher planets but to infamy.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "कुतस्त्वा कश्मलमिदं",
+     "ia": "kutas tvā kaśmalam idaṁ",
+     "ms": 2920
+    },
+    {
+     "part": 2,
+     "dev": "विषमे समुपस्थितम्",
+     "ia": "viṣame samupasthitam",
+     "ms": 2950
+    },
+    {
+     "part": 3,
+     "dev": "अनार्यजुष्टमस्वर्ग्य",
+     "ia": "anārya-juṣṭam asvargyam",
+     "ms": 3120
+    },
+    {
+     "part": 4,
+     "dev": "कीर्तिकरमर्जुन",
+     "ia": "akīrti-karam arjuna",
+     "ms": 2335
+    }
+   ],
+   "whole_ms": 14481,
+   "speaker": [
+    "śrī-bhagavān uvāca"
+   ]
+  },
+  {
+   "ref": "2.3",
+   "sort": 3,
+   "sanskrit": "क्लैब्यं मा स्म गमः पार्थ नैतत्त्वय्युपपद्यते ।\nक्षुद्रं हृदयदौर्बल्यं त्यक्त्वोत्तिष्ठ परन्तप ॥",
+   "transliteration": "klaibyaṁ mā sma gamaḥ pārtha naitat tvayy upapadyate\nkṣudraṁ hṛdaya-daurbalyaṁ tyaktvottiṣṭha paran-tapa",
+   "translation": "O son of Pṛthā, do not yield to this degrading impotence. It does not become you. Give up such petty weakness of heart and arise, O chastiser of the enemy.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "क्लैब्यं मा स्म गमः पार्थ",
+     "ia": "klaibyaṁ mā sma gamaḥ pārtha",
+     "ms": 4449
+    },
+    {
+     "part": 2,
+     "dev": "नैतत्त्वय्युपपद्यते",
+     "ia": "naitat tvayy upapadyate",
+     "ms": 3290
+    },
+    {
+     "part": 3,
+     "dev": "क्षुद्रं हृदयदौर्बल्यं",
+     "ia": "kṣudraṁ hṛdaya-daurbalyaṁ",
+     "ms": 3320
+    },
+    {
+     "part": 4,
+     "dev": "त्यक्त्वोत्तिष्ठ परन्तप",
+     "ia": "tyaktvottiṣṭha paran-tapa",
+     "ms": 2738
+    }
+   ],
+   "whole_ms": 13997,
+   "speaker": []
+  },
+  {
+   "ref": "2.4",
+   "sort": 4,
+   "sanskrit": "अर्जुन उवाच\nकथं भीष्ममहं संख्ये द्रोणं च मधुसूदन ।\nइषुभिः प्रतियोत्स्यामि पूजार्हावरिसूदन ॥",
+   "transliteration": "arjuna uvāca\nkathaṁ bhīṣmam ahaṁ saṅkhye droṇaṁ ca madhusūdana\niṣubhiḥ pratiyotsyāmi pūjārhāv ari-sūdana",
+   "translation": "Arjuna said: O killer of enemies, O killer of Madhu, how can I counterattack with arrows in battle men like Bhīṣma and Droṇa, who are worthy of my worship?",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "कथं भीष्ममहं संख्ये",
+     "ia": "kathaṁ bhīṣmam ahaṁ saṅkhye",
+     "ms": 3320
+    },
+    {
+     "part": 2,
+     "dev": "द्रोणं च मधुसूदन",
+     "ia": "droṇaṁ ca madhusūdana",
+     "ms": 3270
+    },
+    {
+     "part": 3,
+     "dev": "इषुभिः प्रतियोत्स्यामि",
+     "ia": "iṣubhiḥ pratiyotsyāmi",
+     "ms": 3200
+    },
+    {
+     "part": 4,
+     "dev": "पूजार्हावरिसूदन",
+     "ia": "pūjārhāv ari-sūdana",
+     "ms": 2312
+    }
+   ],
+   "whole_ms": 14934,
+   "speaker": [
+    "arjuna uvāca"
+   ]
+  },
+  {
+   "ref": "2.5",
+   "sort": 5,
+   "sanskrit": "गुरूनहत्वा हि महानुभावान्\nश्रेयो भोक्तुं भैक्ष्यमपीह लोके ।\nहत्वार्थकामांस्तु गुरूनिहैव\nभुज्जीय भोगान्रुधिरप्रदिग्धान् ॥",
+   "transliteration": "gurūn ahatvā hi mahānubhāvān\nśreyo bhoktuṁ bhaikṣyam apīha loke\nhatvārtha-kāmāṁs tu gurūn ihaiva\nbhuñjīya bhogān rudhira-pradigdhān",
+   "translation": "It would be better to live in this world by begging than to live at the cost of the lives of great souls who are my teachers. Even though desiring worldly gain, they are still superiors. If they were killed, everything we enjoy will be tainted with their blood.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "गुरूनहत्वा हि महानुभावान्",
+     "ia": "gurūn ahatvā hi mahānubhāvān",
+     "ms": 4035
+    },
+    {
+     "part": 2,
+     "dev": "श्रेयो भोक्तुं भैक्ष्यमपीह लोके",
+     "ia": "śreyo bhoktuṁ bhaikṣyam apīha loke",
+     "ms": 5039
+    },
+    {
+     "part": 3,
+     "dev": "हत्वार्थकामांस्तु गुरूनिहैव",
+     "ia": "hatvārtha-kāmāṁs tu gurūn ihaiva",
+     "ms": 4490
+    },
+    {
+     "part": 4,
+     "dev": "भुज्जीय भोगान्रुधिरप्रदिग्धान्",
+     "ia": "bhuñjīya bhogān rudhira-pradigdhān",
+     "ms": 4399
+    }
+   ],
+   "whole_ms": 18248,
+   "speaker": []
+  },
+  {
+   "ref": "2.6",
+   "sort": 6,
+   "sanskrit": "न चैतद्विद्मः कतरन्नो गरीयो\nयद्वा जयेम यदि वा नो जयेयुः ।\nयानेव हत्वा न जिजीविषाम-\nस्तेऽवस्थिताः प्रमुखे धार्तराष्ट्राः ॥",
+   "transliteration": "na caitad vidmaḥ kataran no garīyo\nyad vā jayema yadi vā no jayeyuḥ\nyān eva hatvā na jijīviṣāmas\nte ’vasthitāḥ pramukhe dhārtarāṣṭrāḥ",
+   "translation": "Nor do we know which is better – conquering them or being conquered by them. If we killed the sons of Dhṛtarāṣṭra, we should not care to live. Yet they are now standing before us on the battlefield.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "न चैतद्विद्मः कतरन्नो गरीयो",
+     "ia": "na caitad vidmaḥ kataran no garīyo",
+     "ms": 4325
+    },
+    {
+     "part": 2,
+     "dev": "यद्वा जयेम यदि वा नो जयेयुः",
+     "ia": "yad vā jayema yadi vā no jayeyuḥ",
+     "ms": 5080
+    },
+    {
+     "part": 3,
+     "dev": "यानेव हत्वा न जिजीविषाम-",
+     "ia": "yān eva hatvā na jijīviṣāmas",
+     "ms": 4350
+    },
+    {
+     "part": 4,
+     "dev": "स्तेऽवस्थिताः प्रमुखे धार्तराष्ट्राः",
+     "ia": "te ’vasthitāḥ pramukhe dhārtarāṣṭrāḥ",
+     "ms": 4108
+    }
+   ],
+   "whole_ms": 18166,
+   "speaker": []
+  },
+  {
+   "ref": "2.7",
+   "sort": 7,
+   "sanskrit": "कार्पण्यदोषोपहतस्वभावः\nपृच्छामि त्वां धर्मसम्मूढचेताः ।\nयच्छ्रेयः स्यान्निश्चितं ब्रूहि तन्मे\nशिष्यस्तेऽहं शाधि मां त्वां प्रपन्नम् ॥",
+   "transliteration": "kārpaṇya-doṣopahata-svabhāvaḥ\npṛcchāmi tvāṁ dharma-sammūḍha-cetāḥ\nyac chreyaḥ syān niścitaṁ brūhi tan me\nśiṣyas te ’haṁ śādhi māṁ tvāṁ prapannam",
+   "translation": "Now I am confused about my duty and have lost all composure because of miserly weakness. In this condition I am asking You to tell me for certain what is best for me. Now I am Your disciple, and a soul surrendered unto You. Please instruct me.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "कार्पण्यदोषोपहतस्वभावः",
+     "ia": "kārpaṇya-doṣopahata-svabhāvaḥ",
+     "ms": 4125
+    },
+    {
+     "part": 2,
+     "dev": "पृच्छामि त्वां धर्मसम्मूढचेताः",
+     "ia": "pṛcchāmi tvāṁ dharma-sammūḍha-cetāḥ",
+     "ms": 4549
+    },
+    {
+     "part": 3,
+     "dev": "यच्छ्रेयः स्यान्निश्चितं ब्रूहि तन्मे",
+     "ia": "yac chreyaḥ syān niścitaṁ brūhi tan me",
+     "ms": 4330
+    },
+    {
+     "part": 4,
+     "dev": "शिष्यस्तेऽहं शाधि मां त्वां प्रपन्नम्",
+     "ia": "śiṣyas te ’haṁ śādhi māṁ tvāṁ prapannam",
+     "ms": 4080
+    }
+   ],
+   "whole_ms": 17792,
+   "speaker": []
+  },
+  {
+   "ref": "2.8",
+   "sort": 8,
+   "sanskrit": "न हि प्रपश्यामि ममापनुद्याद् -\nयच्छोकमुच्छोषणमिन्द्रियाणाम् ।\nअवाप्य भूभावसपत्नमृद्धं\nराज्यं सुराणामपि चाधिपत्यम् ॥",
+   "transliteration": "na hi prapaśyāmi mamāpanudyād\nyac chokam ucchoṣaṇam indriyāṇām\navāpya bhūmāv asapatnam ṛddhaṁ\nrājyaṁ surāṇām api cādhipatyam",
+   "translation": "I can find no means to drive away this grief which is drying up my senses. I will not be able to dispel it even if I win a prosperous, unrivaled kingdom on earth with sovereignty like the demigods in heaven.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "न हि प्रपश्यामि ममापनुद्याद् -",
+     "ia": "na hi prapaśyāmi mamāpanudyād",
+     "ms": 3804
+    },
+    {
+     "part": 2,
+     "dev": "यच्छोकमुच्छोषणमिन्द्रियाणाम्",
+     "ia": "yac chokam ucchoṣaṇam indriyāṇām",
+     "ms": 3980
+    },
+    {
+     "part": 3,
+     "dev": "अवाप्य भूभावसपत्नमृद्धं",
+     "ia": "avāpya bhūmāv asapatnam ṛddhaṁ",
+     "ms": 3729
+    },
+    {
+     "part": 4,
+     "dev": "राज्यं सुराणामपि चाधिपत्यम्",
+     "ia": "rājyaṁ surāṇām api cādhipatyam",
+     "ms": 3535
+    }
+   ],
+   "whole_ms": 15080,
+   "speaker": []
+  },
+  {
+   "ref": "2.9",
+   "sort": 9,
+   "sanskrit": "सञ्जय उवाच\nएवमुक्त्वा हृषीकेशं गुडाकेशः परन्तपः ।\nन योत्स्य इति गोविन्दामुक्त्वा तूष्णीं बभूव ह ॥",
+   "transliteration": "sañjaya uvāca\nevam uktvā hṛṣīkeśaṁ guḍākeśaḥ paran-tapaḥ\nna yotsya iti govindam uktvā tūṣṇīṁ babhūva ha",
+   "translation": "Sañjaya said: Having spoken thus, Arjuna, chastiser of enemies, told Kṛṣṇa, “Govinda, I shall not fight,” and fell silent.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "एवमुक्त्वा हृषीकेशं",
+     "ia": "evam uktvā hṛṣīkeśaṁ",
+     "ms": 3200
+    },
+    {
+     "part": 2,
+     "dev": "गुडाकेशः परन्तपः",
+     "ia": "guḍākeśaḥ paran-tapaḥ",
+     "ms": 3170
+    },
+    {
+     "part": 3,
+     "dev": "न योत्स्य इति गोविन्दामुक्त्वा",
+     "ia": "na yotsya iti govindam",
+     "ms": 3170
+    },
+    {
+     "part": 4,
+     "dev": "तूष्णीं बभूव ह",
+     "ia": "uktvā tūṣṇīṁ babhūva ha",
+     "ms": 3394
+    }
+   ],
+   "whole_ms": 15560,
+   "speaker": [
+    "sañjaya uvāca"
+   ]
+  },
+  {
+   "ref": "2.10",
+   "sort": 10,
+   "sanskrit": "तमुवाच हृषीकेशः प्रहसन्निव भारत ।\nसेनयोरूभयोर्मध्ये विषीदन्तमिदं वचः ॥",
+   "transliteration": "tam uvāca hṛṣīkeśaḥ prahasann iva bhārata\nsenayor ubhayor madhye viṣīdantam idaṁ vacaḥ",
+   "translation": "O descendant of Bharata, at that time Kṛṣṇa, smiling, in the midst of both the armies, spoke the following words to the grief-stricken Arjuna.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "तमुवाच हृषीकेशः",
+     "ia": "tam uvāca hṛṣīkeśaḥ",
+     "ms": 2864
+    },
+    {
+     "part": 2,
+     "dev": "प्रहसन्निव भारत",
+     "ia": "prahasann iva bhārata",
+     "ms": 2960
+    },
+    {
+     "part": 3,
+     "dev": "सेनयोरूभयोर्मध्ये",
+     "ia": "senayor ubhayor madhye",
+     "ms": 3329
+    },
+    {
+     "part": 4,
+     "dev": "विषीदन्तमिदं वचः",
+     "ia": "viṣīdantam idaṁ vacaḥ",
+     "ms": 2757
+    }
+   ],
+   "whole_ms": 12125,
+   "speaker": []
+  },
+  {
+   "ref": "2.11",
+   "sort": 11,
+   "sanskrit": "श्री भगवानुवाच\nअशोच्यनन्वशोचस्त्वं प्रज्ञावादांश्च भाषसे ।\nगतासूनगतासूंश्च नानुशोचन्ति पण्डिताः ॥",
+   "transliteration": "śrī-bhagavān uvāca\naśocyān anvaśocas tvaṁ prajñā-vādāṁś ca bhāṣase\ngatāsūn agatāsūṁś ca nānuśocanti paṇḍitāḥ",
+   "translation": "The Supreme Personality of Godhead said: While speaking learned words, you are mourning for what is not worthy of grief. Those who are wise lament neither for the living nor for the dead.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अशोच्यनन्वशोचस्त्वं",
+     "ia": "aśocyān anvaśocas tvaṁ",
+     "ms": 3460
+    },
+    {
+     "part": 2,
+     "dev": "प्रज्ञावादांश्च भाषसे",
+     "ia": "prajñā-vādāṁś ca bhāṣase",
+     "ms": 3660
+    },
+    {
+     "part": 3,
+     "dev": "गतासूनगतासूंश्च",
+     "ia": "gatāsūn agatāsūṁś ca",
+     "ms": 3510
+    },
+    {
+     "part": 4,
+     "dev": "नानुशोचन्ति पण्डिताः",
+     "ia": "nānuśocanti paṇḍitāḥ",
+     "ms": 3352
+    }
+   ],
+   "whole_ms": 18006,
+   "speaker": [
+    "śrī-bhagavān uvāca"
+   ]
+  },
+  {
+   "ref": "2.12",
+   "sort": 12,
+   "sanskrit": "न त्वेवाहं जातु नासं न त्वं नेमे जनाधिपाः ।\nन चैव नभविष्यामः सर्वे वयमतः परम् ॥",
+   "transliteration": "na tv evāhaṁ jātu nāsaṁ na tvaṁ neme janādhipāḥ\nna caiva na bhaviṣyāmaḥ sarve vayam ataḥ param",
+   "translation": "Never was there a time when I did not exist, nor you, nor all these kings; nor in the future shall any of us cease to be.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "न त्वेवाहं जातु नासं",
+     "ia": "na tv evāhaṁ jātu nāsaṁ",
+     "ms": 3365
+    },
+    {
+     "part": 2,
+     "dev": "न त्वं नेमे जनाधिपाः",
+     "ia": "na tvaṁ neme janādhipāḥ",
+     "ms": 4210
+    },
+    {
+     "part": 3,
+     "dev": "न चैव नभविष्यामः",
+     "ia": "na caiva na bhaviṣyāmaḥ",
+     "ms": 3390
+    },
+    {
+     "part": 4,
+     "dev": "सर्वे वयमतः परम्",
+     "ia": "sarve vayam ataḥ param",
+     "ms": 1978
+    }
+   ],
+   "whole_ms": 13207,
+   "speaker": []
+  },
+  {
+   "ref": "2.13",
+   "sort": 13,
+   "sanskrit": "देहिनोऽस्मिन्यथा देहे कौमारं यौवनं जरा ।\nतथा देहान्तरप्राप्तिर्धीरस्तत्र न मुह्यति ॥",
+   "transliteration": "dehino ’smin yathā dehe kaumāraṁ yauvanaṁ jarā\ntathā dehāntara-prāptir dhīras tatra na muhyati",
+   "translation": "As the embodied soul continuously passes, in this body, from boyhood to youth to old age, the soul similarly passes into another body at death. A sober person is not bewildered by such a change.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "देहिनोऽस्मिन्यथा देहे",
+     "ia": "dehino ’smin yathā dehe",
+     "ms": 3585
+    },
+    {
+     "part": 2,
+     "dev": "कौमारं यौवनं जरा",
+     "ia": "kaumāraṁ yauvanaṁ jarā",
+     "ms": 3560
+    },
+    {
+     "part": 3,
+     "dev": "तथा देहान्तरप्राप्तिर्धीरस्तत्र",
+     "ia": "tathā dehāntara-prāptir",
+     "ms": 2620
+    },
+    {
+     "part": 4,
+     "dev": "न मुह्यति",
+     "ia": "dhīras tatra na muhyati",
+     "ms": 3239
+    }
+   ],
+   "whole_ms": 13268,
+   "speaker": []
+  },
+  {
+   "ref": "2.14",
+   "sort": 14,
+   "sanskrit": "मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः ।\nआगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत ॥",
+   "transliteration": "mātrā-sparśās tu kaunteya śītoṣṇa-sukha-duḥkha-dāḥ\nāgamāpāyino ’nityās tāṁs titikṣasva bhārata",
+   "translation": "O son of Kuntī, the nonpermanent appearance of happiness and distress, and their disappearance in due course, are like the appearance and disappearance of winter and summer seasons. They arise from sense perception, O scion of Bharata, and one must learn to tolerate them without being disturbed.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "मात्रास्पर्शास्तु कौन्तेय",
+     "ia": "mātrā-sparśās tu kaunteya",
+     "ms": 3775
+    },
+    {
+     "part": 2,
+     "dev": "शीतोष्णसुखदुःखदाः",
+     "ia": "śītoṣṇa-sukha-duḥkha-dāḥ",
+     "ms": 3859
+    },
+    {
+     "part": 3,
+     "dev": "आगमापायिनोऽनित्यास्तांस्तितिक्षस्व",
+     "ia": "āgamāpāyino ’nityās",
+     "ms": 3140
+    },
+    {
+     "part": 4,
+     "dev": "भारत",
+     "ia": "tāṁs titikṣasva bhārata",
+     "ms": 3006
+    }
+   ],
+   "whole_ms": 14104,
+   "speaker": []
+  },
+  {
+   "ref": "2.15",
+   "sort": 15,
+   "sanskrit": "यं हि न व्यथयन्त्येते पुरुषं पुरुषर्षभ ।\nसमदुःखसुखं धीरं सोऽमृतत्वाय कल्पते ॥",
+   "transliteration": "yaṁ hi na vyathayanty ete puruṣaṁ puruṣarṣabha\nsama-duḥkha-sukhaṁ dhīraṁ so ’mṛtatvāya kalpate",
+   "translation": "O best among men [Arjuna], the person who is not disturbed by happiness and distress and is steady in both is certainly eligible for liberation.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यं हि न व्यथयन्त्येते",
+     "ia": "yaṁ hi na vyathayanty ete",
+     "ms": 3085
+    },
+    {
+     "part": 2,
+     "dev": "पुरुषं पुरुषर्षभ",
+     "ia": "puruṣaṁ puruṣarṣabha",
+     "ms": 3050
+    },
+    {
+     "part": 3,
+     "dev": "समदुःखसुखं धीरं",
+     "ia": "sama-duḥkha-sukhaṁ dhīraṁ",
+     "ms": 3180
+    },
+    {
+     "part": 4,
+     "dev": "सोऽमृतत्वाय कल्पते",
+     "ia": "so ’mṛtatvāya kalpate",
+     "ms": 2855
+    }
+   ],
+   "whole_ms": 12420,
+   "speaker": []
+  },
+  {
+   "ref": "2.16",
+   "sort": 16,
+   "sanskrit": "नासतो विद्यते भावो नाभावो विद्यते सतः ।\nउभयोरपि दृष्टोऽन्तस्त्वनयोस्तत्त्वदर्शिभिः ॥",
+   "transliteration": "nāsato vidyate bhāvo nābhāvo vidyate sataḥ\nubhayor api dṛṣṭo ’ntas tv anayos tattva-darśibhiḥ",
+   "translation": "Those who are seers of the truth have concluded that of the nonexistent [the material body] there is no endurance and of the eternal [the soul] there is no change. This the seers have concluded by studying the nature of both.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "नासतो विद्यते भावो",
+     "ia": "nāsato vidyate bhāvo",
+     "ms": 3325
+    },
+    {
+     "part": 2,
+     "dev": "नाभावो विद्यते सतः",
+     "ia": "nābhāvo vidyate sataḥ",
+     "ms": 3930
+    },
+    {
+     "part": 3,
+     "dev": "उभयोरपि",
+     "ia": "ubhayor api dṛṣṭo ’ntas",
+     "ms": 2850
+    },
+    {
+     "part": 4,
+     "dev": "दृष्टोऽन्तस्त्वनयोस्तत्त्वदर्शिभिः",
+     "ia": "tv anayos tattva-darśibhiḥ",
+     "ms": 2624
+    }
+   ],
+   "whole_ms": 12979,
+   "speaker": []
+  },
+  {
+   "ref": "2.17",
+   "sort": 17,
+   "sanskrit": "अविनाशि तु तद्विद्धि येन सर्वमिदं ततम् ।\nविनाशमव्ययस्यास्य न कश्चित्कर्तुमर्हति ॥",
+   "transliteration": "avināśi tu tad viddhi yena sarvam idaṁ tatam\nvināśam avyayasyāsya na kaścit kartum arhati",
+   "translation": "That which pervades the entire body you should know to be indestructible. No one is able to destroy the imperishable soul.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अविनाशि तु तद्विद्धि",
+     "ia": "avināśi tu tad viddhi",
+     "ms": 2599
+    },
+    {
+     "part": 2,
+     "dev": "येन सर्वमिदं ततम्",
+     "ia": "yena sarvam idaṁ tatam",
+     "ms": 3200
+    },
+    {
+     "part": 3,
+     "dev": "विनाशमव्ययस्यास्य",
+     "ia": "vināśam avyayasyāsya",
+     "ms": 3460
+    },
+    {
+     "part": 4,
+     "dev": "न कश्चित्कर्तुमर्हति",
+     "ia": "na kaścit kartum arhati",
+     "ms": 2596
+    }
+   ],
+   "whole_ms": 12032,
+   "speaker": []
+  },
+  {
+   "ref": "2.18",
+   "sort": 18,
+   "sanskrit": "अन्तवन्त इमे देहा नित्यस्योक्ताः शरीरिणः ।\nअनाशिनोऽप्रमेयस्य तस्माद्युध्यस्व भारत ॥",
+   "transliteration": "antavanta ime dehā nityasyoktāḥ śarīriṇaḥ\nanāśino ’prameyasya tasmād yudhyasva bhārata",
+   "translation": "The material body of the indestructible, immeasurable and eternal living entity is sure to come to an end; therefore, fight, O descendant of Bharata.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अन्तवन्त इमे देहा",
+     "ia": "antavanta ime dehā",
+     "ms": 4140
+    },
+    {
+     "part": 2,
+     "dev": "नित्यस्योक्ताः शरीरिणः",
+     "ia": "nityasyoktāḥ śarīriṇaḥ",
+     "ms": 3989
+    },
+    {
+     "part": 3,
+     "dev": "अनाशिनोऽप्रमेयस्य",
+     "ia": "anāśino ’prameyasya",
+     "ms": 3340
+    },
+    {
+     "part": 4,
+     "dev": "तस्माद्युध्यस्व भारत",
+     "ia": "tasmād yudhyasva bhārata",
+     "ms": 3278
+    }
+   ],
+   "whole_ms": 14957,
+   "speaker": []
+  },
+  {
+   "ref": "2.19",
+   "sort": 19,
+   "sanskrit": "य एनं वेत्ति हन्तारं यश्चैनं मन्यते हतम् ।\nउभौ तौ न विजानीतो नायं हन्ति न हन्यते ॥",
+   "transliteration": "ya enaṁ vetti hantāraṁ yaś cainaṁ manyate hatam\nubhau tau na vijānīto nāyaṁ hanti na hanyate",
+   "translation": "Neither he who thinks the living entity the slayer nor he who thinks it slain is in knowledge, for the self slays not nor is slain.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "य एनं वेत्ति हन्तारं",
+     "ia": "ya enaṁ vetti hantāraṁ",
+     "ms": 3325
+    },
+    {
+     "part": 2,
+     "dev": "यश्चैनं मन्यते हतम्",
+     "ia": "yaś cainaṁ manyate hatam",
+     "ms": 3550
+    },
+    {
+     "part": 3,
+     "dev": "उभौ तौ न विजानीतो",
+     "ia": "ubhau tau na vijānīto",
+     "ms": 3399
+    },
+    {
+     "part": 4,
+     "dev": "नायं हन्ति न हन्यते",
+     "ia": "nāyaṁ hanti na hanyate",
+     "ms": 2571
+    }
+   ],
+   "whole_ms": 13173,
+   "speaker": []
+  },
+  {
+   "ref": "2.20",
+   "sort": 20,
+   "sanskrit": "न जायते म्रियते वा कदाचि-\nन्नायं भूत्वा भविता वा न भूयः ।\nअजो नित्यः शाश्वतोऽयं पुराणो\nन हन्यते हन्यमाने शरीरे ॥",
+   "transliteration": "na jāyate mriyate vā kadācin\nnāyaṁ bhūtvā bhavitā vā na bhūyaḥ\najo nityaḥ śāśvato ’yaṁ purāṇo\nna hanyate hanyamāne śarīre",
+   "translation": "For the soul there is neither birth nor death at any time. He has not come into being, does not come into being, and will not come into being. He is unborn, eternal, ever-existing and primeval. He is not slain when the body is slain.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "न जायते म्रियते वा कदाचि-",
+     "ia": "na jāyate mriyate vā kadācin",
+     "ms": 3985
+    },
+    {
+     "part": 2,
+     "dev": "न्नायं भूत्वा भविता वा न भूयः",
+     "ia": "nāyaṁ bhūtvā bhavitā vā na bhūyaḥ",
+     "ms": 4410
+    },
+    {
+     "part": 3,
+     "dev": "अजो नित्यः शाश्वतोऽयं पुराणो",
+     "ia": "ajo nityaḥ śāśvato ’yaṁ purāṇo",
+     "ms": 3820
+    },
+    {
+     "part": 4,
+     "dev": "न हन्यते हन्यमाने शरीरे",
+     "ia": "na hanyate hanyamāne śarīre",
+     "ms": 3576
+    }
+   ],
+   "whole_ms": 16304,
+   "speaker": []
+  },
+  {
+   "ref": "2.21",
+   "sort": 21,
+   "sanskrit": "वेदाविनाशिनं नित्यं य एनमजमव्ययम् ।\nकथं स पुरुषः पार्थ कं घातयति हन्ति कम् ॥",
+   "transliteration": "vedāvināśinaṁ nityaṁ ya enam ajam avyayam\nkathaṁ sa puruṣaḥ pārtha kaṁ ghātayati hanti kam",
+   "translation": "O Pārtha, how can a person who knows that the soul is indestructible, eternal, unborn and immutable kill anyone or cause anyone to kill?",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "वेदाविनाशिनं नित्यं",
+     "ia": "vedāvināśinaṁ nityaṁ",
+     "ms": 3164
+    },
+    {
+     "part": 2,
+     "dev": "य एनमजमव्ययम्",
+     "ia": "ya enam ajam avyayam",
+     "ms": 3000
+    },
+    {
+     "part": 3,
+     "dev": "कथं स पुरुषः पार्थ",
+     "ia": "kathaṁ sa puruṣaḥ pārtha",
+     "ms": 3120
+    },
+    {
+     "part": 4,
+     "dev": "कं घातयति हन्ति कम्",
+     "ia": "kaṁ ghātayati hanti kam",
+     "ms": 3040
+    }
+   ],
+   "whole_ms": 12611,
+   "speaker": []
+  },
+  {
+   "ref": "2.22",
+   "sort": 22,
+   "sanskrit": "वासांसि जीर्णानि यथा विहाय\nनवानि गृह्णाति नरोऽपराणि ।\nतथा शरीराणि विहाय जीर्णा-\nन्यन्यानि संयाति नवानि देही ॥",
+   "transliteration": "vāsāṁsi jīrṇāni yathā vihāya\nnavāni gṛhṇāti naro ’parāṇi\ntathā śarīrāṇi vihāya jīrṇāny\nanyāni saṁyāti navāni dehī",
+   "translation": "As a person puts on new garments, giving up old ones, the soul similarly accepts new material bodies, giving up the old and useless ones.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "वासांसि जीर्णानि यथा विहाय",
+     "ia": "vāsāṁsi jīrṇāni yathā vihāya",
+     "ms": 4445
+    },
+    {
+     "part": 2,
+     "dev": "नवानि गृह्णाति नरोऽपराणि",
+     "ia": "navāni gṛhṇāti naro ’parāṇi",
+     "ms": 4440
+    },
+    {
+     "part": 3,
+     "dev": "तथा शरीराणि विहाय जीर्णा-",
+     "ia": "tathā śarīrāṇi vihāya jīrṇāny",
+     "ms": 3690
+    },
+    {
+     "part": 4,
+     "dev": "न्यन्यानि संयाति नवानि देही",
+     "ia": "anyāni saṁyāti navāni dehī",
+     "ms": 3440
+    }
+   ],
+   "whole_ms": 16370,
+   "speaker": []
+  },
+  {
+   "ref": "2.23",
+   "sort": 23,
+   "sanskrit": "नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः ।\nन चैनं क्लेदयन्त्यापो न शोषयति मारुतः ॥",
+   "transliteration": "nainaṁ chindanti śastrāṇi nainaṁ dahati pāvakaḥ\nna cainaṁ kledayanty āpo na śoṣayati mārutaḥ",
+   "translation": "The soul can never be cut to pieces by any weapon, nor burned by fire, nor moistened by water, nor withered by the wind.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "नैनं छिन्दन्ति शस्त्राणि",
+     "ia": "nainaṁ chindanti śastrāṇi",
+     "ms": 3435
+    },
+    {
+     "part": 2,
+     "dev": "नैनं दहति पावकः",
+     "ia": "nainaṁ dahati pāvakaḥ",
+     "ms": 3400
+    },
+    {
+     "part": 3,
+     "dev": "न चैनं क्लेदयन्त्यापो",
+     "ia": "na cainaṁ kledayanty āpo",
+     "ms": 3530
+    },
+    {
+     "part": 4,
+     "dev": "न शोषयति मारुतः",
+     "ia": "na śoṣayati mārutaḥ",
+     "ms": 2471
+    }
+   ],
+   "whole_ms": 13034,
+   "speaker": []
+  },
+  {
+   "ref": "2.24",
+   "sort": 24,
+   "sanskrit": "अच्छेद्योऽयमदाह्योऽयमक्लेद्योऽशोष्य एव च ।\nनित्यः सर्वगतः स्थाणुरचलोऽयं सनातनः ॥",
+   "transliteration": "acchedyo ’yam adāhyo ’yam akledyo ’śoṣya eva ca\nnityaḥ sarva-gataḥ sthāṇur acalo ’yaṁ sanātanaḥ",
+   "translation": "This individual soul is unbreakable and insoluble, and can be neither burned nor dried. He is everlasting, present everywhere, unchangeable, immovable and eternally the same.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अच्छेद्योऽयमदाह्योऽयमक्लेद्योऽशोष्य",
+     "ia": "acchedyo ’yam adāhyo ’yam",
+     "ms": 3505
+    },
+    {
+     "part": 2,
+     "dev": "एव च",
+     "ia": "akledyo ’śoṣya eva ca",
+     "ms": 3880
+    },
+    {
+     "part": 3,
+     "dev": "नित्यः सर्वगतः",
+     "ia": "nityaḥ sarva-gataḥ sthāṇur",
+     "ms": 2680
+    },
+    {
+     "part": 4,
+     "dev": "स्थाणुरचलोऽयं सनातनः",
+     "ia": "acalo ’yaṁ sanātanaḥ",
+     "ms": 2434
+    }
+   ],
+   "whole_ms": 12678,
+   "speaker": []
+  },
+  {
+   "ref": "2.25",
+   "sort": 25,
+   "sanskrit": "अव्यक्तोऽयमचिन्त्योऽयमविकार्योऽयमुच्यते ।\nतस्मादेवं विदित्वैनं नानुशोचितुमर्हसि ॥",
+   "transliteration": "avyakto ’yam acintyo ’yam avikāryo ’yam ucyate\ntasmād evaṁ viditvainaṁ nānuśocitum arhasi",
+   "translation": "It is said that the soul is invisible, inconceivable and immutable. Knowing this, you should not grieve for the body.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अव्यक्तोऽयमचिन्त्योऽय",
+     "ia": "avyakto ’yam acintyo ’yam",
+     "ms": 2605
+    },
+    {
+     "part": 2,
+     "dev": "मविकार्योऽयमुच्यते",
+     "ia": "avikāryo ’yam ucyate",
+     "ms": 3030
+    },
+    {
+     "part": 3,
+     "dev": "तस्मादेवं विदित्वैनं",
+     "ia": "tasmād evaṁ viditvainaṁ",
+     "ms": 2570
+    },
+    {
+     "part": 4,
+     "dev": "नानुशोचितुमर्हसि",
+     "ia": "nānuśocitum arhasi",
+     "ms": 2322
+    }
+   ],
+   "whole_ms": 10756,
+   "speaker": []
+  },
+  {
+   "ref": "2.26",
+   "sort": 26,
+   "sanskrit": "अथ चैनं नित्यजातं नित्यं वा मन्यसे मृतम् ।\nतथापि त्वं महाबाहो नैनं शोचितुमर्हसि ॥",
+   "transliteration": "atha cainaṁ nitya-jātaṁ nityaṁ vā manyase mṛtam\ntathāpi tvaṁ mahā-bāho nainaṁ śocitum arhasi",
+   "translation": "If, however, you think that the soul [or the symptoms of life] will always be born and die forever, you still have no reason to lament, O mighty-armed.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अथ चैनं नित्यजातं",
+     "ia": "atha cainaṁ nitya-jātaṁ",
+     "ms": 2865
+    },
+    {
+     "part": 2,
+     "dev": "नित्यं वा मन्यसे मृतम्",
+     "ia": "nityaṁ vā manyase mṛtam",
+     "ms": 3469
+    },
+    {
+     "part": 3,
+     "dev": "तथापि त्वं महाबाहो",
+     "ia": "tathāpi tvaṁ mahā-bāho",
+     "ms": 3419
+    },
+    {
+     "part": 4,
+     "dev": "नैनं शोचितुमर्हसि",
+     "ia": "nainaṁ śocitum arhasi",
+     "ms": 2533
+    }
+   ],
+   "whole_ms": 12458,
+   "speaker": []
+  },
+  {
+   "ref": "2.27",
+   "sort": 27,
+   "sanskrit": "जातस्य हि ध्रुवो मृत्युर्ध्रुवं जन्म मृतस्य च ।\nतस्मादपरिहार्येऽर्थे न त्वं शोचितुमर्हसि ॥",
+   "transliteration": "jātasya hi dhruvo mṛtyur dhruvaṁ janma mṛtasya ca\ntasmād aparihārye ’rthe na tvaṁ śocitum arhasi",
+   "translation": "One who has taken his birth is sure to die, and after death one is sure to take birth again. Therefore, in the unavoidable discharge of your duty, you should not lament.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "जातस्य हि ध्रुवो",
+     "ia": "jātasya hi dhruvo mṛtyur",
+     "ms": 2694
+    },
+    {
+     "part": 2,
+     "dev": "मृत्युर्ध्रुवं जन्म मृतस्य च",
+     "ia": "dhruvaṁ janma mṛtasya ca",
+     "ms": 3090
+    },
+    {
+     "part": 3,
+     "dev": "तस्मादपरिहार्येऽर्थे",
+     "ia": "tasmād aparihārye ’rthe",
+     "ms": 2910
+    },
+    {
+     "part": 4,
+     "dev": "न त्वं शोचितुमर्हसि",
+     "ia": "na tvaṁ śocitum arhasi",
+     "ms": 2668
+    }
+   ],
+   "whole_ms": 11566,
+   "speaker": []
+  },
+  {
+   "ref": "2.28",
+   "sort": 28,
+   "sanskrit": "अव्यक्तादीनि भूतानि व्यक्तमध्यानि भारत ।\nअव्यक्तनिधनान्येव तत्र का परिदेवना ॥",
+   "transliteration": "avyaktādīni bhūtāni vyakta-madhyāni bhārata\navyakta-nidhanāny eva tatra kā paridevanā",
+   "translation": "All created beings are unmanifest in their beginning, manifest in their interim state, and unmanifest again when annihilated. So what need is there for lamentation?",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अव्यक्तादीनि भूतानि",
+     "ia": "avyaktādīni bhūtāni",
+     "ms": 3295
+    },
+    {
+     "part": 2,
+     "dev": "व्यक्तमध्यानि भारत",
+     "ia": "vyakta-madhyāni bhārata",
+     "ms": 3560
+    },
+    {
+     "part": 3,
+     "dev": "अव्यक्तनिधनान्येव",
+     "ia": "avyakta-nidhanāny eva",
+     "ms": 3490
+    },
+    {
+     "part": 4,
+     "dev": "तत्र का परिदेवना",
+     "ia": "tatra kā paridevanā",
+     "ms": 2459
+    }
+   ],
+   "whole_ms": 13068,
+   "speaker": []
+  },
+  {
+   "ref": "2.29",
+   "sort": 29,
+   "sanskrit": "आश्चर्यवत्पश्यति कश्चिदेन -\nमाश्चर्यवद्वदति तथैव चान्यः ।\nआश्चर्यवच्चैनमन्यः शृणोति\nश्रुत्वाप्येनं वेद न चैव कश्चित् ॥",
+   "transliteration": "āścarya-vat paśyati kaścid enam\nāścarya-vad vadati tathaiva cānyaḥ\nāścarya-vac cainam anyaḥ śṛṇoti\nśrutvāpy enaṁ veda na caiva kaścit",
+   "translation": "Some look on the soul as amazing, some describe him as amazing, and some hear of him as amazing, while others, even after hearing about him, cannot understand him at all.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "आश्चर्यवत्पश्यति कश्चिदेन -",
+     "ia": "āścarya-vat paśyati kaścid enam",
+     "ms": 3715
+    },
+    {
+     "part": 2,
+     "dev": "माश्चर्यवद्वदति तथैव चान्यः",
+     "ia": "āścarya-vad vadati tathaiva cānyaḥ",
+     "ms": 4140
+    },
+    {
+     "part": 3,
+     "dev": "आश्चर्यवच्चैनमन्यः शृणोति",
+     "ia": "āścarya-vac cainam anyaḥ śṛṇoti",
+     "ms": 3800
+    },
+    {
+     "part": 4,
+     "dev": "श्रुत्वाप्येनं वेद न चैव कश्चित्",
+     "ia": "śrutvāpy enaṁ veda na caiva kaścit",
+     "ms": 3550
+    }
+   ],
+   "whole_ms": 15530,
+   "speaker": []
+  },
+  {
+   "ref": "2.30",
+   "sort": 30,
+   "sanskrit": "देही नित्यमवध्योऽयं देहे सर्वस्य भारत ।\nतस्मात्सर्वाणि भूतानि न त्वं शोचितुमर्हसि ॥",
+   "transliteration": "dehī nityam avadhyo ’yaṁ dehe sarvasya bhārata\ntasmāt sarvāṇi bhūtāni na tvaṁ śocitum arhasi",
+   "translation": "O descendant of Bharata, he who dwells in the body can never be slain. Therefore you need not grieve for any living being.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "देही नित्यमवध्योऽयं",
+     "ia": "dehī nityam avadhyo ’yaṁ",
+     "ms": 3265
+    },
+    {
+     "part": 2,
+     "dev": "देहे सर्वस्य भारत",
+     "ia": "dehe sarvasya bhārata",
+     "ms": 3670
+    },
+    {
+     "part": 3,
+     "dev": "तस्मात्सर्वाणि भूतानि",
+     "ia": "tasmāt sarvāṇi bhūtāni",
+     "ms": 3630
+    },
+    {
+     "part": 4,
+     "dev": "न त्वं शोचितुमर्हसि",
+     "ia": "na tvaṁ śocitum arhasi",
+     "ms": 2656
+    }
+   ],
+   "whole_ms": 13483,
+   "speaker": []
+  },
+  {
+   "ref": "2.31",
+   "sort": 31,
+   "sanskrit": "स्वधर्ममपि चावेक्ष्य न विकम्पितुमर्हसि ।\nधर्म्याद्धि युद्धाच्छ्रेयोऽन्यत्क्षत्रियस्य न विद्यते ॥",
+   "transliteration": "sva-dharmam api cāvekṣya na vikampitum arhasi\ndharmyād dhi yuddhāc chreyo ’nyat kṣatriyasya na vidyate",
+   "translation": "Considering your specific duty as a kṣatriya, you should know that there is no better engagement for you than fighting on religious principles; and so there is no need for hesitation.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "स्वधर्ममपि चावेक्ष्य",
+     "ia": "sva-dharmam api cāvekṣya",
+     "ms": 3225
+    },
+    {
+     "part": 2,
+     "dev": "न विकम्पितुमर्हसि",
+     "ia": "na vikampitum arhasi",
+     "ms": 2920
+    },
+    {
+     "part": 3,
+     "dev": "धर्म्याद्धि युद्धाच्छ्रेयोऽन्यत्क्षत्रियस्य",
+     "ia": "dharmyād dhi yuddhāc chreyo ’nyat",
+     "ms": 2930
+    },
+    {
+     "part": 4,
+     "dev": "न विद्यते",
+     "ia": "kṣatriyasya na vidyate",
+     "ms": 2681
+    }
+   ],
+   "whole_ms": 11993,
+   "speaker": []
+  },
+  {
+   "ref": "2.32",
+   "sort": 32,
+   "sanskrit": "यदृच्छया चोपपन्नं स्वर्गद्वारमपावृतम् ।\nसुखिनः क्षत्रियाः पार्थ लभन्ते युद्धमीदृशम् ॥",
+   "transliteration": "yadṛcchayā copapannaṁ svarga-dvāram apāvṛtam\nsukhinaḥ kṣatriyāḥ pārtha labhante yuddham īdṛśam",
+   "translation": "O Pārtha, happy are the kṣatriyas to whom such fighting opportunities come unsought, opening for them the doors of the heavenly planets.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यदृच्छया चोपपन्नं",
+     "ia": "yadṛcchayā copapannaṁ",
+     "ms": 2995
+    },
+    {
+     "part": 2,
+     "dev": "स्वर्गद्वारमपावृतम्",
+     "ia": "svarga-dvāram apāvṛtam",
+     "ms": 3280
+    },
+    {
+     "part": 3,
+     "dev": "सुखिनः क्षत्रियाः पार्थ",
+     "ia": "sukhinaḥ kṣatriyāḥ pārtha",
+     "ms": 3710
+    },
+    {
+     "part": 4,
+     "dev": "लभन्ते युद्धमीदृशम्",
+     "ia": "labhante yuddham īdṛśam",
+     "ms": 2270
+    }
+   ],
+   "whole_ms": 12451,
+   "speaker": []
+  },
+  {
+   "ref": "2.33",
+   "sort": 33,
+   "sanskrit": "अथ चेत्त्वमिमं धर्म्यं सङ्ग्रामं न करिष्यसि ।\nततः स्वधर्मं कीर्तिं च हित्वा पापमवाप्स्यसि ॥",
+   "transliteration": "atha cet tvam imaṁ dharmyaṁ saṅgrāmaṁ na kariṣyasi\ntataḥ sva-dharmaṁ kīrtiṁ ca hitvā pāpam avāpsyasi",
+   "translation": "If, however, you do not perform this religious duty of fighting, then you will certainly incur sins for neglecting your duties and thus lose your reputation as a fighter.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अथ चेत्त्वमिमं धर्म्यं",
+     "ia": "atha cet tvam imaṁ dharmyaṁ",
+     "ms": 2995
+    },
+    {
+     "part": 2,
+     "dev": "सङ्ग्रामं न करिष्यसि",
+     "ia": "saṅgrāmaṁ na kariṣyasi",
+     "ms": 3380
+    },
+    {
+     "part": 3,
+     "dev": "ततः स्वधर्मं कीर्तिं च",
+     "ia": "tataḥ sva-dharmaṁ kīrtiṁ ca",
+     "ms": 3480
+    },
+    {
+     "part": 4,
+     "dev": "हित्वा पापमवाप्स्यसि",
+     "ia": "hitvā pāpam avāpsyasi",
+     "ms": 3093
+    }
+   ],
+   "whole_ms": 13296,
+   "speaker": []
+  },
+  {
+   "ref": "2.34",
+   "sort": 34,
+   "sanskrit": "अकीर्तिं चापि भूतानि कथयिष्यन्ति तेऽव्ययाम् ।\nसम्भावितस्य चाकीर्तिर्मरणादतिरिच्यते ॥",
+   "transliteration": "akīrtiṁ cāpi bhūtāni kathayiṣyanti te ’vyayām\nsambhāvitasya cākīrtir maraṇād atiricyate",
+   "translation": "People will always speak of your infamy, and for a respectable person, dishonor is worse than death.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अकीर्तिं चापि भूतानि",
+     "ia": "akīrtiṁ cāpi bhūtāni",
+     "ms": 3305
+    },
+    {
+     "part": 2,
+     "dev": "कथयिष्यन्ति तेऽव्ययाम्",
+     "ia": "kathayiṣyanti te ’vyayām",
+     "ms": 3530
+    },
+    {
+     "part": 3,
+     "dev": "सम्भावितस्य",
+     "ia": "sambhāvitasya cākīrtir",
+     "ms": 2740
+    },
+    {
+     "part": 4,
+     "dev": "चाकीर्तिर्मरणादतिरिच्यते",
+     "ia": "maraṇād atiricyate",
+     "ms": 2496
+    }
+   ],
+   "whole_ms": 12263,
+   "speaker": []
+  },
+  {
+   "ref": "2.35",
+   "sort": 35,
+   "sanskrit": "भयाद्रणादुपरतं मंस्यन्ते त्वां महारथाः ।\nयेषां च त्वं बहुमतो भूत्वा यास्यसि लाघवम् ॥",
+   "transliteration": "bhayād raṇād uparataṁ maṁsyante tvāṁ mahā-rathāḥ\nyeṣāṁ ca tvaṁ bahu-mato bhūtvā yāsyasi lāghavam",
+   "translation": "The great generals who have highly esteemed your name and fame will think that you have left the battlefield out of fear only, and thus they will consider you insignificant.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "भयाद्रणादुपरतं",
+     "ia": "bhayād raṇād uparataṁ",
+     "ms": 2915
+    },
+    {
+     "part": 2,
+     "dev": "मंस्यन्ते त्वां महारथाः",
+     "ia": "maṁsyante tvāṁ mahā-rathāḥ",
+     "ms": 4350
+    },
+    {
+     "part": 3,
+     "dev": "येषां च त्वं बहुमतो",
+     "ia": "yeṣāṁ ca tvaṁ bahu-mato",
+     "ms": 3400
+    },
+    {
+     "part": 4,
+     "dev": "भूत्वा यास्यसि लाघवम्",
+     "ia": "bhūtvā yāsyasi lāghavam",
+     "ms": 2950
+    }
+   ],
+   "whole_ms": 13770,
+   "speaker": []
+  },
+  {
+   "ref": "2.36",
+   "sort": 36,
+   "sanskrit": "अवाच्यवादांश्च बहून्वदिष्यन्ति तवाहिताः ।\nनिन्दन्तस्तव सामर्थ्य ततो दुःखतरं नु किम् ॥",
+   "transliteration": "avācya-vādāṁś ca bahūn vadiṣyanti tavāhitāḥ\nnindantas tava sāmarthyaṁ tato duḥkha-taraṁ nu kim",
+   "translation": "Your enemies will describe you in many unkind words and scorn your ability. What could be more painful for you?",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अवाच्यवादांश्च",
+     "ia": "avācya-vādāṁś ca bahūn",
+     "ms": 6915
+    },
+    {
+     "part": 2,
+     "dev": "बहून्वदिष्यन्ति तवाहिताः",
+     "ia": "vadiṣyanti tavāhitāḥ",
+     "ms": 6980
+    },
+    {
+     "part": 3,
+     "dev": "निन्दन्तस्तव सामर्थ्य",
+     "ia": "nindantas tava sāmarthyaṁ",
+     "ms": 7640
+    },
+    {
+     "part": 4,
+     "dev": "ततो दुःखतरं नु किम्",
+     "ia": "tato duḥkha-taraṁ nu kim",
+     "ms": 6533
+    }
+   ],
+   "whole_ms": 28497,
+   "speaker": []
+  },
+  {
+   "ref": "2.37",
+   "sort": 37,
+   "sanskrit": "हतो वा प्राप्स्यसि स्वर्ग जित्वा वा भोक्ष्यसे महीम् ।\nतस्मादुत्तिष्ठ कौन्तेय युद्धाय कृतनिश्चयः ॥",
+   "transliteration": "hato vā prāpsyasi svargaṁ jitvā vā bhokṣyase mahīm\ntasmād uttiṣṭha kaunteya yuddhāya kṛta-niścayaḥ",
+   "translation": "O son of Kuntī, either you will be killed on the battlefield and attain the heavenly planets, or you will conquer and enjoy the earthly kingdom. Therefore, get up with determination and fight.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "हतो वा प्राप्स्यसि स्वर्ग",
+     "ia": "hato vā prāpsyasi svargaṁ",
+     "ms": 3365
+    },
+    {
+     "part": 2,
+     "dev": "जित्वा वा भोक्ष्यसे महीम्",
+     "ia": "jitvā vā bhokṣyase mahīm",
+     "ms": 4000
+    },
+    {
+     "part": 3,
+     "dev": "तस्मादुत्तिष्ठ कौन्तेय",
+     "ia": "tasmād uttiṣṭha kaunteya",
+     "ms": 3660
+    },
+    {
+     "part": 4,
+     "dev": "युद्धाय कृतनिश्चयः",
+     "ia": "yuddhāya kṛta-niścayaḥ",
+     "ms": 2812
+    }
+   ],
+   "whole_ms": 14134,
+   "speaker": []
+  },
+  {
+   "ref": "2.38",
+   "sort": 38,
+   "sanskrit": "सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ ।\nततो युद्धाय युज्यस्व नैवं पापमवाप्स्यसि ॥",
+   "transliteration": "sukha-duḥkhe same kṛtvā lābhālābhau jayājayau\ntato yuddhāya yujyasva naivaṁ pāpam avāpsyasi",
+   "translation": "Do thou fight for the sake of fighting, without considering happiness or distress, loss or gain, victory or defeat – and by so doing you shall never incur sin.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "सुखदुःखे समे कृत्वा",
+     "ia": "sukha-duḥkhe same kṛtvā",
+     "ms": 3095
+    },
+    {
+     "part": 2,
+     "dev": "लाभालाभौ जयाजयौ",
+     "ia": "lābhālābhau jayājayau",
+     "ms": 3650
+    },
+    {
+     "part": 3,
+     "dev": "ततो युद्धाय युज्यस्व",
+     "ia": "tato yuddhāya yujyasva",
+     "ms": 3380
+    },
+    {
+     "part": 4,
+     "dev": "नैवं पापमवाप्स्यसि",
+     "ia": "naivaṁ pāpam avāpsyasi",
+     "ms": 3485
+    }
+   ],
+   "whole_ms": 14021,
+   "speaker": []
+  },
+  {
+   "ref": "2.39",
+   "sort": 39,
+   "sanskrit": "एषा तेऽभिहिता सांख्ये बुद्धिर्योगे त्विमां शृणु ।\nबुद्ध्या युक्तो यया पार्थ कर्मबन्धं प्रहास्यसि ॥",
+   "transliteration": "eṣā te ’bhihitā sāṅkhye buddhir yoge tv imāṁ śṛṇu\nbuddhyā yukto yayā pārtha karma-bandhaṁ prahāsyasi",
+   "translation": "Thus far I have described this knowledge to you through analytical study. Now listen as I explain it in terms of working without fruitive results. O son of Pṛthā, when you act in such knowledge you can free yourself from the bondage of works.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "एषा तेऽभिहिता सांख्ये",
+     "ia": "eṣā te ’bhihitā sāṅkhye",
+     "ms": 3475
+    },
+    {
+     "part": 2,
+     "dev": "बुद्धिर्योगे त्विमां शृणु",
+     "ia": "buddhir yoge tv imāṁ śṛṇu",
+     "ms": 3770
+    },
+    {
+     "part": 3,
+     "dev": "बुद्ध्या युक्तो यया पार्थ",
+     "ia": "buddhyā yukto yayā pārtha",
+     "ms": 3739
+    },
+    {
+     "part": 4,
+     "dev": "कर्मबन्धं प्रहास्यसि",
+     "ia": "karma-bandhaṁ prahāsyasi",
+     "ms": 2479
+    }
+   ],
+   "whole_ms": 13669,
+   "speaker": []
+  },
+  {
+   "ref": "2.40",
+   "sort": 40,
+   "sanskrit": "नेहाभिक्रमनाशोऽस्ति प्रत्यवायो न विद्यते ।\nस्वल्पमप्यस्य धर्मस्य त्रायते महतो भयात् ॥",
+   "transliteration": "nehābhikrama-nāśo ’sti pratyavāyo na vidyate\nsv-alpam apy asya dharmasya trāyate mahato bhayāt",
+   "translation": "In this endeavor there is no loss or diminution, and a little advancement on this path can protect one from the most fearful type of danger.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "नेहाभिक्रमनाशोऽस्ति",
+     "ia": "nehābhikrama-nāśo ’sti",
+     "ms": 3435
+    },
+    {
+     "part": 2,
+     "dev": "प्रत्यवायो न विद्यते",
+     "ia": "pratyavāyo na vidyate",
+     "ms": 3320
+    },
+    {
+     "part": 3,
+     "dev": "स्वल्पमप्यस्य धर्मस्य",
+     "ia": "sv-alpam apy asya dharmasya",
+     "ms": 3450
+    },
+    {
+     "part": 4,
+     "dev": "त्रायते महतो भयात्",
+     "ia": "trāyate mahato bhayāt",
+     "ms": 2774
+    }
+   ],
+   "whole_ms": 13280,
+   "speaker": []
+  },
+  {
+   "ref": "2.41",
+   "sort": 41,
+   "sanskrit": "व्यवसायात्मिका बुद्धिरेकेह कुरूनन्दन ।\nबहुशाखा ह्यनन्ताश्च बुद्धयोऽव्यवसायिनाम् ॥",
+   "transliteration": "vyavasāyātmikā buddhir ekeha kuru-nandana\nbahu-śākhā hy anantāś ca buddhayo ’vyavasāyinām",
+   "translation": "Those who are on this path are resolute in purpose, and their aim is one. O beloved child of the Kurus, the intelligence of those who are irresolute is many-branched.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "व्यवसायात्मिका",
+     "ia": "vyavasāyātmikā buddhir",
+     "ms": 2465
+    },
+    {
+     "part": 2,
+     "dev": "बुद्धिरेकेह कुरूनन्दन",
+     "ia": "ekeha kuru-nandana",
+     "ms": 2790
+    },
+    {
+     "part": 3,
+     "dev": "बहुशाखा ह्यनन्ताश्च",
+     "ia": "bahu-śākhā hy anantāś ca",
+     "ms": 3589
+    },
+    {
+     "part": 4,
+     "dev": "बुद्धयोऽव्यवसायिनाम्",
+     "ia": "buddhayo ’vyavasāyinām",
+     "ms": 3116
+    }
+   ],
+   "whole_ms": 12143,
+   "speaker": []
+  },
+  {
+   "ref": "2.42-43",
+   "sort": 42,
+   "sanskrit": "यामिमां पुष्पितां वाचं प्रवदन्त्यविपश्चितः ।\nवेदवादरताः पार्थ नान्यदस्तीति वादिनः ॥\nकामात्मानः स्वर्गपरा जन्मकर्मफलप्रदाम् ।\nक्रियाविशेषबहुलां भोगैश्वर्यगतिं प्रति ॥",
+   "transliteration": "yām imāṁ puṣpitāṁ vācaṁ pravadanty avipaścitaḥ\nveda-vāda-ratāḥ pārtha nānyad astīti vādinaḥ\nkāmātmānaḥ svarga-parā janma-karma-phala-pradām\nkriyā-viśeṣa-bahulāṁ bhogaiśvarya-gatiṁ prati",
+   "translation": "Men of small knowledge are very much attached to the flowery words of the Vedas, which recommend various fruitive activities for elevation to heavenly planets, resultant good birth, power, and so forth. Being desirous of sense gratification and opulent life, they say that there is nothing more than this.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यामिमां पुष्पितां वाचं प्रवदन्त्यविपश्चितः",
+     "ia": "yām imāṁ puṣpitāṁ vācaṁ pravadanty avipaścitaḥ",
+     "ms": 6645
+    },
+    {
+     "part": 2,
+     "dev": "वेदवादरताः पार्थ नान्यदस्तीति वादिनः",
+     "ia": "veda-vāda-ratāḥ pārtha nānyad astīti vādinaḥ",
+     "ms": 6900
+    },
+    {
+     "part": 3,
+     "dev": "कामात्मानः स्वर्गपरा जन्मकर्मफलप्रदाम्",
+     "ia": "kāmātmānaḥ svarga-parā janma-karma-phala-pradām",
+     "ms": 7760
+    },
+    {
+     "part": 4,
+     "dev": "क्रियाविशेषबहुलां भोगैश्वर्यगतिं प्रति",
+     "ia": "kriyā-viśeṣa-bahulāṁ bhogaiśvarya-gatiṁ prati",
+     "ms": 6784
+    }
+   ],
+   "whole_ms": 29337,
+   "speaker": []
+  },
+  {
+   "ref": "2.44",
+   "sort": 43,
+   "sanskrit": "भोगैश्वर्यप्रसक्तानां तयापहृतचेतसाम् ।\nव्यवसायात्मिका बुद्धिः समाधौ न विधीयते ॥",
+   "transliteration": "bhogaiśvarya-prasaktānāṁ tayāpahṛta-cetasām\nvyavasāyātmikā buddhiḥ samādhau na vidhīyate",
+   "translation": "In the minds of those who are too attached to sense enjoyment and material opulence, and who are bewildered by such things, the resolute determination for devotional service to the Supreme Lord does not take place.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "भोगैश्वर्यप्रसक्तानां",
+     "ia": "bhogaiśvarya-prasaktānāṁ",
+     "ms": 3635
+    },
+    {
+     "part": 2,
+     "dev": "तयापहृतचेतसाम्",
+     "ia": "tayāpahṛta-cetasām",
+     "ms": 3140
+    },
+    {
+     "part": 3,
+     "dev": "व्यवसायात्मिका बुद्धिः",
+     "ia": "vyavasāyātmikā buddhiḥ",
+     "ms": 3450
+    },
+    {
+     "part": 4,
+     "dev": "समाधौ न विधीयते",
+     "ia": "samādhau na vidhīyate",
+     "ms": 2999
+    }
+   ],
+   "whole_ms": 13468,
+   "speaker": []
+  },
+  {
+   "ref": "2.45",
+   "sort": 44,
+   "sanskrit": "त्रैगुण्यविषया वेदा निस्त्रैगुण्यो भवार्जुन ।\nनिर्द्वन्द्वो नित्यसत्त्वस्थो निर्योगक्षेम आत्मवान् ॥",
+   "transliteration": "trai-guṇya-viṣayā vedā nistrai-guṇyo bhavārjuna\nnirdvandvo nitya-sattva-stho niryoga-kṣema ātmavān",
+   "translation": "The Vedas deal mainly with the subject of the three modes of material nature. O Arjuna, become transcendental to these three modes. Be free from all dualities and from all anxieties for gain and safety, and be established in the Self.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "त्रैगुण्यविषया वेदा",
+     "ia": "trai-guṇya-viṣayā vedā",
+     "ms": 3034
+    },
+    {
+     "part": 2,
+     "dev": "निस्त्रैगुण्यो भवार्जुन",
+     "ia": "nistrai-guṇyo bhavārjuna",
+     "ms": 3700
+    },
+    {
+     "part": 3,
+     "dev": "निर्द्वन्द्वो नित्यसत्त्वस्थो",
+     "ia": "nirdvandvo nitya-sattva-stho",
+     "ms": 3480
+    },
+    {
+     "part": 4,
+     "dev": "निर्योगक्षेम आत्मवान्",
+     "ia": "niryoga-kṣema ātmavān",
+     "ms": 2890
+    }
+   ],
+   "whole_ms": 13250,
+   "speaker": []
+  },
+  {
+   "ref": "2.46",
+   "sort": 45,
+   "sanskrit": "यावानर्थ उदपाने सर्वतः सम्प्लुतोदके ।\nतावान्सर्वेषु वेदेषु ब्राह्मणस्य विजानतः ॥",
+   "transliteration": "yāvān artha uda-pāne sarvataḥ samplutodake\ntāvān sarveṣu vedeṣu brāhmaṇasya vijānataḥ",
+   "translation": "All purposes served by a small well can at once be served by a great reservoir of water. Similarly, all the purposes of the Vedas can be served to one who knows the purpose behind them.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यावानर्थ उदपाने",
+     "ia": "yāvān artha uda-pāne",
+     "ms": 3095
+    },
+    {
+     "part": 2,
+     "dev": "सर्वतः सम्प्लुतोदके",
+     "ia": "sarvataḥ samplutodake",
+     "ms": 3460
+    },
+    {
+     "part": 3,
+     "dev": "तावान्सर्वेषु वेदेषु",
+     "ia": "tāvān sarveṣu vedeṣu",
+     "ms": 3840
+    },
+    {
+     "part": 4,
+     "dev": "ब्राह्मणस्य विजानतः",
+     "ia": "brāhmaṇasya vijānataḥ",
+     "ms": 2999
+    }
+   ],
+   "whole_ms": 13728,
+   "speaker": []
+  },
+  {
+   "ref": "2.47",
+   "sort": 46,
+   "sanskrit": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ॥",
+   "transliteration": "karmaṇy evādhikāras te mā phaleṣu kadācana\nmā karma-phala-hetur bhūr mā te saṅgo ’stv akarmaṇi",
+   "translation": "You have a right to perform your prescribed duty, but you are not entitled to the fruits of action. Never consider yourself the cause of the results of your activities, and never be attached to not doing your duty.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "कर्मण्येवाधिकारस्ते",
+     "ia": "karmaṇy evādhikāras te",
+     "ms": 3849
+    },
+    {
+     "part": 2,
+     "dev": "मा फलेषु कदाचन",
+     "ia": "mā phaleṣu kadācana",
+     "ms": 3380
+    },
+    {
+     "part": 3,
+     "dev": "मा कर्मफलहेतुर्भूर्मा",
+     "ia": "mā karma-phala-hetur bhūr",
+     "ms": 2889
+    },
+    {
+     "part": 4,
+     "dev": "ते सङ्गोऽस्त्वकर्मणि",
+     "ia": "mā te saṅgo ’stv akarmaṇi",
+     "ms": 2648
+    }
+   ],
+   "whole_ms": 13036,
+   "speaker": []
+  },
+  {
+   "ref": "2.48",
+   "sort": 47,
+   "sanskrit": "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय ।\nसिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते ॥",
+   "transliteration": "yoga-sthaḥ kuru karmāṇi saṅgaṁ tyaktvā dhanañ-jaya\nsiddhy-asiddhyoḥ samo bhūtvā samatvaṁ yoga ucyate",
+   "translation": "Steadfast in yoga, O Arjuna, perform your duty equipoised, abandoning all attachment to success or failure. Such equanimity is called yoga.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "योगस्थः कुरु कर्माणि",
+     "ia": "yoga-sthaḥ kuru karmāṇi",
+     "ms": 3155
+    },
+    {
+     "part": 2,
+     "dev": "सङ्गं त्यक्त्वा धनञ्जय",
+     "ia": "saṅgaṁ tyaktvā dhanañ-jaya",
+     "ms": 3540
+    },
+    {
+     "part": 3,
+     "dev": "सिद्ध्यसिद्ध्योः समो भूत्वा",
+     "ia": "siddhy-asiddhyoḥ samo bhūtvā",
+     "ms": 3940
+    },
+    {
+     "part": 4,
+     "dev": "समत्वं योग उच्यते",
+     "ia": "samatvaṁ yoga ucyate",
+     "ms": 2635
+    }
+   ],
+   "whole_ms": 13580,
+   "speaker": []
+  },
+  {
+   "ref": "2.49",
+   "sort": 48,
+   "sanskrit": "दूरेण ह्यवरं कर्म बुद्धियोगाद्धनञ्जय ।\nबुद्धौ शरणमन्विच्छ कृपणाः फलहेतवः ॥",
+   "transliteration": "dūreṇa hy avaraṁ karma buddhi-yogād dhanañ-jaya\nbuddhau śaraṇam anviccha kṛpaṇāḥ phala-hetavaḥ",
+   "translation": "O Dhanañjaya, keep all abominable activities far distant by devotional service, and in that consciousness surrender unto the Lord. Those who want to enjoy the fruits of their work are misers.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "दूरेण ह्यवरं कर्म",
+     "ia": "dūreṇa hy avaraṁ karma",
+     "ms": 3235
+    },
+    {
+     "part": 2,
+     "dev": "बुद्धियोगाद्धनञ्जय",
+     "ia": "buddhi-yogād dhanañ-jaya",
+     "ms": 3660
+    },
+    {
+     "part": 3,
+     "dev": "बुद्धौ शरणमन्विच्छ",
+     "ia": "buddhau śaraṇam anviccha",
+     "ms": 3299
+    },
+    {
+     "part": 4,
+     "dev": "कृपणाः फलहेतवः",
+     "ia": "kṛpaṇāḥ phala-hetavaḥ",
+     "ms": 2377
+    }
+   ],
+   "whole_ms": 12843,
+   "speaker": []
+  },
+  {
+   "ref": "2.50",
+   "sort": 49,
+   "sanskrit": "बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते ।\nतस्माद्योगाय युज्यस्व योगः कर्मसु कौशलम् ॥",
+   "transliteration": "buddhi-yukto jahātīha ubhe sukṛta-duṣkṛte\ntasmād yogāya yujyasva yogaḥ karmasu kauśalam",
+   "translation": "A man engaged in devotional service rids himself of both good and bad reactions even in this life. Therefore strive for yoga, which is the art of all work.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "बुद्धियुक्तो जहातीह",
+     "ia": "buddhi-yukto jahātīha",
+     "ms": 3344
+    },
+    {
+     "part": 2,
+     "dev": "उभे सुकृतदुष्कृते",
+     "ia": "ubhe sukṛta-duṣkṛte",
+     "ms": 3020
+    },
+    {
+     "part": 3,
+     "dev": "तस्माद्योगाय युज्यस्व",
+     "ia": "tasmād yogāya yujyasva",
+     "ms": 3700
+    },
+    {
+     "part": 4,
+     "dev": "योगः कर्मसु कौशलम्",
+     "ia": "yogaḥ karmasu kauśalam",
+     "ms": 2757
+    }
+   ],
+   "whole_ms": 13105,
+   "speaker": []
+  },
+  {
+   "ref": "2.51",
+   "sort": 50,
+   "sanskrit": "कर्मजं बुद्धियुक्ता हि फलं त्यक्त्वा मनीषिणः ।\nजन्मबन्धविनिर्मुक्ताः पदं गच्छन्त्यनामयम् ॥",
+   "transliteration": "karma-jaṁ buddhi-yuktā hi phalaṁ tyaktvā manīṣiṇaḥ\njanma-bandha-vinirmuktāḥ padaṁ gacchanty anāmayam",
+   "translation": "By thus engaging in devotional service to the Lord, great sages or devotees free themselves from the results of work in the material world. In this way they become free from the cycle of birth and death and attain the state beyond all miseries [by going back to Godhead].",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "कर्मजं बुद्धियुक्ता हि",
+     "ia": "karma-jaṁ buddhi-yuktā hi",
+     "ms": 2925
+    },
+    {
+     "part": 2,
+     "dev": "फलं त्यक्त्वा मनीषिणः",
+     "ia": "phalaṁ tyaktvā manīṣiṇaḥ",
+     "ms": 3430
+    },
+    {
+     "part": 3,
+     "dev": "जन्मबन्धविनिर्मुक्ताः",
+     "ia": "janma-bandha-vinirmuktāḥ",
+     "ms": 3530
+    },
+    {
+     "part": 4,
+     "dev": "पदं गच्छन्त्यनामयम्",
+     "ia": "padaṁ gacchanty anāmayam",
+     "ms": 2838
+    }
+   ],
+   "whole_ms": 12986,
+   "speaker": []
+  },
+  {
+   "ref": "2.52",
+   "sort": 51,
+   "sanskrit": "यदा ते मोहकलिलं बुद्धिर्व्यतितरिष्यति ।\nतदा गन्तासि निर्वेदं श्रोतव्यस्य श्रुतस्य च ॥",
+   "transliteration": "yadā te moha-kalilaṁ buddhir vyatitariṣyati\ntadā gantāsi nirvedaṁ śrotavyasya śrutasya ca",
+   "translation": "When your intelligence has passed out of the dense forest of delusion, you shall become indifferent to all that has been heard and all that is to be heard.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यदा ते मोहकलिलं",
+     "ia": "yadā te moha-kalilaṁ",
+     "ms": 2784
+    },
+    {
+     "part": 2,
+     "dev": "बुद्धिर्व्यतितरिष्यति",
+     "ia": "buddhir vyatitariṣyati",
+     "ms": 3200
+    },
+    {
+     "part": 3,
+     "dev": "तदा गन्तासि निर्वेदं",
+     "ia": "tadā gantāsi nirvedaṁ",
+     "ms": 3370
+    },
+    {
+     "part": 4,
+     "dev": "श्रोतव्यस्य श्रुतस्य च",
+     "ia": "śrotavyasya śrutasya ca",
+     "ms": 2592
+    }
+   ],
+   "whole_ms": 12215,
+   "speaker": []
+  },
+  {
+   "ref": "2.53",
+   "sort": 52,
+   "sanskrit": "श्रुतिविप्रतिपन्ना ते यदा स्थास्यति निश्चला ।\nसमाधावचला बुद्धिस्तदा योगमवाप्स्यसि ॥",
+   "transliteration": "śruti-vipratipannā te yadā sthāsyati niścalā\nsamādhāv acalā buddhis tadā yogam avāpsyasi",
+   "translation": "When your mind is no longer disturbed by the flowery language of the Vedas, and when it remains fixed in the trance of self-realization, then you will have attained the divine consciousness.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "श्रुतिविप्रतिपन्ना ते",
+     "ia": "śruti-vipratipannā te",
+     "ms": 2975
+    },
+    {
+     "part": 2,
+     "dev": "यदा स्थास्यति निश्चला",
+     "ia": "yadā sthāsyati niścalā",
+     "ms": 3630
+    },
+    {
+     "part": 3,
+     "dev": "समाधावचला",
+     "ia": "samādhāv acalā buddhis",
+     "ms": 2639
+    },
+    {
+     "part": 4,
+     "dev": "बुद्धिस्तदा योगमवाप्स्यसि",
+     "ia": "tadā yogam avāpsyasi",
+     "ms": 2397
+    }
+   ],
+   "whole_ms": 11803,
+   "speaker": []
+  },
+  {
+   "ref": "2.54",
+   "sort": 53,
+   "sanskrit": "अर्जुन उवाच\nस्थितप्रज्ञस्य का भाषा समाधिस्थस्य केशव ।\nस्थितधीः किं प्रभाषेत किमासीत व्रजेत किम् ॥",
+   "transliteration": "arjuna uvāca\nsthita-prajñasya kā bhāṣā samādhi-sthasya keśava\nsthita-dhīḥ kiṁ prabhāṣeta kim āsīta vrajeta kim",
+   "translation": "Arjuna said: O Kṛṣṇa, what are the symptoms of one whose consciousness is thus merged in transcendence? How does he speak, and what is his language? How does he sit, and how does he walk?",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "स्थितप्रज्ञस्य का भाषा",
+     "ia": "sthita-prajñasya kā bhāṣā",
+     "ms": 3450
+    },
+    {
+     "part": 2,
+     "dev": "समाधिस्थस्य केशव",
+     "ia": "samādhi-sthasya keśava",
+     "ms": 3260
+    },
+    {
+     "part": 3,
+     "dev": "स्थितधीः किं प्रभाषेत",
+     "ia": "sthita-dhīḥ kiṁ prabhāṣeta",
+     "ms": 3660
+    },
+    {
+     "part": 4,
+     "dev": "किमासीत व्रजेत किम्",
+     "ia": "kim āsīta vrajeta kim",
+     "ms": 2699
+    }
+   ],
+   "whole_ms": 15808,
+   "speaker": [
+    "arjuna uvāca"
+   ]
+  },
+  {
+   "ref": "2.55",
+   "sort": 54,
+   "sanskrit": "श्रीभगवानुवाच\nप्रजहाति यदा कामान्सर्वान्पार्थ मनोगतान् ।\nआत्मन्येवात्मना तुष्टः स्थितप्रज्ञस्तदोच्यते ॥",
+   "transliteration": "śrī-bhagavān uvāca\nprajahāti yadā kāmān sarvān pārtha mano-gatān\nātmany evātmanā tuṣṭaḥ sthita-prajñas tadocyate",
+   "translation": "The Supreme Personality of Godhead said: O Pārtha, when a man gives up all varieties of desire for sense gratification, which arise from mental concoction, and when his mind, thus purified, finds satisfaction in the self alone, then he is said to be in pure transcendental consciousness.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "प्रजहाति यदा",
+     "ia": "prajahāti yadā kāmān",
+     "ms": 3260
+    },
+    {
+     "part": 2,
+     "dev": "कामान्सर्वान्पार्थ मनोगतान्",
+     "ia": "sarvān pārtha mano-gatān",
+     "ms": 3680
+    },
+    {
+     "part": 3,
+     "dev": "आत्मन्येवात्मना तुष्टः",
+     "ia": "ātmany evātmanā tuṣṭaḥ",
+     "ms": 3890
+    },
+    {
+     "part": 4,
+     "dev": "स्थितप्रज्ञस्तदोच्यते",
+     "ia": "sthita-prajñas tadocyate",
+     "ms": 2575
+    }
+   ],
+   "whole_ms": 16880,
+   "speaker": [
+    "śrī-bhagavān uvāca"
+   ]
+  },
+  {
+   "ref": "2.56",
+   "sort": 55,
+   "sanskrit": "दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः ।\nवीतरागभयक्रोधः स्थिधीर्मुनिरुच्यते ॥",
+   "transliteration": "duḥkheṣv anudvigna-manāḥ sukheṣu vigata-spṛhaḥ\nvīta-rāga-bhaya-krodhaḥ sthita-dhīr munir ucyate",
+   "translation": "One who is not disturbed in mind even amidst the threefold miseries or elated when there is happiness, and who is free from attachment, fear and anger, is called a sage of steady mind.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "दुःखेष्वनुद्विग्नमनाः",
+     "ia": "duḥkheṣv anudvigna-manāḥ",
+     "ms": 3505
+    },
+    {
+     "part": 2,
+     "dev": "सुखेषु विगतस्पृहः",
+     "ia": "sukheṣu vigata-spṛhaḥ",
+     "ms": 3250
+    },
+    {
+     "part": 3,
+     "dev": "वीतरागभयक्रोधः",
+     "ia": "vīta-rāga-bhaya-krodhaḥ",
+     "ms": 3530
+    },
+    {
+     "part": 4,
+     "dev": "स्थिधीर्मुनिरुच्यते",
+     "ia": "sthita-dhīr munir ucyate",
+     "ms": 3005
+    }
+   ],
+   "whole_ms": 13660,
+   "speaker": []
+  },
+  {
+   "ref": "2.57",
+   "sort": 56,
+   "sanskrit": "यः सर्वत्रानभिस्नेहस्तत्तत्प्राप्य शुभाशुभम् ।\nनाभिनन्दति न द्वेष्टि तस्य प्रज्ञा प्रतिष्ठिता ॥",
+   "transliteration": "yaḥ sarvatrānabhisnehas tat tat prāpya śubhāśubham\nnābhinandati na dveṣṭi tasya prajñā pratiṣṭhitā",
+   "translation": "In the material world, one who is unaffected by whatever good or evil he may obtain, neither praising it nor despising it, is firmly fixed in perfect knowledge.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यः सर्वत्रानभिस्नेहस्तत्तत्प्राप्य",
+     "ia": "yaḥ sarvatrānabhisnehas",
+     "ms": 3455
+    },
+    {
+     "part": 2,
+     "dev": "शुभाशुभम्",
+     "ia": "tat tat prāpya śubhāśubham",
+     "ms": 3470
+    },
+    {
+     "part": 3,
+     "dev": "नाभिनन्दति न द्वेष्टि",
+     "ia": "nābhinandati na dveṣṭi",
+     "ms": 3310
+    },
+    {
+     "part": 4,
+     "dev": "तस्य प्रज्ञा प्रतिष्ठिता",
+     "ia": "tasya prajñā pratiṣṭhitā",
+     "ms": 2855
+    }
+   ],
+   "whole_ms": 13341,
+   "speaker": []
+  },
+  {
+   "ref": "2.58",
+   "sort": 57,
+   "sanskrit": "यदा संहरते चायं कूर्मोऽङ्गानीव सर्वशः ।\nइन्द्रियाणीन्द्रियार्थेभ्यस्तस्य प्रज्ञा प्रतिष्ठिता ॥",
+   "transliteration": "yadā saṁharate cāyaṁ kūrmo ’ṅgānīva sarvaśaḥ\nindriyāṇīndriyārthebhyas tasya prajñā pratiṣṭhitā",
+   "translation": "One who is able to withdraw his senses from sense objects, as the tortoise draws its limbs within the shell, is firmly fixed in perfect consciousness.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यदा संहरते चायं",
+     "ia": "yadā saṁharate cāyaṁ",
+     "ms": 3115
+    },
+    {
+     "part": 2,
+     "dev": "कूर्मोऽङ्गानीव सर्वशः",
+     "ia": "kūrmo ’ṅgānīva sarvaśaḥ",
+     "ms": 3800
+    },
+    {
+     "part": 3,
+     "dev": "इन्द्रियाणीन्द्रियार्थेभ्यस्तस्य",
+     "ia": "indriyāṇīndriyārthebhyas",
+     "ms": 3019
+    },
+    {
+     "part": 4,
+     "dev": "प्रज्ञा प्रतिष्ठिता",
+     "ia": "tasya prajñā pratiṣṭhitā",
+     "ms": 2772
+    }
+   ],
+   "whole_ms": 12974,
+   "speaker": []
+  },
+  {
+   "ref": "2.59",
+   "sort": 58,
+   "sanskrit": "विषया विनिवर्तन्ते निराहारस्य देहिनः ।\nरसवर्जं रसोऽप्यस्य परं दृष्ट्वा निवर्तते ॥",
+   "transliteration": "viṣayā vinivartante nirāhārasya dehinaḥ\nrasa-varjaṁ raso ’py asya paraṁ dṛṣṭvā nivartate",
+   "translation": "Though the embodied soul may be restricted from sense enjoyment, the taste for sense objects remains. But ceasing such engagements by experiencing a higher taste, he is fixed in consciousness.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "विषया विनिवर्तन्ते",
+     "ia": "viṣayā vinivartante",
+     "ms": 2985
+    },
+    {
+     "part": 2,
+     "dev": "निराहारस्य देहिनः",
+     "ia": "nirāhārasya dehinaḥ",
+     "ms": 3630
+    },
+    {
+     "part": 3,
+     "dev": "रसवर्जं रसोऽप्यस्य",
+     "ia": "rasa-varjaṁ raso ’py asya",
+     "ms": 3410
+    },
+    {
+     "part": 4,
+     "dev": "परं दृष्ट्वा निवर्तते",
+     "ia": "paraṁ dṛṣṭvā nivartate",
+     "ms": 2735
+    }
+   ],
+   "whole_ms": 12941,
+   "speaker": []
+  },
+  {
+   "ref": "2.60",
+   "sort": 59,
+   "sanskrit": "यततो ह्यपि कौन्तेय पुरुषस्य विपश्चितः ।\nइन्द्रियाणि प्रमाथीनि हरन्ति प्रसभं मनः ॥",
+   "transliteration": "yatato hy api kaunteya puruṣasya vipaścitaḥ\nindriyāṇi pramāthīni haranti prasabhaṁ manaḥ",
+   "translation": "The senses are so strong and impetuous, O Arjuna, that they forcibly carry away the mind even of a man of discrimination who is endeavoring to control them.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यततो ह्यपि कौन्तेय",
+     "ia": "yatato hy api kaunteya",
+     "ms": 3970
+    },
+    {
+     "part": 2,
+     "dev": "पुरुषस्य विपश्चितः",
+     "ia": "puruṣasya vipaścitaḥ",
+     "ms": 2990
+    },
+    {
+     "part": 3,
+     "dev": "इन्द्रियाणि प्रमाथीनि",
+     "ia": "indriyāṇi pramāthīni",
+     "ms": 3430
+    },
+    {
+     "part": 4,
+     "dev": "हरन्ति प्रसभं मनः",
+     "ia": "haranti prasabhaṁ manaḥ",
+     "ms": 2356
+    }
+   ],
+   "whole_ms": 12993,
+   "speaker": []
+  },
+  {
+   "ref": "2.61",
+   "sort": 60,
+   "sanskrit": "तानि सर्वाणि संयम्य युक्त आसीत मत्परः ।\nवशे हि यस्येन्द्रियाणि तस्य प्रज्ञा प्रतिष्ठिता ॥",
+   "transliteration": "tāni sarvāṇi saṁyamya yukta āsīta mat-paraḥ\nvaśe hi yasyendriyāṇi tasya prajñā pratiṣṭhitā",
+   "translation": "One who restrains his senses, keeping them under full control, and fixes his consciousness upon Me, is known as a man of steady intelligence.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "तानि सर्वाणि संयम्य",
+     "ia": "tāni sarvāṇi saṁyamya",
+     "ms": 3125
+    },
+    {
+     "part": 2,
+     "dev": "युक्त आसीत मत्परः",
+     "ia": "yukta āsīta mat-paraḥ",
+     "ms": 3490
+    },
+    {
+     "part": 3,
+     "dev": "वशे हि यस्येन्द्रियाणि",
+     "ia": "vaśe hi yasyendriyāṇi",
+     "ms": 3380
+    },
+    {
+     "part": 4,
+     "dev": "तस्य प्रज्ञा प्रतिष्ठिता",
+     "ia": "tasya prajñā pratiṣṭhitā",
+     "ms": 2475
+    }
+   ],
+   "whole_ms": 12720,
+   "speaker": []
+  },
+  {
+   "ref": "2.62",
+   "sort": 61,
+   "sanskrit": "ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते ।\nसङ्गात्सञ्जायते कामः कामात्क्रोधोऽभिजायते ॥",
+   "transliteration": "dhyāyato viṣayān puṁsaḥ saṅgas teṣūpajāyate\nsaṅgāt sañjāyate kāmaḥ kāmāt krodho ’bhijāyate",
+   "translation": "While contemplating the objects of the senses, a person develops attachment for them, and from such attachment lust develops, and from lust anger arises.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "ध्यायतो विषयान्पुंसः",
+     "ia": "dhyāyato viṣayān puṁsaḥ",
+     "ms": 3565
+    },
+    {
+     "part": 2,
+     "dev": "सङ्गस्तेषूपजायते",
+     "ia": "saṅgas teṣūpajāyate",
+     "ms": 3549
+    },
+    {
+     "part": 3,
+     "dev": "सङ्गात्सञ्जायते कामः",
+     "ia": "saṅgāt sañjāyate kāmaḥ",
+     "ms": 4040
+    },
+    {
+     "part": 4,
+     "dev": "कामात्क्रोधोऽभिजायते",
+     "ia": "kāmāt krodho ’bhijāyate",
+     "ms": 3098
+    }
+   ],
+   "whole_ms": 14606,
+   "speaker": []
+  },
+  {
+   "ref": "2.63",
+   "sort": 62,
+   "sanskrit": "क्रोधाद्भवति सम्मोहः सम्मोहात्स्मृतिविभ्रमः ।\nस्मृतिभ्रंशाद्बुद्धिनाशो बुद्धिनाशात्प्रणश्यति ॥",
+   "transliteration": "krodhād bhavati sammohaḥ sammohāt smṛti-vibhramaḥ\nsmṛti-bhraṁśād buddhi-nāśo buddhi-nāśāt praṇaśyati",
+   "translation": "From anger, complete delusion arises, and from delusion bewilderment of memory. When memory is bewildered, intelligence is lost, and when intelligence is lost one falls down again into the material pool.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "क्रोधाद्भवति सम्मोहः",
+     "ia": "krodhād bhavati sammohaḥ",
+     "ms": 3315
+    },
+    {
+     "part": 2,
+     "dev": "सम्मोहात्स्मृतिविभ्रमः",
+     "ia": "sammohāt smṛti-vibhramaḥ",
+     "ms": 3610
+    },
+    {
+     "part": 3,
+     "dev": "स्मृतिभ्रंशाद्बुद्धिनाशो",
+     "ia": "smṛti-bhraṁśād buddhi-nāśo",
+     "ms": 3660
+    },
+    {
+     "part": 4,
+     "dev": "बुद्धिनाशात्प्रणश्यति",
+     "ia": "buddhi-nāśāt praṇaśyati",
+     "ms": 2838
+    }
+   ],
+   "whole_ms": 13808,
+   "speaker": []
+  },
+  {
+   "ref": "2.64",
+   "sort": 63,
+   "sanskrit": "रागद्वेषविमुक्तैस्तु विषयनिन्द्रियैश्चरन् ।\nआत्मवश्यैर्विधेयात्मा प्रसादमधिगच्छति ॥",
+   "transliteration": "rāga-dveṣa-vimuktais tu viṣayān indriyaiś caran\nātma-vaśyair vidheyātmā prasādam adhigacchati",
+   "translation": "But a person free from all attachment and aversion and able to control his senses through regulative principles of freedom can obtain the complete mercy of the Lord.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "रागद्वेषविमुक्तैस्तु",
+     "ia": "rāga-dveṣa-vimuktais tu",
+     "ms": 4439
+    },
+    {
+     "part": 2,
+     "dev": "विषयनिन्द्रियैश्चरन्",
+     "ia": "viṣayān indriyaiś caran",
+     "ms": 3320
+    },
+    {
+     "part": 3,
+     "dev": "आत्मवश्यैर्विधेयात्मा",
+     "ia": "ātma-vaśyair vidheyātmā",
+     "ms": 3700
+    },
+    {
+     "part": 4,
+     "dev": "प्रसादमधिगच्छति",
+     "ia": "prasādam adhigacchati",
+     "ms": 2351
+    }
+   ],
+   "whole_ms": 13963,
+   "speaker": []
+  },
+  {
+   "ref": "2.65",
+   "sort": 64,
+   "sanskrit": "प्रसादे सर्वदुःखानां हानिरस्योपजायते ।\nप्रसन्नचेतसो ह्याशु बुद्धिः पर्यवतिष्ठते ॥",
+   "transliteration": "prasāde sarva-duḥkhānāṁ hānir asyopajāyate\nprasanna-cetaso hy āśu buddhiḥ paryavatiṣṭhate",
+   "translation": "For one thus satisfied [in Kṛṣṇa consciousness], the threefold miseries of material existence exist no longer; in such satisfied consciousness, one’s intelligence is soon well established.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "प्रसादे सर्वदुःखानां",
+     "ia": "prasāde sarva-duḥkhānāṁ",
+     "ms": 4220
+    },
+    {
+     "part": 2,
+     "dev": "हानिरस्योपजायते",
+     "ia": "hānir asyopajāyate",
+     "ms": 3460
+    },
+    {
+     "part": 3,
+     "dev": "प्रसन्नचेतसो ह्याशु",
+     "ia": "prasanna-cetaso hy āśu",
+     "ms": 3370
+    },
+    {
+     "part": 4,
+     "dev": "बुद्धिः पर्यवतिष्ठते",
+     "ia": "buddhiḥ paryavatiṣṭhate",
+     "ms": 2657
+    }
+   ],
+   "whole_ms": 13954,
+   "speaker": []
+  },
+  {
+   "ref": "2.66",
+   "sort": 65,
+   "sanskrit": "नास्ति बुद्धिरयुक्तस्य न चायुक्तस्य भावना ।\nन चाभावयतः शान्तिरशान्तस्य कुतः सुखम् ॥",
+   "transliteration": "nāsti buddhir ayuktasya na cāyuktasya bhāvanā\nna cābhāvayataḥ śāntir aśāntasya kutaḥ sukham",
+   "translation": "One who is not connected with the Supreme [in Kṛṣṇa consciousness] can have neither transcendental intelligence nor a steady mind, without which there is no possibility of peace. And how can there be any happiness without peace?",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "नास्ति बुद्धिरयुक्तस्य",
+     "ia": "nāsti buddhir ayuktasya",
+     "ms": 3125
+    },
+    {
+     "part": 2,
+     "dev": "न चायुक्तस्य भावना",
+     "ia": "na cāyuktasya bhāvanā",
+     "ms": 3520
+    },
+    {
+     "part": 3,
+     "dev": "न चाभावयतः",
+     "ia": "na cābhāvayataḥ śāntir",
+     "ms": 3620
+    },
+    {
+     "part": 4,
+     "dev": "शान्तिरशान्तस्य कुतः सुखम्",
+     "ia": "aśāntasya kutaḥ sukham",
+     "ms": 2510
+    }
+   ],
+   "whole_ms": 12991,
+   "speaker": []
+  },
+  {
+   "ref": "2.67",
+   "sort": 66,
+   "sanskrit": "इन्द्रियाणां हि चरतां यन्मनोऽनुविधीयते ।\nतदस्य हरति प्रज्ञां वायुर्नावमिवाम्भसि ॥",
+   "transliteration": "indriyāṇāṁ hi caratāṁ yan mano ’nuvidhīyate\ntad asya harati prajñāṁ vāyur nāvam ivāmbhasi",
+   "translation": "As a strong wind sweeps away a boat on the water, even one of the roaming senses on which the mind focuses can carry away a man’s intelligence.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "इन्द्रियाणां हि चरतां",
+     "ia": "indriyāṇāṁ hi caratāṁ",
+     "ms": 3065
+    },
+    {
+     "part": 2,
+     "dev": "यन्मनोऽनुविधीयते",
+     "ia": "yan mano ’nuvidhīyate",
+     "ms": 3330
+    },
+    {
+     "part": 3,
+     "dev": "तदस्य हरति प्रज्ञां",
+     "ia": "tad asya harati prajñāṁ",
+     "ms": 3089
+    },
+    {
+     "part": 4,
+     "dev": "वायुर्नावमिवाम्भसि",
+     "ia": "vāyur nāvam ivāmbhasi",
+     "ms": 2277
+    }
+   ],
+   "whole_ms": 11925,
+   "speaker": []
+  },
+  {
+   "ref": "2.68",
+   "sort": 67,
+   "sanskrit": "तस्माद्यस्य महाबाहो निगृहीतानि सर्वशः ।\nइन्द्रियाणीन्द्रियार्थेभ्यस्तस्य प्रज्ञा प्रतिष्ठिता ॥",
+   "transliteration": "tasmād yasya mahā-bāho nigṛhītāni sarvaśaḥ\nindriyāṇīndriyārthebhyas tasya prajñā pratiṣṭhitā",
+   "translation": "Therefore, O mighty-armed, one whose senses are restrained from their objects is certainly of steady intelligence.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "तस्माद्यस्य महाबाहो",
+     "ia": "tasmād yasya mahā-bāho",
+     "ms": 3205
+    },
+    {
+     "part": 2,
+     "dev": "निगृहीतानि सर्वशः",
+     "ia": "nigṛhītāni sarvaśaḥ",
+     "ms": 3290
+    },
+    {
+     "part": 3,
+     "dev": "इन्द्रियाणीन्द्रियार्थेभ्यस्तस्य",
+     "ia": "indriyāṇīndriyārthebhyas",
+     "ms": 3030
+    },
+    {
+     "part": 4,
+     "dev": "प्रज्ञा प्रतिष्ठिता",
+     "ia": "tasya prajñā pratiṣṭhitā",
+     "ms": 2784
+    }
+   ],
+   "whole_ms": 12419,
+   "speaker": []
+  },
+  {
+   "ref": "2.69",
+   "sort": 68,
+   "sanskrit": "या निशा सर्वभूतानां तस्यां जागर्ति संयमी ।\nयस्यां जाग्रति भूतानि सा निशा पश्यतो मुनेः ॥",
+   "transliteration": "yā niśā sarva-bhūtānāṁ tasyāṁ jāgarti saṁyamī\nyasyāṁ jāgrati bhūtāni sā niśā paśyato muneḥ",
+   "translation": "What is night for all beings is the time of awakening for the self-controlled; and the time of awakening for all beings is night for the introspective sage.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "या निशा सर्वभूतानां",
+     "ia": "yā niśā sarva-bhūtānāṁ",
+     "ms": 3455
+    },
+    {
+     "part": 2,
+     "dev": "तस्यां जागर्ति संयमी",
+     "ia": "tasyāṁ jāgarti saṁyamī",
+     "ms": 3609
+    },
+    {
+     "part": 3,
+     "dev": "यस्यां जाग्रति भूतानि",
+     "ia": "yasyāṁ jāgrati bhūtāni",
+     "ms": 3670
+    },
+    {
+     "part": 4,
+     "dev": "सा निशा पश्यतो मुनेः",
+     "ia": "sā niśā paśyato muneḥ",
+     "ms": 3055
+    }
+   ],
+   "whole_ms": 14061,
+   "speaker": []
+  },
+  {
+   "ref": "2.70",
+   "sort": 69,
+   "sanskrit": "आपूर्यमाणमचलप्रतिष्ठं\nसमुद्रमापः प्रविशन्ति यद्वत् ।\nतद्वत्कामा यं प्रविशन्ति सर्वे\nस शान्तिमाप्नोति न कामकामी ॥",
+   "transliteration": "āpūryamāṇam acala-pratiṣṭhaṁ\nsamudram āpaḥ praviśanti yadvat\ntadvat kāmā yaṁ praviśanti sarve\nsa śāntim āpnoti na kāma-kāmī",
+   "translation": "A person who is not disturbed by the incessant flow of desires – that enter like rivers into the ocean, which is ever being filled but is always still – can alone achieve peace, and not the man who strives to satisfy such desires.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "आपूर्यमाणमचलप्रतिष्ठं",
+     "ia": "āpūryamāṇam acala-pratiṣṭhaṁ",
+     "ms": 3645
+    },
+    {
+     "part": 2,
+     "dev": "समुद्रमापः प्रविशन्ति यद्वत्",
+     "ia": "samudram āpaḥ praviśanti yadvat",
+     "ms": 4070
+    },
+    {
+     "part": 3,
+     "dev": "तद्वत्कामा यं प्रविशन्ति सर्वे",
+     "ia": "tadvat kāmā yaṁ praviśanti sarve",
+     "ms": 3710
+    },
+    {
+     "part": 4,
+     "dev": "स शान्तिमाप्नोति न कामकामी",
+     "ia": "sa śāntim āpnoti na kāma-kāmī",
+     "ms": 3469
+    }
+   ],
+   "whole_ms": 15308,
+   "speaker": []
+  },
+  {
+   "ref": "2.71",
+   "sort": 70,
+   "sanskrit": "विहाय कामान्यः सर्वान्पुमांश्चरति निःस्पृहः ।\nनिर्ममो निरहङ्कार स शान्तिमधिगच्छति ॥",
+   "transliteration": "vihāya kāmān yaḥ sarvān pumāṁś carati niḥspṛhaḥ\nnirmamo nirahaṅkāraḥ sa śāntim adhigacchati",
+   "translation": "A person who has given up all desires for sense gratification, who lives free from desires, who has given up all sense of proprietorship and is devoid of false ego – he alone can attain real peace.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "विहाय कामान्यः",
+     "ia": "vihāya kāmān yaḥ sarvān",
+     "ms": 2875
+    },
+    {
+     "part": 2,
+     "dev": "सर्वान्पुमांश्चरति निःस्पृहः",
+     "ia": "pumāṁś carati niḥspṛhaḥ",
+     "ms": 3230
+    },
+    {
+     "part": 3,
+     "dev": "निर्ममो निरहङ्कार",
+     "ia": "nirmamo nirahaṅkāraḥ",
+     "ms": 3260
+    },
+    {
+     "part": 4,
+     "dev": "स शान्तिमधिगच्छति",
+     "ia": "sa śāntim adhigacchati",
+     "ms": 2158
+    }
+   ],
+   "whole_ms": 11706,
+   "speaker": []
+  },
+  {
+   "ref": "2.72",
+   "sort": 71,
+   "sanskrit": "एषा ब्राह्मी स्थितिःपार्थ नैनां प्राप्य विमुह्यति ।\nस्थित्वास्यामन्तकालेऽपि ब्रह्मनिर्वाणमृच्छति ॥",
+   "transliteration": "eṣā brāhmī sthitiḥ pārtha naināṁ prāpya vimuhyati\nsthitvāsyām anta-kāle ’pi brahma-nirvāṇam ṛcchati",
+   "translation": "That is the way of the spiritual and godly life, after attaining which a man is not bewildered. If one is thus situated even at the hour of death, one can enter into the kingdom of God.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "एषा ब्राह्मी स्थितिःपार्थ",
+     "ia": "eṣā brāhmī sthitiḥ pārtha",
+     "ms": 3695
+    },
+    {
+     "part": 2,
+     "dev": "नैनां प्राप्य विमुह्यति",
+     "ia": "naināṁ prāpya vimuhyati",
+     "ms": 3790
+    },
+    {
+     "part": 3,
+     "dev": "स्थित्वास्यामन्तकालेऽपि",
+     "ia": "sthitvāsyām anta-kāle ’pi",
+     "ms": 3899
+    },
+    {
+     "part": 4,
+     "dev": "ब्रह्मनिर्वाणमृच्छति",
+     "ia": "brahma-nirvāṇam ṛcchati",
+     "ms": 1988
+    }
+   ],
+   "whole_ms": 13746,
+   "speaker": []
+  }
+ ]
+}
