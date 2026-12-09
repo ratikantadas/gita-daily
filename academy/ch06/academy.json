@@ -1,0 +1,1488 @@
+{
+ "scripture": "BG",
+ "chapter": 6,
+ "audio_base": "https://raw.githubusercontent.com/ratikantadas/gita-daily/reels/academy/ch06",
+ "reciter": "Swami Brahmananda",
+ "verses": [
+  {
+   "ref": "6.1",
+   "sort": 1,
+   "sanskrit": "श्रीभगवानुवाच\nअनाश्रितः कर्मफलं कार्यं कर्म करोति यः ।\nस सन्न्यासी च योगी च न निरग्निर्न चाक्रियः ॥",
+   "transliteration": "śrī-bhagavān uvāca\nanāśritaḥ karma-phalaṁ kāryaṁ karma karoti yaḥ\nsa sannyāsī ca yogī ca na niragnir na cākriyaḥ",
+   "translation": "The Supreme Personality of Godhead said: One who is unattached to the fruits of his work and who works as he is obligated is in the renounced order of life, and he is the true mystic, not he who lights no fire and performs no duty.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अनाश्रितः कर्मफलं",
+     "ia": "anāśritaḥ karma-phalaṁ",
+     "ms": 3210
+    },
+    {
+     "part": 2,
+     "dev": "कार्यं कर्म करोति यः",
+     "ia": "kāryaṁ karma karoti yaḥ",
+     "ms": 3760
+    },
+    {
+     "part": 3,
+     "dev": "स सन्न्यासी च योगी च",
+     "ia": "sa sannyāsī ca yogī ca",
+     "ms": 3720
+    },
+    {
+     "part": 4,
+     "dev": "न निरग्निर्न चाक्रियः",
+     "ia": "na niragnir na cākriyaḥ",
+     "ms": 2896
+    }
+   ],
+   "whole_ms": 17443,
+   "speaker": [
+    "śrī-bhagavān uvāca"
+   ]
+  },
+  {
+   "ref": "6.2",
+   "sort": 2,
+   "sanskrit": "यं सन्न्यासमिति प्राहुर्योगं तं विद्धि पाण्डव ।\nन ह्यसन्न्यस्तसङ्कल्पो योगी भवति कश्चन ॥",
+   "transliteration": "yaṁ sannyāsam iti prāhur yogaṁ taṁ viddhi pāṇḍava\nna hy asannyasta-saṅkalpo yogī bhavati kaścana",
+   "translation": "What is called renunciation you should know to be the same as yoga, or linking oneself with the Supreme, O son of Pāṇḍu, for one can never become a yogī unless he renounces the desire for sense gratification.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यं सन्न्यासमिति",
+     "ia": "yaṁ sannyāsam iti prāhur",
+     "ms": 2895
+    },
+    {
+     "part": 2,
+     "dev": "प्राहुर्योगं तं विद्धि पाण्डव",
+     "ia": "yogaṁ taṁ viddhi pāṇḍava",
+     "ms": 3200
+    },
+    {
+     "part": 3,
+     "dev": "न ह्यसन्न्यस्तसङ्कल्पो",
+     "ia": "na hy asannyasta-saṅkalpo",
+     "ms": 3419
+    },
+    {
+     "part": 4,
+     "dev": "योगी भवति कश्चन",
+     "ia": "yogī bhavati kaścana",
+     "ms": 3069
+    }
+   ],
+   "whole_ms": 12787,
+   "speaker": []
+  },
+  {
+   "ref": "6.3",
+   "sort": 3,
+   "sanskrit": "आरुरुक्षोर्मुनेर्योगं कर्म कारणमुच्यते ।\nयोगारूढस्यतस्यैव शमः कारणमुच्यते ॥",
+   "transliteration": "ārurukṣor muner yogaṁ karma kāraṇam ucyate\nyogārūḍhasya tasyaiva śamaḥ kāraṇam ucyate",
+   "translation": "For one who is a neophyte in the eightfold yoga system, work is said to be the means; and for one who is already elevated in yoga, cessation of all material activities is said to be the means.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "आरुरुक्षोर्मुनेर्योगं",
+     "ia": "ārurukṣor muner yogaṁ",
+     "ms": 3465
+    },
+    {
+     "part": 2,
+     "dev": "कर्म कारणमुच्यते",
+     "ia": "karma kāraṇam ucyate",
+     "ms": 3220
+    },
+    {
+     "part": 3,
+     "dev": "योगारूढस्यतस्यैव",
+     "ia": "yogārūḍhasya tasyaiva",
+     "ms": 3760
+    },
+    {
+     "part": 4,
+     "dev": "शमः कारणमुच्यते",
+     "ia": "śamaḥ kāraṇam ucyate",
+     "ms": 2758
+    }
+   ],
+   "whole_ms": 13407,
+   "speaker": []
+  },
+  {
+   "ref": "6.4",
+   "sort": 4,
+   "sanskrit": "यदा हि नेन्द्रियार्थेषु न कर्मस्वनुषज्जते ।\nसर्वसङ्कल्पसन्न्यासी योगारूढस्तदोच्यते ॥",
+   "transliteration": "yadā hi nendriyārtheṣu na karmasv anuṣajjate\nsarva-saṅkalpa-sannyāsī yogārūḍhas tadocyate",
+   "translation": "A person is said to be elevated in yoga when, having renounced all material desires, he neither acts for sense gratification nor engages in fruitive activities.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यदा हि नेन्द्रियार्थेषु",
+     "ia": "yadā hi nendriyārtheṣu",
+     "ms": 4220
+    },
+    {
+     "part": 2,
+     "dev": "न कर्मस्वनुषज्जते",
+     "ia": "na karmasv anuṣajjate",
+     "ms": 3210
+    },
+    {
+     "part": 3,
+     "dev": "सर्वसङ्कल्पसन्न्यासी",
+     "ia": "sarva-saṅkalpa-sannyāsī",
+     "ms": 3600
+    },
+    {
+     "part": 4,
+     "dev": "योगारूढस्तदोच्यते",
+     "ia": "yogārūḍhas tadocyate",
+     "ms": 2776
+    }
+   ],
+   "whole_ms": 13993,
+   "speaker": []
+  },
+  {
+   "ref": "6.5",
+   "sort": 5,
+   "sanskrit": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत् ।\nआत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः ॥",
+   "transliteration": "uddhared ātmanātmānaṁ nātmānam avasādayet\nātmaiva hy ātmano bandhur ātmaiva ripur ātmanaḥ",
+   "translation": "One must deliver himself with the help of his mind, and not degrade himself. The mind is the friend of the conditioned soul, and his enemy as well.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "उद्धरेदात्मनात्मानं",
+     "ia": "uddhared ātmanātmānaṁ",
+     "ms": 3395
+    },
+    {
+     "part": 2,
+     "dev": "नात्मानमवसादयेत्",
+     "ia": "nātmānam avasādayet",
+     "ms": 3620
+    },
+    {
+     "part": 3,
+     "dev": "आत्मैव ह्यात्मनो",
+     "ia": "ātmaiva hy ātmano bandhur",
+     "ms": 2880
+    },
+    {
+     "part": 4,
+     "dev": "बन्धुरात्मैव रिपुरात्मनः",
+     "ia": "ātmaiva ripur ātmanaḥ",
+     "ms": 2637
+    }
+   ],
+   "whole_ms": 12784,
+   "speaker": []
+  },
+  {
+   "ref": "6.6",
+   "sort": 6,
+   "sanskrit": "बन्धुरात्मात्मनस्तस्य येनात्मैवात्मना जितः ।\nअनात्मनस्तु शत्रुत्वे वर्तेतात्मैव शत्रुवत् ॥",
+   "transliteration": "bandhur ātmātmanas tasya yenātmaivātmanā jitaḥ\nanātmanas tu śatrutve vartetātmaiva śatru-vat",
+   "translation": "For him who has conquered the mind, the mind is the best of friends; but for one who has failed to do so, his mind will remain the greatest enemy.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "बन्धुरात्मात्मनस्तस्य",
+     "ia": "bandhur ātmātmanas tasya",
+     "ms": 3605
+    },
+    {
+     "part": 2,
+     "dev": "येनात्मैवात्मना जितः",
+     "ia": "yenātmaivātmanā jitaḥ",
+     "ms": 4270
+    },
+    {
+     "part": 3,
+     "dev": "अनात्मनस्तु शत्रुत्वे",
+     "ia": "anātmanas tu śatrutve",
+     "ms": 3470
+    },
+    {
+     "part": 4,
+     "dev": "वर्तेतात्मैव शत्रुवत्",
+     "ia": "vartetātmaiva śatru-vat",
+     "ms": 2719
+    }
+   ],
+   "whole_ms": 14409,
+   "speaker": []
+  },
+  {
+   "ref": "6.7",
+   "sort": 7,
+   "sanskrit": "जितात्मनः प्रशान्तस्य परमात्मा समाहितः ।\nशीतोष्णसुखदुःखेषु तथा मानापमानयोः ॥",
+   "transliteration": "jitātmanaḥ praśāntasya paramātmā samāhitaḥ\nśītoṣṇa-sukha-duḥkheṣu tathā mānāpamānayoḥ",
+   "translation": "For one who has conquered the mind, the Supersoul is already reached, for he has attained tranquillity. To such a man happiness and distress, heat and cold, honor and dishonor are all the same.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "जितात्मनः प्रशान्तस्य",
+     "ia": "jitātmanaḥ praśāntasya",
+     "ms": 3824
+    },
+    {
+     "part": 2,
+     "dev": "परमात्मा समाहितः",
+     "ia": "paramātmā samāhitaḥ",
+     "ms": 3700
+    },
+    {
+     "part": 3,
+     "dev": "शीतोष्णसुखदुःखेषु",
+     "ia": "śītoṣṇa-sukha-duḥkheṣu",
+     "ms": 3650
+    },
+    {
+     "part": 4,
+     "dev": "तथा मानापमानयोः",
+     "ia": "tathā mānāpamānayoḥ",
+     "ms": 3154
+    }
+   ],
+   "whole_ms": 14759,
+   "speaker": []
+  },
+  {
+   "ref": "6.8",
+   "sort": 8,
+   "sanskrit": "ज्ञानविज्ञानतृप्तात्मा कूटस्थो विजितेन्द्रियः ।\nयुक्त इत्युच्यते योगी समलोष्ट्राश्मकाञ्चनः ॥",
+   "transliteration": "jñāna-vijñāna-tṛptātmā kūṭa-stho vijitendriyaḥ\nyukta ity ucyate yogī sama-loṣṭrāśma-kāñcanaḥ",
+   "translation": "A person is said to be established in self-realization and is called a yogī [or mystic] when he is fully satisfied by virtue of acquired knowledge and realization. Such a person is situated in transcendence and is self-controlled. He sees everything – whether it be pebbles, stones or gold – as the same.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "ज्ञानविज्ञानतृप्तात्मा",
+     "ia": "jñāna-vijñāna-tṛptātmā",
+     "ms": 3715
+    },
+    {
+     "part": 2,
+     "dev": "कूटस्थो विजितेन्द्रियः",
+     "ia": "kūṭa-stho vijitendriyaḥ",
+     "ms": 3570
+    },
+    {
+     "part": 3,
+     "dev": "युक्त इत्युच्यते योगी",
+     "ia": "yukta ity ucyate yogī",
+     "ms": 3620
+    },
+    {
+     "part": 4,
+     "dev": "समलोष्ट्राश्मकाञ्चनः",
+     "ia": "sama-loṣṭrāśma-kāñcanaḥ",
+     "ms": 3353
+    }
+   ],
+   "whole_ms": 14598,
+   "speaker": []
+  },
+  {
+   "ref": "6.9",
+   "sort": 9,
+   "sanskrit": "सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु ।\nसाधुष्वपि च पापेषु समबुद्धिर्विशिष्यते ॥",
+   "transliteration": "suhṛn-mitrāry-udāsīna- madhyastha-dveṣya-bandhuṣu\nsādhuṣv api ca pāpeṣu sama-buddhir viśiṣyate",
+   "translation": "A person is considered still further advanced when he regards honest well-wishers, affectionate benefactors, the neutral, mediators, the envious, friends and enemies, the pious and the sinners all with an equal mind.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "सुहृन्मित्रार्युदासीन",
+     "ia": "suhṛn-mitrāry-udāsīna-",
+     "ms": 530
+    },
+    {
+     "part": 2,
+     "dev": "मध्यस्थद्वेष्यबन्धुषु",
+     "ia": "madhyastha-dveṣya-bandhuṣu",
+     "ms": 6360
+    },
+    {
+     "part": 3,
+     "dev": "साधुष्वपि च पापेषु",
+     "ia": "sādhuṣv api ca pāpeṣu",
+     "ms": 3370
+    },
+    {
+     "part": 4,
+     "dev": "समबुद्धिर्विशिष्यते",
+     "ia": "sama-buddhir viśiṣyate",
+     "ms": 2452
+    }
+   ],
+   "whole_ms": 13006,
+   "speaker": []
+  },
+  {
+   "ref": "6.10",
+   "sort": 10,
+   "sanskrit": "योगी युञ्जीत सततमात्मानं रहसि स्थितः ।\nएकाकी यतचित्तात्मा निराशीरपरिग्रहः ॥",
+   "transliteration": "yogī yuñjīta satatam ātmānaṁ rahasi sthitaḥ\nekākī yata-cittātmā nirāśīr aparigrahaḥ",
+   "translation": "A transcendentalist should always engage his body, mind and self in relationship with the Supreme; he should live alone in a secluded place and should always carefully control his mind. He should be free from desires and feelings of possessiveness.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "योगी युञ्जीत",
+     "ia": "yogī yuñjīta satatam",
+     "ms": 3185
+    },
+    {
+     "part": 2,
+     "dev": "सततमात्मानं रहसि स्थितः",
+     "ia": "ātmānaṁ rahasi sthitaḥ",
+     "ms": 3630
+    },
+    {
+     "part": 3,
+     "dev": "एकाकी यतचित्तात्मा",
+     "ia": "ekākī yata-cittātmā",
+     "ms": 3660
+    },
+    {
+     "part": 4,
+     "dev": "निराशीरपरिग्रहः",
+     "ia": "nirāśīr aparigrahaḥ",
+     "ms": 3052
+    }
+   ],
+   "whole_ms": 13756,
+   "speaker": []
+  },
+  {
+   "ref": "6.11-12",
+   "sort": 11,
+   "sanskrit": "शुचौ देशे प्रतिष्ठाप्य स्थिरमासनमात्मनः ।\nनात्युच्छ्रितं नातिनीचं चैलाजिनकुशोत्तरम् ॥\nतत्रैकाग्रं मनः कृत्वा यतचित्तेन्द्रियक्रिय ।\nउपविश्यासने युञ्ज्याद्योगमात्मविशुद्धये ॥",
+   "transliteration": "śucau deśe pratiṣṭhāpya sthiram āsanam ātmanaḥ\nnāty-ucchritaṁ nāti-nīcaṁ cailājina-kuśottaram\ntatraikāgraṁ manaḥ kṛtvā yata-cittendriya-kriyaḥ\nupaviśyāsane yuñjyād yogam ātma-viśuddhaye",
+   "translation": "To practice yoga, one should go to a secluded place and should lay kuśa grass on the ground and then cover it with a deerskin and a soft cloth. The seat should be neither too high nor too low and should be situated in a sacred place. The yogī should then sit on it very firmly and practice yoga to purify the heart by controlling his mind, senses and activities and fixing the mind on one point.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "शुचौ देशे प्रतिष्ठाप्य स्थिरमासनमात्मनः",
+     "ia": "śucau deśe pratiṣṭhāpya sthiram āsanam ātmanaḥ",
+     "ms": 7155
+    },
+    {
+     "part": 2,
+     "dev": "नात्युच्छ्रितं नातिनीचं चैलाजिनकुशोत्तरम्",
+     "ia": "nāty-ucchritaṁ nāti-nīcaṁ cailājina-kuśottaram",
+     "ms": 6999
+    },
+    {
+     "part": 3,
+     "dev": "तत्रैकाग्रं मनः कृत्वा यतचित्तेन्द्रियक्रिय",
+     "ia": "tatraikāgraṁ manaḥ kṛtvā yata-cittendriya-kriyaḥ",
+     "ms": 8530
+    },
+    {
+     "part": 4,
+     "dev": "उपविश्यासने युञ्ज्याद्योगमात्मविशुद्धये",
+     "ia": "upaviśyāsane yuñjyād yogam ātma-viśuddhaye",
+     "ms": 5519
+    }
+   ],
+   "whole_ms": 28767,
+   "speaker": []
+  },
+  {
+   "ref": "6.13-14",
+   "sort": 12,
+   "sanskrit": "समं कायशिरोग्रीवं धारयन्नचलं स्थिरः ।\nसम्प्रेक्ष्य नासिकाग्रं स्वं दिशश्चानवलोकयन् ॥\nप्रशान्तात्मा विगतभीर्ब्रह्मचारिव्रते स्थितः ।\nमनः संयम्य मच्चित्तो युक्त आसीत मत्परः ॥",
+   "transliteration": "samaṁ kāya-śiro-grīvaṁ dhārayann acalaṁ sthiraḥ\nsamprekṣya nāsikāgraṁ svaṁ diśaś cānavalokayan\npraśāntātmā vigata-bhīr brahmacāri-vrate sthitaḥ\nmanaḥ saṁyamya mac-citto yukta āsīta mat-paraḥ",
+   "translation": "One should hold one’s body, neck and head erect in a straight line and stare steadily at the tip of the nose. Thus, with an unagitated, subdued mind, devoid of fear, completely free from sex life, one should meditate upon Me within the heart and make Me the ultimate goal of life.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "समं कायशिरोग्रीवं धारयन्नचलं स्थिरः",
+     "ia": "samaṁ kāya-śiro-grīvaṁ dhārayann acalaṁ sthiraḥ",
+     "ms": 6694
+    },
+    {
+     "part": 2,
+     "dev": "सम्प्रेक्ष्य नासिकाग्रं स्वं दिशश्चानवलोकयन्",
+     "ia": "samprekṣya nāsikāgraṁ svaṁ diśaś cānavalokayan",
+     "ms": 7340
+    },
+    {
+     "part": 3,
+     "dev": "प्रशान्तात्मा विगतभीर्ब्रह्मचारिव्रते स्थितः",
+     "ia": "praśāntātmā vigata-bhīr brahmacāri-vrate sthitaḥ",
+     "ms": 7419
+    },
+    {
+     "part": 4,
+     "dev": "मनः संयम्य मच्चित्तो युक्त आसीत मत्परः",
+     "ia": "manaḥ saṁyamya mac-citto yukta āsīta mat-paraḥ",
+     "ms": 6096
+    }
+   ],
+   "whole_ms": 28071,
+   "speaker": []
+  },
+  {
+   "ref": "6.15",
+   "sort": 13,
+   "sanskrit": "युञ्जन्नेवं सदात्मानं योगी नियतमानसः ।\nशान्तिं निर्वाणपरमां मत्संस्थामधिगच्छति ॥",
+   "transliteration": "yuñjann evaṁ sadātmānaṁ yogī niyata-mānasaḥ\nśāntiṁ nirvāṇa-paramāṁ mat-saṁsthām adhigacchati",
+   "translation": "Thus practicing constant control of the body, mind and activities, the mystic transcendentalist, his mind regulated, attains to the kingdom of God [or the abode of Kṛṣṇa] by cessation of material existence.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "युञ्जन्नेवं सदात्मानं",
+     "ia": "yuñjann evaṁ sadātmānaṁ",
+     "ms": 3714
+    },
+    {
+     "part": 2,
+     "dev": "योगी नियतमानसः",
+     "ia": "yogī niyata-mānasaḥ",
+     "ms": 3570
+    },
+    {
+     "part": 3,
+     "dev": "शान्तिं निर्वाणपरमां",
+     "ia": "śāntiṁ nirvāṇa-paramāṁ",
+     "ms": 3750
+    },
+    {
+     "part": 4,
+     "dev": "मत्संस्थामधिगच्छति",
+     "ia": "mat-saṁsthām adhigacchati",
+     "ms": 3131
+    }
+   ],
+   "whole_ms": 14492,
+   "speaker": []
+  },
+  {
+   "ref": "6.16",
+   "sort": 14,
+   "sanskrit": "नात्यश्नतस्तु योगोऽस्ति न चैकान्तमनश्नतः ।\nन चातिस्वप्नशीलस्य जाग्रतो नैव चार्जुन ॥",
+   "transliteration": "nāty-aśnatas tu yogo ’sti na caikāntam anaśnataḥ\nna cāti-svapna-śīlasya jāgrato naiva cārjuna",
+   "translation": "There is no possibility of one’s becoming a yogī, O Arjuna, if one eats too much or eats too little, sleeps too much or does not sleep enough.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "नात्यश्नतस्तु योगोऽस्ति",
+     "ia": "nāty-aśnatas tu yogo ’sti",
+     "ms": 3675
+    },
+    {
+     "part": 2,
+     "dev": "न चैकान्तमनश्नतः",
+     "ia": "na caikāntam anaśnataḥ",
+     "ms": 3560
+    },
+    {
+     "part": 3,
+     "dev": "न चातिस्वप्नशीलस्य",
+     "ia": "na cāti-svapna-śīlasya",
+     "ms": 3549
+    },
+    {
+     "part": 4,
+     "dev": "जाग्रतो नैव चार्जुन",
+     "ia": "jāgrato naiva cārjuna",
+     "ms": 3010
+    }
+   ],
+   "whole_ms": 14130,
+   "speaker": []
+  },
+  {
+   "ref": "6.17",
+   "sort": 15,
+   "sanskrit": "युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु ।\nयुक्तस्वप्नावबोधस्य योगो भवति दुःखहा ॥",
+   "transliteration": "yuktāhāra-vihārasya yukta-ceṣṭasya karmasu\nyukta-svapnāvabodhasya yogo bhavati duḥkha-hā",
+   "translation": "He who is regulated in his habits of eating, sleeping, recreation and work can mitigate all material pains by practicing the yoga system.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "युक्ताहारविहारस्य",
+     "ia": "yuktāhāra-vihārasya",
+     "ms": 3465
+    },
+    {
+     "part": 2,
+     "dev": "युक्तचेष्टस्य कर्मसु",
+     "ia": "yukta-ceṣṭasya karmasu",
+     "ms": 3620
+    },
+    {
+     "part": 3,
+     "dev": "युक्तस्वप्नावबोधस्य",
+     "ia": "yukta-svapnāvabodhasya",
+     "ms": 3670
+    },
+    {
+     "part": 4,
+     "dev": "योगो भवति दुःखहा",
+     "ia": "yogo bhavati duḥkha-hā",
+     "ms": 2931
+    }
+   ],
+   "whole_ms": 14033,
+   "speaker": []
+  },
+  {
+   "ref": "6.18",
+   "sort": 16,
+   "sanskrit": "यदा विनियतं चित्तमात्मन्येवावतिष्ठते ।\nनिस्पृहः सर्वकामेभ्यो युक्त इत्युच्यते तदा ॥",
+   "transliteration": "yadā viniyataṁ cittam ātmany evāvatiṣṭhate\nnispṛhaḥ sarva-kāmebhyo yukta ity ucyate tadā",
+   "translation": "When the yogī, by practice of yoga, disciplines his mental activities and becomes situated in transcendence – devoid of all material desires – he is said to be well established in yoga.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यदा विनियतं",
+     "ia": "yadā viniyataṁ cittam",
+     "ms": 600
+    },
+    {
+     "part": 2,
+     "dev": "चित्तमात्मन्येवावतिष्ठते",
+     "ia": "ātmany evāvatiṣṭhate",
+     "ms": 5780
+    },
+    {
+     "part": 3,
+     "dev": "निस्पृहः सर्वकामेभ्यो",
+     "ia": "nispṛhaḥ sarva-kāmebhyo",
+     "ms": 3549
+    },
+    {
+     "part": 4,
+     "dev": "युक्त इत्युच्यते तदा",
+     "ia": "yukta ity ucyate tadā",
+     "ms": 2711
+    }
+   ],
+   "whole_ms": 12964,
+   "speaker": []
+  },
+  {
+   "ref": "6.19",
+   "sort": 17,
+   "sanskrit": "यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता ।\nयोगिनो यतचित्तस्य युञ्जतो योगमात्मनः ॥",
+   "transliteration": "yathā dīpo nivāta-stho neṅgate sopamā smṛtā\nyogino yata-cittasya yuñjato yogam ātmanaḥ",
+   "translation": "As a lamp in a windless place does not waver, so the transcendentalist whose mind is controlled remains always steady in his meditation on the transcendent Self.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यथा दीपो निवातस्थो",
+     "ia": "yathā dīpo nivāta-stho",
+     "ms": 3265
+    },
+    {
+     "part": 2,
+     "dev": "नेङ्गते सोपमा स्मृता",
+     "ia": "neṅgate sopamā smṛtā",
+     "ms": 3760
+    },
+    {
+     "part": 3,
+     "dev": "योगिनो यतचित्तस्य",
+     "ia": "yogino yata-cittasya",
+     "ms": 3419
+    },
+    {
+     "part": 4,
+     "dev": "युञ्जतो योगमात्मनः",
+     "ia": "yuñjato yogam ātmanaḥ",
+     "ms": 3256
+    }
+   ],
+   "whole_ms": 13902,
+   "speaker": []
+  },
+  {
+   "ref": "6.20-23",
+   "sort": 18,
+   "sanskrit": "यत्रोपरमते चित्तं निरुद्धं योगसेवया ।\nयत्र चैवात्मनात्मानं पश्यन्नात्मनि तुष्यति ॥\nसुखमात्यन्तिकं यत्तद्बुद्धिग्राह्यमतीन्द्रियम् ।\nवेत्ति यत्र न चैवायं स्थितश्चलति तत्त्वतः ॥\nयं लब्ध्वा चापरं लाभं मन्यते नाधिकं ततः ।\nयस्मिन्स्थितो न दुःखेन गुरुणापि विचाल्यते ॥\nतं विद्याद्दुःखसंयोगवियोगं योगसंज्ञितम् ॥",
+   "transliteration": "yatroparamate cittaṁ niruddhaṁ yoga-sevayā\nyatra caivātmanātmānaṁ paśyann ātmani tuṣyati\nsukham ātyantikaṁ yat tad buddhi-grāhyam atīndriyam\nvetti yatra na caivāyaṁ sthitaś calati tattvataḥ\nyaṁ labdhvā cāparaṁ lābhaṁ manyate nādhikaṁ tataḥ\nyasmin sthito na duḥkhena guruṇāpi vicālyate\ntaṁ vidyād duḥkha-saṁyoga- viyogaṁ yoga-saṁjñitam",
+   "translation": "In the stage of perfection called trance, or samādhi, one’s mind is completely restrained from material mental activities by practice of yoga. This perfection is characterized by one’s ability to see the Self by the pure mind and to relish and rejoice in the Self. In that joyous state, one is situated in boundless transcendental happiness, realized through transcendental senses. Established thus, one never departs from the truth, and upon gaining this he thinks there is no greater gain. Being situated in such a position, one is never shaken, even in the midst of the greatest difficulty. This indeed is actual freedom from all miseries arising from material contact.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यत्रोपरमते चित्तं निरुद्धं योगसेवया यत्र चैवात्मनात्मानं",
+     "ia": "yatroparamate cittaṁ niruddhaṁ yoga-sevayā yatra caivātmanātmānaṁ",
+     "ms": 10565
+    },
+    {
+     "part": 2,
+     "dev": "पश्यन्नात्मनि तुष्यति सुखमात्यन्तिकं यत्तद्बुद्धिग्राह्यमतीन्द्रियम्",
+     "ia": "paśyann ātmani tuṣyati sukham ātyantikaṁ yat tad buddhi-grāhyam atīndriyam",
+     "ms": 9004
+    },
+    {
+     "part": 3,
+     "dev": "वेत्ति यत्र न चैवायं स्थितश्चलति तत्त्वतः यं लब्ध्वा चापरं लाभं मन्यते नाधिकं ततः",
+     "ia": "vetti yatra na caivāyaṁ sthitaś calati tattvataḥ yaṁ labdhvā cāparaṁ lābhaṁ manyate nādhikaṁ tataḥ",
+     "ms": 13583
+    },
+    {
+     "part": 4,
+     "dev": "यस्मिन्स्थितो न दुःखेन गुरुणापि विचाल्यते तं विद्याद्दुःखसंयोगवियोगं योगसंज्ञितम्",
+     "ia": "yasmin sthito na duḥkhena guruṇāpi vicālyate taṁ vidyād duḥkha-saṁyoga- viyogaṁ yoga-saṁjñitam",
+     "ms": 12304
+    }
+   ],
+   "whole_ms": 45978,
+   "speaker": []
+  },
+  {
+   "ref": "6.24",
+   "sort": 19,
+   "sanskrit": "स निश्चयेन योक्तव्यो योगोऽनिर्विण्णचेतसा ।\nसङ्कल्पप्रभवान्कामांस्त्यक्त्वा सर्वानशेषतः ।\nमनसैवेन्द्रियग्रामं विनियम्य समन्ततः ॥",
+   "transliteration": "sa niścayena yoktavyo yogo ’nirviṇṇa-cetasā\nsaṅkalpa-prabhavān kāmāṁs tyaktvā sarvān aśeṣataḥ\n",
+   "translation": "One should engage oneself in the practice of yoga with determination and faith and not be deviated from the path. One should abandon, without exception, all material desires born of mental speculation and thus control all the senses on all sides by the mind.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "स निश्चयेन योक्तव्यो",
+     "ia": "sa niścayena yoktavyo",
+     "ms": 2965
+    },
+    {
+     "part": 2,
+     "dev": "योगोऽनिर्विण्णचेतसा",
+     "ia": "yogo ’nirviṇṇa-cetasā",
+     "ms": 3299
+    },
+    {
+     "part": 3,
+     "dev": "सङ्कल्पप्रभवान्कामांस्त्यक्त्वा",
+     "ia": "saṅkalpa-prabhavān kāmāṁs",
+     "ms": 1630
+    },
+    {
+     "part": 4,
+     "dev": "सर्वानशेषतः मनसैवेन्द्रियग्रामं विनियम्य समन्ततः",
+     "ia": "tyaktvā sarvān aśeṣataḥ",
+     "ms": 4423
+    }
+   ],
+   "whole_ms": 12457,
+   "speaker": []
+  },
+  {
+   "ref": "6.25",
+   "sort": 20,
+   "sanskrit": "शनैः शनैरुपरमेद्बुद्ध्या धृतिगृहीतया ।\nआत्मसंस्थं मनः कृत्वा न किञ्चिदपि चिन्तयेत् ॥",
+   "transliteration": "śanaiḥ śanair uparamed buddhyā dhṛti-gṛhītayā\nātma-saṁsthaṁ manaḥ kṛtvā na kiñcid api cintayet",
+   "translation": "Gradually, step by step, one should become situated in trance by means of intelligence sustained by full conviction, and thus the mind should be fixed on the Self alone and should think of nothing else.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "शनैः शनैरुपरमेद्बुद्ध्या",
+     "ia": "śanaiḥ śanair uparamed",
+     "ms": 2655
+    },
+    {
+     "part": 2,
+     "dev": "धृतिगृहीतया",
+     "ia": "buddhyā dhṛti-gṛhītayā",
+     "ms": 2950
+    },
+    {
+     "part": 3,
+     "dev": "आत्मसंस्थं मनः कृत्वा",
+     "ia": "ātma-saṁsthaṁ manaḥ kṛtvā",
+     "ms": 3510
+    },
+    {
+     "part": 4,
+     "dev": "न किञ्चिदपि चिन्तयेत्",
+     "ia": "na kiñcid api cintayet",
+     "ms": 3016
+    }
+   ],
+   "whole_ms": 12303,
+   "speaker": []
+  },
+  {
+   "ref": "6.26",
+   "sort": 21,
+   "sanskrit": "यतो यतो निश्चलति मनश्चञ्चलमस्थिरम् ।\nततस्ततो नियम्यैतदात्मन्येव वशं नयेत् ॥",
+   "transliteration": "yato yato niścalati manaś cañcalam asthiram\ntatas tato niyamyaitad ātmany eva vaśaṁ nayet",
+   "translation": "From wherever the mind wanders due to its flickering and unsteady nature, one must certainly withdraw it and bring it back under the control of the Self.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यतो यतो निश्चलति",
+     "ia": "yato yato niścalati",
+     "ms": 2765
+    },
+    {
+     "part": 2,
+     "dev": "मनश्चञ्चलमस्थिरम्",
+     "ia": "manaś cañcalam asthiram",
+     "ms": 3170
+    },
+    {
+     "part": 3,
+     "dev": "ततस्ततो",
+     "ia": "tatas tato niyamyaitad",
+     "ms": 2749
+    },
+    {
+     "part": 4,
+     "dev": "नियम्यैतदात्मन्येव वशं नयेत्",
+     "ia": "ātmany eva vaśaṁ nayet",
+     "ms": 2501
+    }
+   ],
+   "whole_ms": 11372,
+   "speaker": []
+  },
+  {
+   "ref": "6.27",
+   "sort": 22,
+   "sanskrit": "प्रशान्तमनसं ह्येनं योगिनं सुखमुत्तमम् ।\nउपैति शान्तरजसं ब्रह्मभूतमकल्मषम् ॥",
+   "transliteration": "praśānta-manasaṁ hy enaṁ yoginaṁ sukham uttamam\nupaiti śānta-rajasaṁ brahma-bhūtam akalmaṣam",
+   "translation": "The yogī whose mind is fixed on Me verily attains the highest perfection of transcendental happiness. He is beyond the mode of passion, he realizes his qualitative identity with the Supreme, and thus he is freed from all reactions to past deeds.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "प्रशान्तमनसं ह्येनं",
+     "ia": "praśānta-manasaṁ hy enaṁ",
+     "ms": 2754
+    },
+    {
+     "part": 2,
+     "dev": "योगिनं सुखमुत्तमम्",
+     "ia": "yoginaṁ sukham uttamam",
+     "ms": 3000
+    },
+    {
+     "part": 3,
+     "dev": "उपैति शान्तरजसं",
+     "ia": "upaiti śānta-rajasaṁ",
+     "ms": 2860
+    },
+    {
+     "part": 4,
+     "dev": "ब्रह्मभूतमकल्मषम्",
+     "ia": "brahma-bhūtam akalmaṣam",
+     "ms": 2934
+    }
+   ],
+   "whole_ms": 11660,
+   "speaker": []
+  },
+  {
+   "ref": "6.28",
+   "sort": 23,
+   "sanskrit": "युञ्जन्नेवं सदात्मानं योगी विगतकल्मषः ।\nसुखेन ब्रह्मसंस्पर्शमत्यन्तं सुखमश्नुते ॥",
+   "transliteration": "yuñjann evaṁ sadātmānaṁ yogī vigata-kalmaṣaḥ\nsukhena brahma-saṁsparśam atyantaṁ sukham aśnute",
+   "translation": "Thus the self-controlled yogī, constantly engaged in yoga practice, becomes free from all material contamination and achieves the highest stage of perfect happiness in transcendental loving service to the Lord.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "युञ्जन्नेवं सदात्मानं",
+     "ia": "yuñjann evaṁ sadātmānaṁ",
+     "ms": 3465
+    },
+    {
+     "part": 2,
+     "dev": "योगी विगतकल्मषः",
+     "ia": "yogī vigata-kalmaṣaḥ",
+     "ms": 3390
+    },
+    {
+     "part": 3,
+     "dev": "सुखेन ब्रह्मसंस्पर्शमत्यन्तं",
+     "ia": "sukhena brahma-saṁsparśam",
+     "ms": 2840
+    },
+    {
+     "part": 4,
+     "dev": "सुखमश्नुते",
+     "ia": "atyantaṁ sukham aśnute",
+     "ms": 2624
+    }
+   ],
+   "whole_ms": 12500,
+   "speaker": []
+  },
+  {
+   "ref": "6.29",
+   "sort": 24,
+   "sanskrit": "सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि ।\nईक्षते योगयुक्तात्मा सर्वत्र समदर्शनः ॥",
+   "transliteration": "sarva-bhūta-stham ātmānaṁ sarva-bhūtāni cātmani\nīkṣate yoga-yuktātmā sarvatra sama-darśanaḥ",
+   "translation": "A true yogī observes Me in all beings and also sees every being in Me. Indeed, the self-realized person sees Me, the same Supreme Lord, everywhere.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "सर्वभूतस्थमात्मानं",
+     "ia": "sarva-bhūta-stham ātmānaṁ",
+     "ms": 3375
+    },
+    {
+     "part": 2,
+     "dev": "सर्वभूतानि चात्मनि",
+     "ia": "sarva-bhūtāni cātmani",
+     "ms": 3449
+    },
+    {
+     "part": 3,
+     "dev": "ईक्षते योगयुक्तात्मा",
+     "ia": "īkṣate yoga-yuktātmā",
+     "ms": 3750
+    },
+    {
+     "part": 4,
+     "dev": "सर्वत्र समदर्शनः",
+     "ia": "sarvatra sama-darśanaḥ",
+     "ms": 2673
+    }
+   ],
+   "whole_ms": 13417,
+   "speaker": []
+  },
+  {
+   "ref": "6.30",
+   "sort": 25,
+   "sanskrit": "यो मां पश्यति सर्वत्र सर्वं च मयि पश्यति ।\nतस्याहं न प्रणश्यामि स च मे न प्रणश्यति ॥",
+   "transliteration": "yo māṁ paśyati sarvatra sarvaṁ ca mayi paśyati\ntasyāhaṁ na praṇaśyāmi sa ca me na praṇaśyati",
+   "translation": "For one who sees Me everywhere and sees everything in Me, I am never lost, nor is he ever lost to Me.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यो मां पश्यति सर्वत्र",
+     "ia": "yo māṁ paśyati sarvatra",
+     "ms": 3325
+    },
+    {
+     "part": 2,
+     "dev": "सर्वं च मयि पश्यति",
+     "ia": "sarvaṁ ca mayi paśyati",
+     "ms": 3080
+    },
+    {
+     "part": 3,
+     "dev": "तस्याहं न प्रणश्यामि",
+     "ia": "tasyāhaṁ na praṇaśyāmi",
+     "ms": 3390
+    },
+    {
+     "part": 4,
+     "dev": "स च मे न प्रणश्यति",
+     "ia": "sa ca me na praṇaśyati",
+     "ms": 2849
+    }
+   ],
+   "whole_ms": 12848,
+   "speaker": []
+  },
+  {
+   "ref": "6.31",
+   "sort": 26,
+   "sanskrit": "सर्वभूतस्थितं यो मां भजत्येकत्वमास्थितः ।\nसर्वथा वर्तमानोऽपि स योगी मयि वर्तते ॥",
+   "transliteration": "sarva-bhūta-sthitaṁ yo māṁ bhajaty ekatvam āsthitaḥ\nsarvathā vartamāno ’pi sa yogī mayi vartate",
+   "translation": "Such a yogī, who engages in the worshipful service of the Supersoul, knowing that I and the Supersoul within all creatures are one, remains always in Me in all circumstances.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "सर्वभूतस्थितं यो मां",
+     "ia": "sarva-bhūta-sthitaṁ yo māṁ",
+     "ms": 3275
+    },
+    {
+     "part": 2,
+     "dev": "भजत्येकत्वमास्थितः",
+     "ia": "bhajaty ekatvam āsthitaḥ",
+     "ms": 3560
+    },
+    {
+     "part": 3,
+     "dev": "सर्वथा वर्तमानोऽपि",
+     "ia": "sarvathā vartamāno ’pi",
+     "ms": 3389
+    },
+    {
+     "part": 4,
+     "dev": "स योगी मयि वर्तते",
+     "ia": "sa yogī mayi vartate",
+     "ms": 2204
+    }
+   ],
+   "whole_ms": 12579,
+   "speaker": []
+  },
+  {
+   "ref": "6.32",
+   "sort": 27,
+   "sanskrit": "आत्मौपम्येन सर्वत्र समं पश्यति योऽर्जुन ।\nसुखं वा यदि वा दुःखं स योगी परमो मतः ॥",
+   "transliteration": "ātmaupamyena sarvatra samaṁ paśyati yo ’rjuna\nsukhaṁ vā yadi vā duḥkhaṁ sa yogī paramo mataḥ",
+   "translation": "He is a perfect yogī who, by comparison to his own self, sees the true equality of all beings, in both their happiness and their distress, O Arjuna!",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "आत्मौपम्येन सर्वत्र",
+     "ia": "ātmaupamyena sarvatra",
+     "ms": 3324
+    },
+    {
+     "part": 2,
+     "dev": "समं पश्यति योऽर्जुन",
+     "ia": "samaṁ paśyati yo ’rjuna",
+     "ms": 3020
+    },
+    {
+     "part": 3,
+     "dev": "सुखं वा यदि वा दुःखं",
+     "ia": "sukhaṁ vā yadi vā duḥkhaṁ",
+     "ms": 3170
+    },
+    {
+     "part": 4,
+     "dev": "स योगी परमो मतः",
+     "ia": "sa yogī paramo mataḥ",
+     "ms": 2915
+    }
+   ],
+   "whole_ms": 12521,
+   "speaker": []
+  },
+  {
+   "ref": "6.33",
+   "sort": 28,
+   "sanskrit": "अर्जुन उवाच\nयोऽयं योगस्त्वया प्रोक्तः साम्येन मधुसूदन ।\nएतस्याहं न पश्यामि चञ्चलत्वात्स्थितिं स्थिराम् ॥",
+   "transliteration": "arjuna uvāca\nyo ’yaṁ yogas tvayā proktaḥ sāmyena madhusūdana\netasyāhaṁ na paśyāmi cañcalatvāt sthitiṁ sthirām",
+   "translation": "Arjuna said: O Madhusūdana, the system of yoga which You have summarized appears impractical and unendurable to me, for the mind is restless and unsteady.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "योऽयं योगस्त्वया प्रोक्तः",
+     "ia": "yo ’yaṁ yogas tvayā proktaḥ",
+     "ms": 3970
+    },
+    {
+     "part": 2,
+     "dev": "साम्येन मधुसूदन",
+     "ia": "sāmyena madhusūdana",
+     "ms": 3450
+    },
+    {
+     "part": 3,
+     "dev": "एतस्याहं न पश्यामि",
+     "ia": "etasyāhaṁ na paśyāmi",
+     "ms": 3530
+    },
+    {
+     "part": 4,
+     "dev": "चञ्चलत्वात्स्थितिं स्थिराम्",
+     "ia": "cañcalatvāt sthitiṁ sthirām",
+     "ms": 3273
+    }
+   ],
+   "whole_ms": 17136,
+   "speaker": [
+    "arjuna uvāca"
+   ]
+  },
+  {
+   "ref": "6.34",
+   "sort": 29,
+   "sanskrit": "चञ्चलं हि मनः कृष्ण प्रमाथि बलवद्दृढम् ।\nतस्याहं निग्रहं मन्ये वायोरिव सुदुष्करम् ॥",
+   "transliteration": "cañcalaṁ hi manaḥ kṛṣṇa pramāthi balavad dṛḍham\ntasyāhaṁ nigrahaṁ manye vāyor iva su-duṣkaram",
+   "translation": "The mind is restless, turbulent, obstinate and very strong, O Kṛṣṇa, and to subdue it, I think, is more difficult than controlling the wind.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "चञ्चलं हि मनः कृष्ण",
+     "ia": "cañcalaṁ hi manaḥ kṛṣṇa",
+     "ms": 2985
+    },
+    {
+     "part": 2,
+     "dev": "प्रमाथि बलवद्दृढम्",
+     "ia": "pramāthi balavad dṛḍham",
+     "ms": 3030
+    },
+    {
+     "part": 3,
+     "dev": "तस्याहं निग्रहं मन्ये",
+     "ia": "tasyāhaṁ nigrahaṁ manye",
+     "ms": 3620
+    },
+    {
+     "part": 4,
+     "dev": "वायोरिव सुदुष्करम्",
+     "ia": "vāyor iva su-duṣkaram",
+     "ms": 2293
+    }
+   ],
+   "whole_ms": 12198,
+   "speaker": []
+  },
+  {
+   "ref": "6.35",
+   "sort": 30,
+   "sanskrit": "श्रीभगवानुवाच\nअसंशयं महाबाहो मनो दुर्निग्रहं चलम् ।\nअभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते ॥",
+   "transliteration": "śrī-bhagavān uvāca\nasaṁśayaṁ mahā-bāho mano durnigrahaṁ calam\nabhyāsena tu kaunteya vairāgyeṇa ca gṛhyate",
+   "translation": "Lord Śrī Kṛṣṇa said: O mighty-armed son of Kuntī, it is undoubtedly very difficult to curb the restless mind, but it is possible by suitable practice and by detachment.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "असंशयं महाबाहो",
+     "ia": "asaṁśayaṁ mahā-bāho",
+     "ms": 3320
+    },
+    {
+     "part": 2,
+     "dev": "मनो दुर्निग्रहं चलम्",
+     "ia": "mano durnigrahaṁ calam",
+     "ms": 3530
+    },
+    {
+     "part": 3,
+     "dev": "अभ्यासेन तु कौन्तेय",
+     "ia": "abhyāsena tu kaunteya",
+     "ms": 3610
+    },
+    {
+     "part": 4,
+     "dev": "वैराग्येण च गृह्यते",
+     "ia": "vairāgyeṇa ca gṛhyate",
+     "ms": 2652
+    }
+   ],
+   "whole_ms": 16495,
+   "speaker": [
+    "śrī-bhagavān uvāca"
+   ]
+  },
+  {
+   "ref": "6.36",
+   "sort": 31,
+   "sanskrit": "असंयतात्मना योगो दुष्प्राप इति मे मतिः ।\nवश्यात्मना तु यतता शक्योऽवाप्तुमुपायतः ॥",
+   "transliteration": "asaṁyatātmanā yogo duṣprāpa iti me matiḥ\nvaśyātmanā tu yatatā śakyo ’vāptum upāyataḥ",
+   "translation": "For one whose mind is unbridled, self-realization is difficult work. But he whose mind is controlled and who strives by appropriate means is assured of success. That is My opinion.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "असंयतात्मना योगो",
+     "ia": "asaṁyatātmanā yogo",
+     "ms": 3115
+    },
+    {
+     "part": 2,
+     "dev": "दुष्प्राप इति मे मतिः",
+     "ia": "duṣprāpa iti me matiḥ",
+     "ms": 3350
+    },
+    {
+     "part": 3,
+     "dev": "वश्यात्मना तु यतता",
+     "ia": "vaśyātmanā tu yatatā",
+     "ms": 3090
+    },
+    {
+     "part": 4,
+     "dev": "शक्योऽवाप्तुमुपायतः",
+     "ia": "śakyo ’vāptum upāyataḥ",
+     "ms": 2812
+    }
+   ],
+   "whole_ms": 12495,
+   "speaker": []
+  },
+  {
+   "ref": "6.37",
+   "sort": 32,
+   "sanskrit": "अर्जुन उवाच\nअयतिः श्रद्धयोपेतो योगाच्चलितमानसः ।\nअप्राप्य योगसंसिद्धिं कां गतिं कृष्ण गच्छति ॥",
+   "transliteration": "arjuna uvāca\nayatiḥ śraddhayopeto yogāc calita-mānasaḥ\naprāpya yoga-saṁsiddhiṁ kāṁ gatiṁ kṛṣṇa gacchati",
+   "translation": "Arjuna said: O Kṛṣṇa, what is the destination of the unsuccessful transcendentalist, who in the beginning takes to the process of self-realization with faith but who later desists due to worldly-mindedness and thus does not attain perfection in mysticism?",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अयतिः श्रद्धयोपेतो",
+     "ia": "ayatiḥ śraddhayopeto",
+     "ms": 3370
+    },
+    {
+     "part": 2,
+     "dev": "योगाच्चलितमानसः",
+     "ia": "yogāc calita-mānasaḥ",
+     "ms": 3499
+    },
+    {
+     "part": 3,
+     "dev": "अप्राप्य योगसंसिद्धिं",
+     "ia": "aprāpya yoga-saṁsiddhiṁ",
+     "ms": 3450
+    },
+    {
+     "part": 4,
+     "dev": "कां गतिं कृष्ण गच्छति",
+     "ia": "kāṁ gatiṁ kṛṣṇa gacchati",
+     "ms": 2398
+    }
+   ],
+   "whole_ms": 15606,
+   "speaker": [
+    "arjuna uvāca"
+   ]
+  },
+  {
+   "ref": "6.38",
+   "sort": 33,
+   "sanskrit": "कच्चिन्नोभयविभ्रष्टश्छिन्नाभ्रमिव नश्यति ।\nअप्रतिष्ठो महाबाहो विमूढो ब्रह्मणः पथि ॥",
+   "transliteration": "kaccin nobhaya-vibhraṣṭaś chinnābhram iva naśyati\napratiṣṭho mahā-bāho vimūḍho brahmaṇaḥ pathi",
+   "translation": "O mighty-armed Kṛṣṇa, does not such a man, who is bewildered from the path of transcendence, fall away from both spiritual and material success and perish like a riven cloud, with no position in any sphere?",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "कच्चिन्नोभयविभ्रष्टश्छिन्नाभ्रमिव",
+     "ia": "kaccin nobhaya-vibhraṣṭaś",
+     "ms": 760
+    },
+    {
+     "part": 2,
+     "dev": "नश्यति",
+     "ia": "chinnābhram iva naśyati",
+     "ms": 5620
+    },
+    {
+     "part": 3,
+     "dev": "अप्रतिष्ठो महाबाहो",
+     "ia": "apratiṣṭho mahā-bāho",
+     "ms": 3180
+    },
+    {
+     "part": 4,
+     "dev": "विमूढो ब्रह्मणः पथि",
+     "ia": "vimūḍho brahmaṇaḥ pathi",
+     "ms": 3180
+    }
+   ],
+   "whole_ms": 12921,
+   "speaker": []
+  },
+  {
+   "ref": "6.39",
+   "sort": 34,
+   "sanskrit": "एतन्मे संशयं कृष्ण छेत्तुमर्हस्यशेषतः ।\nत्वदन्यः संशयस्यास्य छेत्ता न ह्युपपद्यते ॥",
+   "transliteration": "etan me saṁśayaṁ kṛṣṇa chettum arhasy aśeṣataḥ\ntvad-anyaḥ saṁśayasyāsya chettā na hy upapadyate",
+   "translation": "This is my doubt, O Kṛṣṇa, and I ask You to dispel it completely. But for You, no one is to be found who can destroy this doubt.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "एतन्मे संशयं कृष्ण",
+     "ia": "etan me saṁśayaṁ kṛṣṇa",
+     "ms": 3175
+    },
+    {
+     "part": 2,
+     "dev": "छेत्तुमर्हस्यशेषतः",
+     "ia": "chettum arhasy aśeṣataḥ",
+     "ms": 3460
+    },
+    {
+     "part": 3,
+     "dev": "त्वदन्यः संशयस्यास्य",
+     "ia": "tvad-anyaḥ saṁśayasyāsya",
+     "ms": 3469
+    },
+    {
+     "part": 4,
+     "dev": "छेत्ता न ह्युपपद्यते",
+     "ia": "chettā na hy upapadyate",
+     "ms": 3114
+    }
+   ],
+   "whole_ms": 13338,
+   "speaker": []
+  },
+  {
+   "ref": "6.40",
+   "sort": 35,
+   "sanskrit": "श्रीभगवानुवाच\nपार्थ नैवेह नामुत्र विनाशस्तस्य विद्यते ।\nन हि कल्याणकृत्कश्चिद्दुर्गतिं तात गच्छति ॥",
+   "transliteration": "śrī-bhagavān uvāca\npārtha naiveha nāmutra vināśas tasya vidyate\nna hi kalyāṇa-kṛt kaścid durgatiṁ tāta gacchati",
+   "translation": "The Supreme Personality of Godhead said: Son of Pṛthā, a transcendentalist engaged in auspicious activities does not meet with destruction either in this world or in the spiritual world; one who does good, My friend, is never overcome by evil.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "पार्थ नैवेह नामुत्र",
+     "ia": "pārtha naiveha nāmutra",
+     "ms": 3450
+    },
+    {
+     "part": 2,
+     "dev": "विनाशस्तस्य विद्यते",
+     "ia": "vināśas tasya vidyate",
+     "ms": 3180
+    },
+    {
+     "part": 3,
+     "dev": "न हि कल्याणकृत्कश्चिद्दुर्गतिं",
+     "ia": "na hi kalyāṇa-kṛt kaścid",
+     "ms": 3230
+    },
+    {
+     "part": 4,
+     "dev": "तात गच्छति",
+     "ia": "durgatiṁ tāta gacchati",
+     "ms": 2251
+    }
+   ],
+   "whole_ms": 15333,
+   "speaker": [
+    "śrī-bhagavān uvāca"
+   ]
+  },
+  {
+   "ref": "6.41",
+   "sort": 36,
+   "sanskrit": "प्राप्य पुण्यकृतां लोकानुषित्वा शाश्वतीः समाः ।\nशुचीनां श्रीमतां गेहे योगभ्रष्टोऽभिजायते ॥",
+   "transliteration": "prāpya puṇya-kṛtāṁ lokān uṣitvā śāśvatīḥ samāḥ\nśucīnāṁ śrīmatāṁ gehe yoga-bhraṣṭo ’bhijāyate",
+   "translation": "The unsuccessful yogī, after many, many years of enjoyment on the planets of the pious living entities, is born into a family of righteous people, or into a family of rich aristocracy.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "प्राप्य पुण्यकृतां",
+     "ia": "prāpya puṇya-kṛtāṁ lokān",
+     "ms": 3065
+    },
+    {
+     "part": 2,
+     "dev": "लोकानुषित्वा शाश्वतीः समाः",
+     "ia": "uṣitvā śāśvatīḥ samāḥ",
+     "ms": 3490
+    },
+    {
+     "part": 3,
+     "dev": "शुचीनां श्रीमतां गेहे",
+     "ia": "śucīnāṁ śrīmatāṁ gehe",
+     "ms": 3790
+    },
+    {
+     "part": 4,
+     "dev": "योगभ्रष्टोऽभिजायते",
+     "ia": "yoga-bhraṣṭo ’bhijāyate",
+     "ms": 3403
+    }
+   ],
+   "whole_ms": 14137,
+   "speaker": []
+  },
+  {
+   "ref": "6.42",
+   "sort": 37,
+   "sanskrit": "अथवा योगिनामेव कुले भवति धीमताम् ।\nएतद्धि दुर्लभतरं लोके जन्म यदीदृशम् ॥",
+   "transliteration": "atha vā yoginām eva kule bhavati dhīmatām\netad dhi durlabha-taraṁ loke janma yad īdṛśam",
+   "translation": "Or [if unsuccessful after long practice of yoga] he takes his birth in a family of transcendentalists who are surely great in wisdom. Certainly, such a birth is rare in this world.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अथवा योगिनामेव",
+     "ia": "atha vā yoginām eva",
+     "ms": 3015
+    },
+    {
+     "part": 2,
+     "dev": "कुले भवति धीमताम्",
+     "ia": "kule bhavati dhīmatām",
+     "ms": 3100
+    },
+    {
+     "part": 3,
+     "dev": "एतद्धि दुर्लभतरं",
+     "ia": "etad dhi durlabha-taraṁ",
+     "ms": 2859
+    },
+    {
+     "part": 4,
+     "dev": "लोके जन्म यदीदृशम्",
+     "ia": "loke janma yad īdṛśam",
+     "ms": 2514
+    }
+   ],
+   "whole_ms": 11658,
+   "speaker": []
+  },
+  {
+   "ref": "6.43",
+   "sort": 38,
+   "sanskrit": "तत्र तं बुद्धिसंयोगं लभते पौर्वदेहिकम् ।\nयतते च ततो भूयः संसिद्धौ कुरुनन्दन ॥",
+   "transliteration": "tatra taṁ buddhi-saṁyogaṁ labhate paurva-dehikam\nyatate ca tato bhūyaḥ saṁsiddhau kuru-nandana",
+   "translation": "On taking such a birth, he revives the divine consciousness of his previous life, and he again tries to make further progress in order to achieve complete success, O son of Kuru.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "तत्र तं बुद्धिसंयोगं",
+     "ia": "tatra taṁ buddhi-saṁyogaṁ",
+     "ms": 3055
+    },
+    {
+     "part": 2,
+     "dev": "लभते पौर्वदेहिकम्",
+     "ia": "labhate paurva-dehikam",
+     "ms": 3360
+    },
+    {
+     "part": 3,
+     "dev": "यतते च ततो भूयः",
+     "ia": "yatate ca tato bhūyaḥ",
+     "ms": 3280
+    },
+    {
+     "part": 4,
+     "dev": "संसिद्धौ कुरुनन्दन",
+     "ia": "saṁsiddhau kuru-nandana",
+     "ms": 2853
+    }
+   ],
+   "whole_ms": 12697,
+   "speaker": []
+  },
+  {
+   "ref": "6.44",
+   "sort": 39,
+   "sanskrit": "पूर्वाभ्यासेन तेनैव ह्रियते ह्यवशोऽपि सः ।\nजिज्ञासुरपि योगस्य शब्दब्रह्मातिवर्तते ॥",
+   "transliteration": "pūrvābhyāsena tenaiva hriyate hy avaśo ’pi saḥ\njijñāsur api yogasya śabda-brahmātivartate",
+   "translation": "By virtue of the divine consciousness of his previous life, he automatically becomes attracted to the yogic principles – even without seeking them. Such an inquisitive transcendentalist stands always above the ritualistic principles of the scriptures.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "पूर्वाभ्यासेन तेनैव",
+     "ia": "pūrvābhyāsena tenaiva",
+     "ms": 3525
+    },
+    {
+     "part": 2,
+     "dev": "ह्रियते ह्यवशोऽपि सः",
+     "ia": "hriyate hy avaśo ’pi saḥ",
+     "ms": 3210
+    },
+    {
+     "part": 3,
+     "dev": "जिज्ञासुरपि योगस्य",
+     "ia": "jijñāsur api yogasya",
+     "ms": 3180
+    },
+    {
+     "part": 4,
+     "dev": "शब्दब्रह्मातिवर्तते",
+     "ia": "śabda-brahmātivartate",
+     "ms": 3178
+    }
+   ],
+   "whole_ms": 13206,
+   "speaker": []
+  },
+  {
+   "ref": "6.45",
+   "sort": 40,
+   "sanskrit": "प्रयत्नाद्यतमानस्तु योगी संशुद्धकिल्बिषः ।\nअनेकजन्मसंसिद्धस्ततो याति परां गतिम् ॥",
+   "transliteration": "prayatnād yatamānas tu yogī saṁśuddha-kilbiṣaḥ\naneka-janma-saṁsiddhas tato yāti parāṁ gatim",
+   "translation": "And when the yogī engages himself with sincere endeavor in making further progress, being washed of all contaminations, then ultimately, achieving perfection after many, many births of practice, he attains the supreme goal.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "प्रयत्नाद्यतमानस्तु",
+     "ia": "prayatnād yatamānas tu",
+     "ms": 3015
+    },
+    {
+     "part": 2,
+     "dev": "योगी संशुद्धकिल्बिषः",
+     "ia": "yogī saṁśuddha-kilbiṣaḥ",
+     "ms": 3609
+    },
+    {
+     "part": 3,
+     "dev": "अनेकजन्मसंसिद्धस्ततो",
+     "ia": "aneka-janma-saṁsiddhas",
+     "ms": 2450
+    },
+    {
+     "part": 4,
+     "dev": "याति परां गतिम्",
+     "ia": "tato yāti parāṁ gatim",
+     "ms": 2201
+    }
+   ],
+   "whole_ms": 11412,
+   "speaker": []
+  },
+  {
+   "ref": "6.46",
+   "sort": 41,
+   "sanskrit": "तपस्विभ्योऽधिको योगी ज्ञानिभ्योऽपि मतोऽधिकः ।\nकर्मिभ्यश्चाधिको योगी तस्माद्योगी भवार्जुन ॥",
+   "transliteration": "tapasvibhyo ’dhiko yogī jñānibhyo ’pi mato ’dhikaḥ\nkarmibhyaś cādhiko yogī tasmād yogī bhavārjuna",
+   "translation": "A yogī is greater than the ascetic, greater than the empiricist and greater than the fruitive worker. Therefore, O Arjuna, in all circumstances, be a yogī.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "तपस्विभ्योऽधिको योगी",
+     "ia": "tapasvibhyo ’dhiko yogī",
+     "ms": 3115
+    },
+    {
+     "part": 2,
+     "dev": "ज्ञानिभ्योऽपि मतोऽधिकः",
+     "ia": "jñānibhyo ’pi mato ’dhikaḥ",
+     "ms": 3620
+    },
+    {
+     "part": 3,
+     "dev": "कर्मिभ्यश्चाधिको योगी",
+     "ia": "karmibhyaś cādhiko yogī",
+     "ms": 3480
+    },
+    {
+     "part": 4,
+     "dev": "तस्माद्योगी भवार्जुन",
+     "ia": "tasmād yogī bhavārjuna",
+     "ms": 3150
+    }
+   ],
+   "whole_ms": 13570,
+   "speaker": []
+  },
+  {
+   "ref": "6.47",
+   "sort": 42,
+   "sanskrit": "योगिनामपि सर्वेषां मद्गतेनान्तरात्मना ।\nश्रद्धावान्भजते यो मां स मे युक्ततमो मतः ॥",
+   "transliteration": "yoginām api sarveṣāṁ mad-gatenāntar-ātmanā\nśraddhāvān bhajate yo māṁ sa me yukta-tamo mataḥ",
+   "translation": "And of all yogīs, the one with great faith who always abides in Me, thinks of Me within himself, and renders transcendental loving service to Me – he is the most intimately united with Me in yoga and is the highest of all. That is My opinion.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "योगिनामपि सर्वेषां",
+     "ia": "yoginām api sarveṣāṁ",
+     "ms": 3185
+    },
+    {
+     "part": 2,
+     "dev": "मद्गतेनान्तरात्मना",
+     "ia": "mad-gatenāntar-ātmanā",
+     "ms": 3520
+    },
+    {
+     "part": 3,
+     "dev": "श्रद्धावान्भजते यो मां",
+     "ia": "śraddhāvān bhajate yo māṁ",
+     "ms": 3699
+    },
+    {
+     "part": 4,
+     "dev": "स मे युक्ततमो मतः",
+     "ia": "sa me yukta-tamo mataḥ",
+     "ms": 2354
+    }
+   ],
+   "whole_ms": 12960,
+   "speaker": []
+  }
+ ]
+}
