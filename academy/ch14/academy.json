@@ -1,0 +1,854 @@
+{
+ "scripture": "BG",
+ "chapter": 14,
+ "audio_base": "https://raw.githubusercontent.com/ratikantadas/gita-daily/reels/academy/ch14",
+ "reciter": "Swami Brahmananda",
+ "verses": [
+  {
+   "ref": "14.1",
+   "sort": 1,
+   "sanskrit": "श्रीभगवानुवाच\nपरं भूयः प्रवक्ष्यामि ज्ञानानां ज्ञानमुत्तमम् । ॥\nयज्ज्ञात्वा मुनयः सर्वे परां सिद्धिमितो गताः ॥",
+   "transliteration": "śrī-bhagavān uvāca\nparaṁ bhūyaḥ pravakṣyāmi jñānānāṁ jñānam uttamam\nyaj jñātvā munayaḥ sarve parāṁ siddhim ito gatāḥ",
+   "translation": "The Supreme Personality of Godhead said: Again I shall declare to you this supreme wisdom, the best of all knowledge, knowing which all the sages have attained the supreme perfection.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "परं भूयः प्रवक्ष्यामि",
+     "ia": "paraṁ bhūyaḥ pravakṣyāmi",
+     "ms": 3630
+    },
+    {
+     "part": 2,
+     "dev": "ज्ञानानां ज्ञानमुत्तमम्",
+     "ia": "jñānānāṁ jñānam uttamam",
+     "ms": 4370
+    },
+    {
+     "part": 3,
+     "dev": "यज्ज्ञात्वा मुनयः सर्वे",
+     "ia": "yaj jñātvā munayaḥ sarve",
+     "ms": 4030
+    },
+    {
+     "part": 4,
+     "dev": "परां सिद्धिमितो गताः",
+     "ia": "parāṁ siddhim ito gatāḥ",
+     "ms": 3924
+    }
+   ],
+   "whole_ms": 19939,
+   "speaker": [
+    "śrī-bhagavān uvāca"
+   ]
+  },
+  {
+   "ref": "14.2",
+   "sort": 2,
+   "sanskrit": "इदं ज्ञानमुपाश्रित्य मम साधर्म्यमागताः ।\nसर्गेऽपि नोपजायन्ते प्रलये न व्यथन्ति च ॥",
+   "transliteration": "idaṁ jñānam upāśritya mama sādharmyam āgatāḥ\nsarge ’pi nopajāyante pralaye na vyathanti ca",
+   "translation": "By becoming fixed in this knowledge, one can attain to the transcendental nature like My own. Thus established, one is not born at the time of creation or disturbed at the time of dissolution.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "इदं ज्ञानमुपाश्रित्य",
+     "ia": "idaṁ jñānam upāśritya",
+     "ms": 3625
+    },
+    {
+     "part": 2,
+     "dev": "मम साधर्म्यमागताः",
+     "ia": "mama sādharmyam āgatāḥ",
+     "ms": 4170
+    },
+    {
+     "part": 3,
+     "dev": "सर्गेऽपि नोपजायन्ते",
+     "ia": "sarge ’pi nopajāyante",
+     "ms": 3950
+    },
+    {
+     "part": 4,
+     "dev": "प्रलये न व्यथन्ति च",
+     "ia": "pralaye na vyathanti ca",
+     "ms": 2990
+    }
+   ],
+   "whole_ms": 14990,
+   "speaker": []
+  },
+  {
+   "ref": "14.3",
+   "sort": 3,
+   "sanskrit": "मम योनिर्महद्ब्रह्म तस्मिन्गर्भं दधाम्यहम् ।\nसम्भवः सर्वभूतानां ततो भवति भारत ॥",
+   "transliteration": "mama yonir mahad brahma tasmin garbhaṁ dadhāmy aham\nsambhavaḥ sarva-bhūtānāṁ tato bhavati bhārata",
+   "translation": "The total material substance, called Brahman, is the source of birth, and it is that Brahman that I impregnate, making possible the births of all living beings, O son of Bharata.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "मम योनिर्महद्ब्रह्म",
+     "ia": "mama yonir mahad brahma",
+     "ms": 3515
+    },
+    {
+     "part": 2,
+     "dev": "तस्मिन्गर्भं दधाम्यहम्",
+     "ia": "tasmin garbhaṁ dadhāmy aham",
+     "ms": 3960
+    },
+    {
+     "part": 3,
+     "dev": "सम्भवः सर्वभूतानां",
+     "ia": "sambhavaḥ sarva-bhūtānāṁ",
+     "ms": 4170
+    },
+    {
+     "part": 4,
+     "dev": "ततो भवति भारत",
+     "ia": "tato bhavati bhārata",
+     "ms": 2557
+    }
+   ],
+   "whole_ms": 14644,
+   "speaker": []
+  },
+  {
+   "ref": "14.4",
+   "sort": 4,
+   "sanskrit": "सर्वयोनिषु कौन्तेय मूर्तयः सम्भवन्ति याः ।\nतासां ब्रह्म महद्योनिरहं बीजप्रदः पिता ॥",
+   "transliteration": "sarva-yoniṣu kaunteya mūrtayaḥ sambhavanti yāḥ\ntāsāṁ brahma mahad yonir ahaṁ bīja-pradaḥ pitā",
+   "translation": "It should be understood that all species of life, O son of Kuntī, are made possible by birth in this material nature, and that I am the seed-giving father.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "सर्वयोनिषु कौन्तेय",
+     "ia": "sarva-yoniṣu kaunteya",
+     "ms": 3605
+    },
+    {
+     "part": 2,
+     "dev": "मूर्तयः सम्भवन्ति याः",
+     "ia": "mūrtayaḥ sambhavanti yāḥ",
+     "ms": 4660
+    },
+    {
+     "part": 3,
+     "dev": "तासां ब्रह्म महद्योनिरहं",
+     "ia": "tāsāṁ brahma mahad yonir",
+     "ms": 4580
+    },
+    {
+     "part": 4,
+     "dev": "बीजप्रदः पिता",
+     "ia": "ahaṁ bīja-pradaḥ pitā",
+     "ms": 1317
+    }
+   ],
+   "whole_ms": 14584,
+   "speaker": []
+  },
+  {
+   "ref": "14.5",
+   "sort": 5,
+   "sanskrit": "सत्त्वं रजस्तम इति गुणाः प्रकृतिसम्भवाः ।\nनिबध्नन्ति महाबाहो देहे देहिनमव्ययम् ॥",
+   "transliteration": "sattvaṁ rajas tama iti guṇāḥ prakṛti-sambhavāḥ\nnibadhnanti mahā-bāho dehe dehinam avyayam",
+   "translation": "Material nature consists of three modes – goodness, passion and ignorance. When the eternal living entity comes in contact with nature, O mighty-armed Arjuna, he becomes conditioned by these modes.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "सत्त्वं रजस्तम इति",
+     "ia": "sattvaṁ rajas tama iti",
+     "ms": 3255
+    },
+    {
+     "part": 2,
+     "dev": "गुणाः प्रकृतिसम्भवाः",
+     "ia": "guṇāḥ prakṛti-sambhavāḥ",
+     "ms": 4190
+    },
+    {
+     "part": 3,
+     "dev": "निबध्नन्ति महाबाहो",
+     "ia": "nibadhnanti mahā-bāho",
+     "ms": 3820
+    },
+    {
+     "part": 4,
+     "dev": "देहे देहिनमव्ययम्",
+     "ia": "dehe dehinam avyayam",
+     "ms": 3379
+    }
+   ],
+   "whole_ms": 14969,
+   "speaker": []
+  },
+  {
+   "ref": "14.6",
+   "sort": 6,
+   "sanskrit": "तत्र सत्त्वं निर्मलत्वात्प्रकाशकमनामयम् ।\nसुखसङ्गेन बध्नाति ज्ञानसङ्गेन चानघ ॥",
+   "transliteration": "tatra sattvaṁ nirmalatvāt prakāśakam anāmayam\nsukha-saṅgena badhnāti jñāna-saṅgena cānagha",
+   "translation": "O sinless one, the mode of goodness, being purer than the others, is illuminating, and it frees one from all sinful reactions. Those situated in that mode become conditioned by a sense of happiness and knowledge.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "तत्र सत्त्वं",
+     "ia": "tatra sattvaṁ nirmalatvāt",
+     "ms": 2855
+    },
+    {
+     "part": 2,
+     "dev": "निर्मलत्वात्प्रकाशकमनामयम्",
+     "ia": "prakāśakam anāmayam",
+     "ms": 3069
+    },
+    {
+     "part": 3,
+     "dev": "सुखसङ्गेन बध्नाति",
+     "ia": "sukha-saṅgena badhnāti",
+     "ms": 3530
+    },
+    {
+     "part": 4,
+     "dev": "ज्ञानसङ्गेन चानघ",
+     "ia": "jñāna-saṅgena cānagha",
+     "ms": 2974
+    }
+   ],
+   "whole_ms": 12780,
+   "speaker": []
+  },
+  {
+   "ref": "14.7",
+   "sort": 7,
+   "sanskrit": "रजो रागात्मकं विद्धि तृष्णासङ्गसमुद्भवम् ।\nतन्निबध्नाति कौन्तेय कर्मसङ्गेन देहिनम् ॥",
+   "transliteration": "rajo rāgātmakaṁ viddhi tṛṣṇā-saṅga-samudbhavam\ntan nibadhnāti kaunteya karma-saṅgena dehinam",
+   "translation": "The mode of passion is born of unlimited desires and longings, O son of Kuntī, and because of this the embodied living entity is bound to material fruitive actions.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "रजो रागात्मकं विद्धि",
+     "ia": "rajo rāgātmakaṁ viddhi",
+     "ms": 3675
+    },
+    {
+     "part": 2,
+     "dev": "तृष्णासङ्गसमुद्भवम्",
+     "ia": "tṛṣṇā-saṅga-samudbhavam",
+     "ms": 3510
+    },
+    {
+     "part": 3,
+     "dev": "तन्निबध्नाति कौन्तेय",
+     "ia": "tan nibadhnāti kaunteya",
+     "ms": 3710
+    },
+    {
+     "part": 4,
+     "dev": "कर्मसङ्गेन देहिनम्",
+     "ia": "karma-saṅgena dehinam",
+     "ms": 3013
+    }
+   ],
+   "whole_ms": 14276,
+   "speaker": []
+  },
+  {
+   "ref": "14.8",
+   "sort": 8,
+   "sanskrit": "तमस्त्वज्ञानजं विद्धि मोहनं सर्वदेहिनाम् ।\nप्रमादालस्यनिद्राभिस्तन्निबध्नाति भारत ॥",
+   "transliteration": "tamas tv ajñāna-jaṁ viddhi mohanaṁ sarva-dehinām\npramādālasya-nidrābhis tan nibadhnāti bhārata",
+   "translation": "O son of Bharata, know that the mode of darkness, born of ignorance, is the delusion of all embodied living entities. The results of this mode are madness, indolence and sleep, which bind the conditioned soul.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "तमस्त्वज्ञानजं विद्धि",
+     "ia": "tamas tv ajñāna-jaṁ viddhi",
+     "ms": 3374
+    },
+    {
+     "part": 2,
+     "dev": "मोहनं सर्वदेहिनाम्",
+     "ia": "mohanaṁ sarva-dehinām",
+     "ms": 3740
+    },
+    {
+     "part": 3,
+     "dev": "प्रमादालस्यनिद्राभिस्तन्निबध्नाति",
+     "ia": "pramādālasya-nidrābhis",
+     "ms": 3150
+    },
+    {
+     "part": 4,
+     "dev": "भारत",
+     "ia": "tan nibadhnāti bhārata",
+     "ms": 2909
+    }
+   ],
+   "whole_ms": 13708,
+   "speaker": []
+  },
+  {
+   "ref": "14.9",
+   "sort": 9,
+   "sanskrit": "सत्त्वं सुखे सञ्जयति रजः कर्मणि भारत ।\nज्ञानमावृत्य तु तमः प्रमादे सञ्जयत्युत ॥",
+   "transliteration": "sattvaṁ sukhe sañjayati rajaḥ karmaṇi bhārata\njñānam āvṛtya tu tamaḥ pramāde sañjayaty uta",
+   "translation": "O son of Bharata, the mode of goodness conditions one to happiness; passion conditions one to fruitive action; and ignorance, covering one’s knowledge, binds one to madness.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "सत्त्वं सुखे सञ्जयति",
+     "ia": "sattvaṁ sukhe sañjayati",
+     "ms": 3435
+    },
+    {
+     "part": 2,
+     "dev": "रजः कर्मणि भारत",
+     "ia": "rajaḥ karmaṇi bhārata",
+     "ms": 3600
+    },
+    {
+     "part": 3,
+     "dev": "ज्ञानमावृत्य तु तमः",
+     "ia": "jñānam āvṛtya tu tamaḥ",
+     "ms": 3500
+    },
+    {
+     "part": 4,
+     "dev": "प्रमादे सञ्जयत्युत",
+     "ia": "pramāde sañjayaty uta",
+     "ms": 3035
+    }
+   ],
+   "whole_ms": 13860,
+   "speaker": []
+  },
+  {
+   "ref": "14.10",
+   "sort": 10,
+   "sanskrit": "रजस्तमश्चाभिभूय सत्त्वं भवति भारत ।\nरजः सत्त्वं तमश्चैव तमः सत्त्वं रजस्तथा ॥",
+   "transliteration": "rajas tamaś cābhibhūya sattvaṁ bhavati bhārata\nrajaḥ sattvaṁ tamaś caiva tamaḥ sattvaṁ rajas tathā",
+   "translation": "Sometimes the mode of goodness becomes prominent, defeating the modes of passion and ignorance, O son of Bharata. Sometimes the mode of passion defeats goodness and ignorance, and at other times ignorance defeats goodness and passion. In this way there is always competition for supremacy.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "रजस्तमश्चाभिभूय",
+     "ia": "rajas tamaś cābhibhūya",
+     "ms": 4400
+    },
+    {
+     "part": 2,
+     "dev": "सत्त्वं भवति भारत",
+     "ia": "sattvaṁ bhavati bhārata",
+     "ms": 3580
+    },
+    {
+     "part": 3,
+     "dev": "रजः सत्त्वं तमश्चैव",
+     "ia": "rajaḥ sattvaṁ tamaś caiva",
+     "ms": 3649
+    },
+    {
+     "part": 4,
+     "dev": "तमः सत्त्वं रजस्तथा",
+     "ia": "tamaḥ sattvaṁ rajas tathā",
+     "ms": 3118
+    }
+   ],
+   "whole_ms": 14915,
+   "speaker": []
+  },
+  {
+   "ref": "14.11",
+   "sort": 11,
+   "sanskrit": "सर्वद्वारेषु देहेऽस्मिन्प्रकाश उपजायते ।\nज्ञानं यदा तदा विद्याद्विवृद्धं सत्त्वमित्युत ॥",
+   "transliteration": "sarva-dvāreṣu dehe ’smin prakāśa upajāyate\njñānaṁ yadā tadā vidyād vivṛddhaṁ sattvam ity uta",
+   "translation": "The manifestation of the mode of goodness can be experienced when all the gates of the body are illuminated by knowledge.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "सर्वद्वारेषु",
+     "ia": "sarva-dvāreṣu dehe ’smin",
+     "ms": 3994
+    },
+    {
+     "part": 2,
+     "dev": "देहेऽस्मिन्प्रकाश उपजायते",
+     "ia": "prakāśa upajāyate",
+     "ms": 3290
+    },
+    {
+     "part": 3,
+     "dev": "ज्ञानं यदा तदा",
+     "ia": "jñānaṁ yadā tadā vidyād",
+     "ms": 2930
+    },
+    {
+     "part": 4,
+     "dev": "विद्याद्विवृद्धं सत्त्वमित्युत",
+     "ia": "vivṛddhaṁ sattvam ity uta",
+     "ms": 2685
+    }
+   ],
+   "whole_ms": 13120,
+   "speaker": []
+  },
+  {
+   "ref": "14.12",
+   "sort": 12,
+   "sanskrit": "लोभः प्रवृत्तिरारम्भः कर्मणामशमः स्पृहा ।\nरजस्येतानि जायन्ते विवृद्धे भरतर्षभ ॥",
+   "transliteration": "lobhaḥ pravṛttir ārambhaḥ karmaṇām aśamaḥ spṛhā\nrajasy etāni jāyante vivṛddhe bharatarṣabha",
+   "translation": "O chief of the Bhāratas, when there is an increase in the mode of passion the symptoms of great attachment, fruitive activity, intense endeavor, and uncontrollable desire and hankering develop.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "लोभः प्रवृत्तिरारम्भः",
+     "ia": "lobhaḥ pravṛttir ārambhaḥ",
+     "ms": 3855
+    },
+    {
+     "part": 2,
+     "dev": "कर्मणामशमः स्पृहा",
+     "ia": "karmaṇām aśamaḥ spṛhā",
+     "ms": 3600
+    },
+    {
+     "part": 3,
+     "dev": "रजस्येतानि जायन्ते",
+     "ia": "rajasy etāni jāyante",
+     "ms": 3870
+    },
+    {
+     "part": 4,
+     "dev": "विवृद्धे भरतर्षभ",
+     "ia": "vivṛddhe bharatarṣabha",
+     "ms": 2771
+    }
+   ],
+   "whole_ms": 14372,
+   "speaker": []
+  },
+  {
+   "ref": "14.13",
+   "sort": 13,
+   "sanskrit": "अप्रकाशोऽप्रवृत्तिश्च प्रमादो मोह एव च ।\nतमस्येतानि जायन्ते विवृद्धे कुरुनन्दन ॥",
+   "transliteration": "aprakāśo ’pravṛttiś ca pramādo moha eva ca\ntamasy etāni jāyante vivṛddhe kuru-nandana",
+   "translation": "When there is an increase in the mode of ignorance, O son of Kuru, darkness, inertia, madness and illusion are manifested.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "अप्रकाशोऽप्रवृत्तिश्च",
+     "ia": "aprakāśo ’pravṛttiś ca",
+     "ms": 3675
+    },
+    {
+     "part": 2,
+     "dev": "प्रमादो मोह एव च",
+     "ia": "pramādo moha eva ca",
+     "ms": 3810
+    },
+    {
+     "part": 3,
+     "dev": "तमस्येतानि जायन्ते",
+     "ia": "tamasy etāni jāyante",
+     "ms": 3910
+    },
+    {
+     "part": 4,
+     "dev": "विवृद्धे कुरुनन्दन",
+     "ia": "vivṛddhe kuru-nandana",
+     "ms": 3032
+    }
+   ],
+   "whole_ms": 14695,
+   "speaker": []
+  },
+  {
+   "ref": "14.14",
+   "sort": 14,
+   "sanskrit": "यदा सत्त्वे प्रवृद्धे तु प्रलयं याति देहभृत् ।\nतदोत्तमविदां लोकानमलान्प्रतिपद्यते ॥",
+   "transliteration": "yadā sattve pravṛddhe tu pralayaṁ yāti deha-bhṛt\ntadottama-vidāṁ lokān amalān pratipadyate",
+   "translation": "When one dies in the mode of goodness, he attains to the pure higher planets of the great sages.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "यदा सत्त्वे प्रवृद्धे तु",
+     "ia": "yadā sattve pravṛddhe tu",
+     "ms": 3695
+    },
+    {
+     "part": 2,
+     "dev": "प्रलयं याति देहभृत्",
+     "ia": "pralayaṁ yāti deha-bhṛt",
+     "ms": 3660
+    },
+    {
+     "part": 3,
+     "dev": "तदोत्तमविदां",
+     "ia": "tadottama-vidāṁ lokān",
+     "ms": 2780
+    },
+    {
+     "part": 4,
+     "dev": "लोकानमलान्प्रतिपद्यते",
+     "ia": "amalān pratipadyate",
+     "ms": 2535
+    }
+   ],
+   "whole_ms": 12960,
+   "speaker": []
+  },
+  {
+   "ref": "14.15",
+   "sort": 15,
+   "sanskrit": "रजसि प्रलयं गत्वा कर्मसङ्गिषु जायते ।\nतथा प्रलीनस्तमसि मूढयोनिषु जायते ॥",
+   "transliteration": "rajasi pralayaṁ gatvā karma-saṅgiṣu jāyate\ntathā pralīnas tamasi mūḍha-yoniṣu jāyate",
+   "translation": "When one dies in the mode of passion, he takes birth among those engaged in fruitive activities; and when one dies in the mode of ignorance, he takes birth in the animal kingdom.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "रजसि प्रलयं गत्वा",
+     "ia": "rajasi pralayaṁ gatvā",
+     "ms": 3205
+    },
+    {
+     "part": 2,
+     "dev": "कर्मसङ्गिषु जायते",
+     "ia": "karma-saṅgiṣu jāyate",
+     "ms": 3610
+    },
+    {
+     "part": 3,
+     "dev": "तथा प्रलीनस्तमसि",
+     "ia": "tathā pralīnas tamasi",
+     "ms": 3530
+    },
+    {
+     "part": 4,
+     "dev": "मूढयोनिषु जायते",
+     "ia": "mūḍha-yoniṣu jāyate",
+     "ms": 2857
+    }
+   ],
+   "whole_ms": 13465,
+   "speaker": []
+  },
+  {
+   "ref": "14.16",
+   "sort": 16,
+   "sanskrit": "कर्मणः सुकृतस्याहुः सात्त्विकं निर्मलं फलम् ।\nरजसस्तु फलं दुःखमज्ञानं तमसः फलम् ॥",
+   "transliteration": "karmaṇaḥ sukṛtasyāhuḥ sāttvikaṁ nirmalaṁ phalam\nrajasas tu phalaṁ duḥkham ajñānaṁ tamasaḥ phalam",
+   "translation": "The result of pious action is pure and is said to be in the mode of goodness. But action done in the mode of passion results in misery, and action performed in the mode of ignorance results in foolishness.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "कर्मणः सुकृतस्याहुः",
+     "ia": "karmaṇaḥ sukṛtasyāhuḥ",
+     "ms": 3445
+    },
+    {
+     "part": 2,
+     "dev": "सात्त्विकं निर्मलं फलम्",
+     "ia": "sāttvikaṁ nirmalaṁ phalam",
+     "ms": 3750
+    },
+    {
+     "part": 3,
+     "dev": "रजसस्तु फलं",
+     "ia": "rajasas tu phalaṁ duḥkham",
+     "ms": 2700
+    },
+    {
+     "part": 4,
+     "dev": "दुःखमज्ञानं तमसः फलम्",
+     "ia": "ajñānaṁ tamasaḥ phalam",
+     "ms": 2457
+    }
+   ],
+   "whole_ms": 12625,
+   "speaker": []
+  },
+  {
+   "ref": "14.17",
+   "sort": 17,
+   "sanskrit": "सत्त्वात्सञ्जायते ज्ञानं रजसो लोभ एव च ।\nप्रमादमोहौ तमसो भवतोऽज्ञानमेव च ॥",
+   "transliteration": "sattvāt sañjāyate jñānaṁ rajaso lobha eva ca\npramāda-mohau tamaso bhavato ’jñānam eva ca",
+   "translation": "From the mode of goodness, real knowledge develops; from the mode of passion, greed develops; and from the mode of ignorance develop foolishness, madness and illusion.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "सत्त्वात्सञ्जायते ज्ञानं",
+     "ia": "sattvāt sañjāyate jñānaṁ",
+     "ms": 4015
+    },
+    {
+     "part": 2,
+     "dev": "रजसो लोभ एव च",
+     "ia": "rajaso lobha eva ca",
+     "ms": 3610
+    },
+    {
+     "part": 3,
+     "dev": "प्रमादमोहौ तमसो",
+     "ia": "pramāda-mohau tamaso",
+     "ms": 3440
+    },
+    {
+     "part": 4,
+     "dev": "भवतोऽज्ञानमेव च",
+     "ia": "bhavato ’jñānam eva ca",
+     "ms": 3338
+    }
+   ],
+   "whole_ms": 14727,
+   "speaker": []
+  },
+  {
+   "ref": "14.18",
+   "sort": 18,
+   "sanskrit": "ऊर्ध्वं गच्छन्ति सत्त्वस्था मध्ये तिष्ठन्ति राजसाः ।\nजघन्यगुणवृत्तिस्था अधो गच्छन्ति तामसाः ॥",
+   "transliteration": "ūrdhvaṁ gacchanti sattva-sthā madhye tiṣṭhanti rājasāḥ\njaghanya-guṇa-vṛtti-sthā adho gacchanti tāmasāḥ",
+   "translation": "Those situated in the mode of goodness gradually go upward to the higher planets; those in the mode of passion live on the earthly planets; and those in the abominable mode of ignorance go down to the hellish worlds.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "ऊर्ध्वं गच्छन्ति सत्त्वस्था",
+     "ia": "ūrdhvaṁ gacchanti sattva-sthā",
+     "ms": 4779
+    },
+    {
+     "part": 2,
+     "dev": "मध्ये तिष्ठन्ति राजसाः",
+     "ia": "madhye tiṣṭhanti rājasāḥ",
+     "ms": 4440
+    },
+    {
+     "part": 3,
+     "dev": "जघन्यगुणवृत्तिस्था",
+     "ia": "jaghanya-guṇa-vṛtti-sthā",
+     "ms": 3500
+    },
+    {
+     "part": 4,
+     "dev": "अधो गच्छन्ति तामसाः",
+     "ia": "adho gacchanti tāmasāḥ",
+     "ms": 3896
+    }
+   ],
+   "whole_ms": 16912,
+   "speaker": []
+  },
+  {
+   "ref": "14.19",
+   "sort": 19,
+   "sanskrit": "नान्यं गुणेभ्यः कर्तारं यदा द्रष्टानुपश्यति ।\nगुणेभ्यश्च परं वेत्ति मद्भावं सोऽधिगच्छति ॥",
+   "transliteration": "nānyaṁ guṇebhyaḥ kartāraṁ yadā draṣṭānupaśyati\nguṇebhyaś ca paraṁ vetti mad-bhāvaṁ so ’dhigacchati",
+   "translation": "When one properly sees that in all activities no other performer is at work than these modes of nature, and he knows the Supreme Lord, who is transcendental to all these modes, he attains My spiritual nature.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "नान्यं गुणेभ्यः कर्तारं",
+     "ia": "nānyaṁ guṇebhyaḥ kartāraṁ",
+     "ms": 4045
+    },
+    {
+     "part": 2,
+     "dev": "यदा द्रष्टानुपश्यति",
+     "ia": "yadā draṣṭānupaśyati",
+     "ms": 3720
+    },
+    {
+     "part": 3,
+     "dev": "गुणेभ्यश्च परं वेत्ति",
+     "ia": "guṇebhyaś ca paraṁ vetti",
+     "ms": 3950
+    },
+    {
+     "part": 4,
+     "dev": "मद्भावं सोऽधिगच्छति",
+     "ia": "mad-bhāvaṁ so ’dhigacchati",
+     "ms": 3114
+    }
+   ],
+   "whole_ms": 15279,
+   "speaker": []
+  },
+  {
+   "ref": "14.20",
+   "sort": 20,
+   "sanskrit": "गुणानेतानतीत्य त्रीन्देही देहसमुद्भवान् ।\nजन्ममृत्युजरादुःखैर्विमुक्तोऽमृतमश्नुते ॥",
+   "transliteration": "guṇān etān atītya trīn dehī deha-samudbhavān\njanma-mṛtyu-jarā-duḥkhair vimukto ’mṛtam aśnute",
+   "translation": "When the embodied being is able to transcend these three modes associated with the material body, he can become free from birth, death, old age and their distresses and can enjoy nectar even in this life.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "गुणानेतानतीत्य",
+     "ia": "guṇān etān atītya trīn",
+     "ms": 3845
+    },
+    {
+     "part": 2,
+     "dev": "त्रीन्देही देहसमुद्भवान्",
+     "ia": "dehī deha-samudbhavān",
+     "ms": 3780
+    },
+    {
+     "part": 3,
+     "dev": "जन्ममृत्युजरादुःखैर्",
+     "ia": "janma-mṛtyu-jarā-duḥkhair",
+     "ms": 3780
+    },
+    {
+     "part": 4,
+     "dev": "विमुक्तोऽमृतमश्नुते",
+     "ia": "vimukto ’mṛtam aśnute",
+     "ms": 2173
+    }
+   ],
+   "whole_ms": 13856,
+   "speaker": []
+  },
+  {
+   "ref": "14.21",
+   "sort": 21,
+   "sanskrit": "अर्जुन उवाच\nकैर्लिङ्गैस्त्रीन्गुणानेतानतीतो भवति प्रभो ।\nकिमाचारः कथं चैतांस्त्रीन्गुणानतिवर्तते ॥",
+   "transliteration": "arjuna uvāca\nkair liṅgais trīn guṇān etān atīto bhavati prabho\nkim-ācāraḥ kathaṁ caitāṁs trīn guṇān ativartate",
+   "translation": "Arjuna inquired: O my dear Lord, by which symptoms is one known who is transcendental to these three modes? What is his behavior? And how does he transcend the modes of nature?",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "कैर्लिङ्गैस्त्रीन्गुणानेतानतीतो",
+     "ia": "kair liṅgais trīn guṇān etān",
+     "ms": 3249
+    },
+    {
+     "part": 2,
+     "dev": "भवति प्रभो",
+     "ia": "atīto bhavati prabho",
+     "ms": 3450
+    },
+    {
+     "part": 3,
+     "dev": "किमाचारः कथं",
+     "ia": "kim-ācāraḥ kathaṁ caitāṁs",
+     "ms": 3120
+    },
+    {
+     "part": 4,
+     "dev": "चैतांस्त्रीन्गुणानतिवर्तते",
+     "ia": "trīn guṇān ativartate",
+     "ms": 2905
+    }
+   ],
+   "whole_ms": 15900,
+   "speaker": [
+    "arjuna uvāca"
+   ]
+  },
+  {
+   "ref": "14.22-25",
+   "sort": 22,
+   "sanskrit": "श्रीभगवानुवाच\nप्रकाशं च प्रवृत्तिं च मोहमेव च पाण्डव ।\nन द्वेष्टि सम्प्रवृत्तानि न निवृत्तानि काङ्क्षति ॥\nउदासीनवदासीनो गुणैर्यो न विचाल्यते ।\nगुणा वर्तन्त इत्येवं योऽवतिष्ठति नेङ्गते ॥\nसमदुःखसुखः स्वस्थः समलोष्टाश्मकाञ्चनः ।\nतुल्यप्रियाप्रियो धीरस्तुल्यनिन्दात्मसंस्तुतिः ॥\nमानापमानयोस्तुल्यस्तुल्यो मित्रारिपक्षयोः ।\nसर्वारम्भपरित्यागी गुणातीतः स उच्यते ॥",
+   "transliteration": "śrī-bhagavān uvāca\nprakāśaṁ ca pravṛttiṁ ca moham eva ca pāṇḍava\nna dveṣṭi sampravṛttāni na nivṛttāni kāṅkṣati\nudāsīna-vad āsīno guṇair yo na vicālyate\nguṇā vartanta ity evaṁ yo ’vatiṣṭhati neṅgate\nsama-duḥkha-sukhaḥ sva-sthaḥ sama-loṣṭāśma-kāñcanaḥ\ntulya-priyāpriyo dhīras tulya-nindātma-saṁstutiḥ\nmānāpamānayos tulyas tulyo mitrāri-pakṣayoḥ\nsarvārambha-parityāgī guṇātītaḥ sa ucyate",
+   "translation": "The Supreme Personality of Godhead said: O son of Pāṇḍu, he who does not hate illumination, attachment and delusion when they are present or long for them when they disappear; who is unwavering and undisturbed through all these reactions of the material qualities, remaining neutral and transcendental, knowing that the modes alone are active; who is situated in the self and regards alike happiness and distress; who looks upon a lump of earth, a stone and a piece of gold with an equal eye; who is equal toward the desirable and the undesirable; who is steady, situated equally well in praise and blame, honor and dishonor; who treats alike both friend and enemy; and who has renounced all material activities – such a person is said to have transcended the modes of nature.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "प्रकाशं च प्रवृत्तिं च मोहमेव च पाण्डव न द्वेष्टि सम्प्रवृत्तानि न निवृत्तानि काङ्क्षति",
+     "ia": "prakāśaṁ ca pravṛttiṁ ca moham eva ca pāṇḍava na dveṣṭi sampravṛttāni na nivṛttāni kāṅkṣati",
+     "ms": 14080
+    },
+    {
+     "part": 2,
+     "dev": "उदासीनवदासीनो गुणैर्यो न विचाल्यते गुणा वर्तन्त इत्येवं योऽवतिष्ठति नेङ्गते",
+     "ia": "udāsīna-vad āsīno guṇair yo na vicālyate guṇā vartanta ity evaṁ yo ’vatiṣṭhati neṅgate",
+     "ms": 15660
+    },
+    {
+     "part": 3,
+     "dev": "समदुःखसुखः स्वस्थः समलोष्टाश्मकाञ्चनः तुल्यप्रियाप्रियो धीरस्तुल्यनिन्दात्मसंस्तुतिः",
+     "ia": "sama-duḥkha-sukhaḥ sva-sthaḥ sama-loṣṭāśma-kāñcanaḥ tulya-priyāpriyo dhīras tulya-nindātma-saṁstutiḥ",
+     "ms": 15340
+    },
+    {
+     "part": 4,
+     "dev": "मानापमानयोस्तुल्यस्तुल्यो मित्रारिपक्षयोः सर्वारम्भपरित्यागी गुणातीतः स उच्यते",
+     "ia": "mānāpamānayos tulyas tulyo mitrāri-pakṣayoḥ sarvārambha-parityāgī guṇātītaḥ sa ucyate",
+     "ms": 13816
+    }
+   ],
+   "whole_ms": 63940,
+   "speaker": [
+    "śrī-bhagavān uvāca"
+   ]
+  },
+  {
+   "ref": "14.26",
+   "sort": 23,
+   "sanskrit": "मां च योऽव्यभिचारेण भक्तियोगेन सेवते ।\nस गुणान्समतीत्यैतान्ब्रह्मभूयाय कल्पते ॥",
+   "transliteration": "māṁ ca yo ’vyabhicāreṇa bhakti-yogena sevate\nsa guṇān samatītyaitān brahma-bhūyāya kalpate",
+   "translation": "One who engages in full devotional service, unfailing in all circumstances, at once transcends the modes of material nature and thus comes to the level of Brahman.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "मां च योऽव्यभिचारेण",
+     "ia": "māṁ ca yo ’vyabhicāreṇa",
+     "ms": 5269
+    },
+    {
+     "part": 2,
+     "dev": "भक्तियोगेन सेवते",
+     "ia": "bhakti-yogena sevate",
+     "ms": 3870
+    },
+    {
+     "part": 3,
+     "dev": "स गुणान्समतीत्यैतान्ब्रह्मभूयाय",
+     "ia": "sa guṇān samatītyaitān",
+     "ms": 3940
+    },
+    {
+     "part": 4,
+     "dev": "कल्पते",
+     "ia": "brahma-bhūyāya kalpate",
+     "ms": 2811
+    }
+   ],
+   "whole_ms": 16042,
+   "speaker": []
+  },
+  {
+   "ref": "14.27",
+   "sort": 24,
+   "sanskrit": "ब्रह्मणो हि प्रतिष्ठाहममृतस्याव्ययस्य च ।\nशाश्वतस्य च धर्मस्य सुखस्यैकान्तिकस्य च ॥",
+   "transliteration": "brahmaṇo hi pratiṣṭhāham amṛtasyāvyayasya ca\nśāśvatasya ca dharmasya sukhasyaikāntikasya ca",
+   "translation": "And I am the basis of the impersonal Brahman, which is immortal, imperishable and eternal and is the constitutional position of ultimate happiness.",
+   "parts": [
+    {
+     "part": 1,
+     "dev": "ब्रह्मणो हि",
+     "ia": "brahmaṇo hi pratiṣṭhāham",
+     "ms": 3515
+    },
+    {
+     "part": 2,
+     "dev": "प्रतिष्ठाहममृतस्याव्ययस्य च",
+     "ia": "amṛtasyāvyayasya ca",
+     "ms": 3630
+    },
+    {
+     "part": 3,
+     "dev": "शाश्वतस्य च धर्मस्य",
+     "ia": "śāśvatasya ca dharmasya",
+     "ms": 3900
+    },
+    {
+     "part": 4,
+     "dev": "सुखस्यैकान्तिकस्य च",
+     "ia": "sukhasyaikāntikasya ca",
+     "ms": 2727
+    }
+   ],
+   "whole_ms": 14164,
+   "speaker": []
+  }
+ ]
+}
